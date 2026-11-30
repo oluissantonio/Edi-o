@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:40:47.271Z",
+  "generatedAt": "2026-11-30T23:22:40.440Z",
   "indicators": {
     "ipca": {
       "month": 0.14,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.543,
-      "change": -3.5093827246457545,
-      "ref": "2026-11-27",
+      "value": 5.5501,
+      "change": 0.12808948222982933,
+      "ref": "2026-11-30",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Sidney Leite quer proibir que bancos financiem pesquisas eleitorais",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjFvd0tLU2tKTG5vNGFJZWE5TzN2SjRlM2ltUUpnY2M4bVV6WXExQXZTaGR3WHhheDhuZnJhX2xfejlCeC1saFNfeEY2cHBZaHdXRThUb1UwRUxyVU9ReGdCeEFyVXluZjNXSHRnTlBNekRkREkyNEZJLVZIVmRWcURrVUlTeGJtX0VuSDVIN0d6Q2M5am10RURqQWFuS2F3dXh3MnkzWk1LRjM2NnZrWGg2STRKMWdOa3RLR3hR?oc=5",
-      "date": "2026-11-29T16:02:05.000Z",
-      "source": "Congresso em Foco"
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGNKSGxzcDhOSlRuaEc4dnpBaDhPYmJ2ZkxuM0hRdWduMklYbWw0eDBma3ZwMElqVllUYzliajIxUlFFV1VDSlV6alNGNkRDZUZMWGpHTk9DbHlVUERHZDZxY040OHo1Yml3bDI4T1E4bFhvWDJ0X0RUclo5QmtSMmxYT2ZsZFFfTTRDWjA5Sl9jNllpNF9hT0I5TG9YRVFqcEpB?oc=5",
+      "date": "2026-11-30T21:38:00.000Z",
+      "source": "UOL Economia"
     },
     {
-      "title": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
-      "date": "2026-11-29T14:50:44.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Brasil tem 60,6 milhões de investidores, mas educação financeira ainda é desafio para proteger o patrimônio",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDNRTHZtWmVfZXAySFJ0M2hQcmNuQ3lOOFBkSFpaT0JyR0NoRnh6eDZXSnRSNnpyNm1TMnk0eWVTU1lVMDlUWGlrYnllWHJiMVI1SFVQZnNWT2h5MkJnYUxIMmVETjc3OEp3WUk0LV9hcU5EeFZvTVZCVkxEQ1lEYk5kbjZPZkI3QVN4WGozR3pPdw?oc=5",
-      "date": "2026-11-29T14:00:31.000Z",
-      "source": "BitNotícias"
-    },
-    {
-      "title": "Dividendos 2026: ranking das maiores pagadoras do IDIV",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEgwa2tzQmUxZERTR0otU0dGb2M0WFBGLVYySHlOaTMxdF82Ym1wS1ZFdjNRNy1UakpMRVJIbUJJUkJBeXpTR3Fxd0tRNFcxbElZT1VoMUY3UVl5VUg0eEszY0RyUmlzUjRvSm5TcGppT0J2aV9JRVFrOUNLNzd4WXpVRW5JUVNaSm9YNDZSdlVmZzg?oc=5",
-      "date": "2026-11-29T13:28:28.000Z",
-      "source": "ADVFN"
-    },
-    {
-      "title": "Crise de inadimplência no agro deve contribuir para enfraquecimento do PIB em 2027",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlBpS21EMEFiNXV1eXFURm1zY09OR0NjUHd4MlVrcmRsblF2MnRvOFVlaWNDSnp4SVlHZmI4LUVtZWxkcWI0eFprS21RSXlKREdKLTlweERQMm5VZUI0RGhOV0ttUnpYdnBBczZsclYxUzc2LXlXZWhWZER1cG9wUi1zb2RQYU80VGRWanFYSlJEZEJSYXlJVjJKc3Y1S3BnY0t2Q205MVdkdkZZdFk4SHpGSGx4bnhJRmEyREVR0gHDAUFVX3lxTFBwbEtRS2JEenlrWkZ0TGp0a3h6TnJ1cVRnNHhjS3BGeFNpNzcxRmFxd0dDQktTcXVXamN5UG9oQ0pyQVpBUjBoMU5QTDZVOVNhZnNJY1U3LWFsUndlNWI4d3NUalFvVVFyWEpUcGdMWVVYelBXWjdpWVpFOU50cTVZd2dHRDFNbEpkdmJWN0VGc1NwVVZNTWlpYTlkNkttdUJSeTNrTG9fV0lDcVdfck1jWk1aX2RkN0ViaXBHSzBDNE1Gcw?oc=5",
-      "date": "2026-11-29T13:18:14.000Z",
-      "source": "InfoMoney"
-    },
-    {
-      "title": "\"O mercado financeiro não espera os fatos: ele precifica expectativas\" - Por Fabiano Mapurunga",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEM2cEc4aXJWTW1weUtsbzdfMndpa1NWRHVHU3ZNYlpmY2hLUUhkaEY2bEtLWk9FeF93bTZ3Z3ZSQUstNGYxOF8xaGVBM3plaEtPWHhqZDVqenE0Wi1EMGVCVHRGRUpiWE1RNzRscEJsWURXMUZvc0otb0NqTlV4V1lydEptbG8zajhNUFFzdWZwWWdSSEgxZ0VoMFJJUnB0cEd3RG5fa19lVl9yYjBXSjdCa1F0SWM?oc=5",
-      "date": "2026-11-29T13:00:58.000Z",
-      "source": "Blog do Eliomar"
-    },
-    {
-      "title": "B3 e bancos criam stablecoin em reais: o que muda no mercado",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWpSVGJXUFBkVy01UUdzQzk1SzBrMkZVVWdJTC10ZXBfd2dYMDJPX2NoT1o4RUJ0WnpuQjJ4RWZYLUE1ZHd6b01uZi11WTE4NEF1dUZlOERGYmpjcHlxQTNoekdqN1NidHQtWDI0eWdCWEMteF9lYzY1UGRKOVQxN2p4aU9zbmlHUzkw?oc=5",
-      "date": "2026-11-29T12:35:45.000Z",
+      "title": "Trabuco e a Selic: mercado já precifica cortes em 2027",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY2x5ZjJOR0xvSzRZNlVqMUpEZDFJNkM4aVBoc3drMEV5UkRBOUk3R1BvZXp0VGRsOW1uMEVZeF8xakZXQzJuVHRiQXp4VE5GeldfNHpWWGp4VlV2M2RsLXpULUxpUWc2V1JBR09JZkU4M0lsald6cTF2MnBtemFSQ1NVMA?oc=5",
+      "date": "2026-11-30T21:35:35.000Z",
       "source": "BlockTrends"
     },
     {
-      "title": "Fundos imobiliários: é hora de investidores e gestores acordarem",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNby1YZVFhZXFrNHNOYXhVeWU5Q21fbll6QjVwZmFtU0V4TnlYX0Fwa3ZWbDA2RjRxVF82dGlaalBJV3VqRThWQVlyN1UtZGVKdi11UkdGZ0E4ZXFCQkcycTR0NmRHOWh5d1Zmd3loYU1Kcjk1VnRxUkJiUjNWNVh3RVU0NXdVQ1pMMTZhZDN1MlBNTkdnR3E2a1pidHozRDNLWnp3ZmtudVhkUkc4NnlmekZvNA?oc=5",
-      "date": "2026-11-29T11:00:00.000Z",
-      "source": "Seu Dinheiro"
-    },
-    {
-      "title": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
-      "date": "2026-11-29T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista.ghtml",
-      "date": "2026-11-29T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
-      "date": "2026-11-29T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "‘Cisne negro’, dólar em queda: o que o mercado diz, em palavras e números, sobre Trabuco na Fazenda",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3RtRHFpWGZTaktWcU1XZk9FNC1IeWZnamQ3b1FTcEdXUTBOMG1hanNHS3RlNVVXd2RNaU85R29DZXo3a3ZKWVppUWtXZnpZQlBqNzlzcjNhVVVIeHdhTXg4anJ5d1hoYjJZUnY3LTdRbzlOQjhfRWFoQzNITFdReFEzMl9uSDVwUVoya29FUDluZ3lDOGdJTTEycC1EenhGNllBdWdYbzZNd3RZMWlaLUNzNGF1TzE0REw3czlNMGZTWVFJcFlvZjBB0gHPAUFVX3lxTE9KOUNNbDRPbEJKekM0OEVVVm5QYTd6VmY2RGd5bmVpajJfejVUY09jWTQ3QmhwcnYyeTYzN090ZTJmUkpVYzNlVFNlakZ5WXdVcHU0WlJyWTVsTUxZenZyT05GX0VrVTVLZm9ORVZ3WWNjZFl2VHpZeUF1LVFveDktTTJMbFUzWG5SeWxOM3FqWUJhSG5KRDR0RVpVaHp4WTMtYzVsamdDYmFuSmFFRjRiZ2JISTVINk1FaXdHT2l2Zmd0RWdXa3pIN2xuV1E5NA?oc=5",
-      "date": "2026-11-29T08:30:00.000Z",
+      "title": "Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSlZ2V3JqbkYtbFB1MV9aYXVLdDZEczJYX3BtWnVYTjBmN1ZjZjR6R1JlUzlROEdJdjQ5NVJRdTN5N29pQy1oOUZSczRNUGtsdm5ycThXUklyU3JLcjMyX3Q0WHdsWHlnNExjUkJLMzJOQU9hTmk3VkV1YkpxSHpTc3hvV2RHQWtoWDFQcEpWYjU4U3hXT2FKZFRFMFNtcEF5UUR3Y3ZKOTZsT2FfS3B2WFVwZy0wNVQxclZRTWVwa0pUVkY0Sl9KYnFWZk1ucEdteUUyMnMwQ0tMRnZlV21KV3JWdw?oc=5",
+      "date": "2026-11-30T21:20:00.000Z",
       "source": "Estadão"
     },
     {
-      "title": "Por que o dólar disparou e o mercado financeiro está em queda de braço com o governo?",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFExa1dQU0ExLVo0TjlnNHduUGZmdmQzWlBSeVItWG1IbmU2U3VXaUJjdUVKcy1GVnplWVl4eWJFMk1xM3FLVENwR3JFMXhoME9HNFdYMFVFbHM2V1lsc2hKZzNNMHhZN0IybzdXZXV5LVhOaVZSa0ROcTZEVVJtYXZiSXduZ3dDUWNIQWZhbktDbTBXNENCMDU2WDZfN0d2Yi1ucWhHS3pDdjA?oc=5",
-      "date": "2026-11-29T08:29:29.000Z",
-      "source": "Rádio Guaíba"
-    },
-    {
-      "title": "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
-      "date": "2026-11-29T07:01:48.000Z",
+      "title": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+      "date": "2026-11-30T19:11:26.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
-      "date": "2026-11-29T07:01:46.000Z",
+      "title": "CVM pretende regular mercado preditivo até o fim do ano, diz Otto Lobo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU05TaGFqZFY2Ni1Ka3BER0FFRjhGWks5ZGpfR0lhdWRCel9FZlMxM0tIYnd0S0VZVGVxMWk5ZHB3ZHdHRUNpazRuMDZKcUQzcDREY181dHVqaUMxOGdqbi1wa0lmdEJTOGlwS01tcHhCRDdOU0hnM3Y2ZFp6cHAxelpQeWYwR3JtNzhHYmZsaFVXdVpqeGg4QzhOWE9KbW51eThZNm8yOW9QV3dS0gGyAUFVX3lxTE42UXZMUnZtcFY1OGJKVHVsNDg5ZXV0Z1VZc28zNTU5MTU4elpJRXpPX3R2d3dOa0I1WmFoYjdWQVRGQVhoZVBjRzB4WV9TRVZjdUVMZ1RqN2VCMFpNX21kSTd0OHFMOEVTQ29GVWdfWnY5cy1QSEhCcTgxQ1owNTJmMHFDRDBVOEI2V1RpOVJKUXo4bXJDRG0wUUhCTXA4SmotTFNaak5DUzRtc1VZN1g5R2c?oc=5",
+      "date": "2026-11-30T18:56:48.000Z",
+      "source": "InfoMoney"
+    },
+    {
+      "title": "Trabuco na Fazenda pode tranquilizar mercado financeiro, avalia professor da USP",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcm5QblRhSHhvRVQ2OC16NVZsTE9ZOGJEVWZpbVM3MVowdUNJWGVZQkpOMTgyM2t2SXl3T0hWZU5OVTZNOXMxVUNCS2dQQmNQZFZ1VHlDc2NwRVVuZXBaSWFmTWxoaUlWT3VyUUprazh0SlMzV3dFMHVXNWxHRnhZejVZVXMzYnVUVF9BU3Rpc0J2RlJxU2JBZXlueHhMWFlNZkFRX3FJSmhLNUlRaWNtcXFR?oc=5",
+      "date": "2026-11-30T18:01:00.000Z",
+      "source": "Jornal da USP"
+    },
+    {
+      "title": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+      "date": "2026-11-30T17:43:23.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Entre ajuste fiscal e benefícios sociais: o que esperar de Trabuco na",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbWU2U1pic09rWnNtX0kzWjJJMVpMT2RQSDdCbXRNOXFwRWJSREVzU1h5M1ZEYnpyX0IyZzVwb0Rjclh1LXdQWktuNEZxWmdLeDVRUk9pWlhtTFpRcWNCT1M0Y3ZJVHM3TWg4YnNmU1NrWEJDVWVWeXRUQ29rSU92dW94b0JnQ0JhWGVLOVFuZUxqQXVfRkQ5ZlE4Z1l0UDJHeFhzQ0VtQnM2cno3eDBKN2hxM1JPcVZ6Qi1kM1FuNGtBVHVmcGU5X0ZyMkZxSllEV3N0aWNuNmZaM0RrR3g4cQ?oc=5",
-      "date": "2026-11-29T07:01:46.000Z",
-      "source": "G1"
+      "title": "Mercado financeiro ou finanças corporativas: onde a carreira de CFO rende mais?",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbG02S0k0ZmlPUUZzYTVJcXowdHlKU1Bhb2NtM3dKNEE1aG02NWo4ekhzcUVjYnJxRGt1WXdiRVhaemQzWjk4b3pqQ29yb24xUWgxVGlrMjV6TTRsTXlZcU1yekFqRHVCT0lJUU8tdlJTYnB3c1JSSGNuSVVUclBGVUJLbnQ0ZXIzZzhmT1NhN29lY25jaTB3UE9tWHdZTDNGYVJwOUx1djU?oc=5",
+      "date": "2026-11-30T17:08:10.000Z",
+      "source": "Exame"
     },
     {
-      "title": "Preço do tomate dispara no ES com chuvas, falta de mão de obra e alta dos insumos",
-      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml",
-      "date": "2026-11-29T07:00:00.000Z",
+      "title": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
+      "date": "2026-11-30T17:06:53.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Para que serve o carimbo na carne? Preciso tirar antes de comer? Saiba o que ele significa",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/para-que-serve-o-carimbo-na-carne-preciso-tirar-antes-de-comer-saiba-o-que-ele-significa.ghtml",
-      "date": "2026-11-29T06:01:11.000Z",
+      "title": "Com Trabuco no comando da economia, Lula sinaliza continuidade da política de ajuste fiscal",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSmhWb3hEblBPR1VKal81c3NfYnU2ZEh3WG1LbDRheElsalQtU1lZclZ4OEhqNnR1bjdTMjFoTzZZZjNtT1VyYW9GOXNvcnplTTRvNmlRNzFYOURMd1NzXzRnbTdjNGpwMUZROGNLdU5yQ0VQWGlWVXhpU3B2dDE5N2czVVZPVkxIdU5rRmVPVEQ5eTUwVFhHNnRab0ZTVWoyQzJBZ2ZweU9YU19xUGVUZWt3Z1pyc0RXLVZwNlZON0VvMDBPc0ZhRXVR?oc=5",
+      "date": "2026-11-30T16:36:10.000Z",
+      "source": "Sintrajud"
+    },
+    {
+      "title": "Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml",
+      "date": "2026-11-30T16:16:54.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
-      "link": "https://g1.globo.com/carros/noticia/2026/11/29/ia-no-carro-vale-a-pena-o-g1-testou-o-gemini-no-renault-boreal-e-conta-os-pontos-fortes-e-fracos.ghtml",
-      "date": "2026-11-29T05:10:38.000Z",
+      "title": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+      "date": "2026-11-30T15:47:09.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
-      "link": "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
-      "date": "2026-11-29T05:10:29.000Z",
+      "title": "China vai controlar exportação de robôs com pernas e articulações",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml",
+      "date": "2026-11-30T15:11:11.000Z",
       "source": "g1 Economia"
+    },
+    {
+      "title": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
+      "date": "2026-11-30T14:54:58.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Apple retoma linha vermelha no Brasil; iPhone fica de fora da coleção RED",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/apple-produtos-vermelhos.ghtml",
+      "date": "2026-11-30T14:30:21.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
+      "date": "2026-11-30T14:13:21.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Boletim Focus: mercado eleva previsão de inflação para 5,17% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjItS3BQWTVHdTRpQnhsRXloMnl6QmxtVjVDajMyRU9FZVlySHJsc0l3QmVUNWxuRENPa3pRSEpVQ2J6SWlsblZzZm5LblJVcjRBZWRLREJTVlA2RUd0YXlScEttYUZDOEJtUG5sOUszMVFGUDdpNThLZGVPLTdOQXZjMlhlc2NwZHZIUzRmTEMySmNyanpWb3Y2ODZPYzFfSVpjNERRQnNPYy14VFE1a016U09yaDBQZFk4TTdlbUlYeURJeExoXzJ0SXhqXzNMbTdYdjBTT2Nhbnc?oc=5",
+      "date": "2026-11-30T14:10:00.000Z",
+      "source": "Agência Brasil"
+    },
+    {
+      "title": "Embraer anuncia nova tecnologia para decolagem em aeroportos de pista curta como Santos Dumont, no Rio",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/embraer-anuncia-nova-tecnologia-para-decolagem-em-aeroportos-de-pista-curta-como-santos-dumont-no-rio.ghtml",
+      "date": "2026-11-30T13:32:30.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Segunda-feira, 30/11/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjlra1BMcUlPLUhOMktJY01EMS1aRDdfbWh1Q0tDVXNxVi1aLThscXVpdlZITnJWak4wcUFSLUIzMDA1cnhBUXhKMWpNS1lPWWRZZmktd2h1bzJlX1N4Z2ZSYVdrYlNzVzkybDlLZ3NqcHFLalI2OUZhZXF1YXNuRjBRNDFuQU1GdU9jMEFlMG5WSTBocGR0cWNzQTI0MjY4OVUycVZOS29KOUZiWVdoS1g5OG9TRXBNX05hNUV2dWNWMTAxWng3N2tkWDA?oc=5",
+      "date": "2026-11-30T13:10:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "Timon divulga nesta terça lista de selecionados para crédito de até R$ 5 mil sem juros",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFctWlFVSm15Z0g2UmlOOHVpZW4tbGJLWnVISVNEMGpzSXJSOWRDWWtBTlB0V3ZUQmhsN1U1VjVsOTkzd2pwbGxvR3NkQVAtcnRCOVBJLXMxa3ZRZ0o1cVVIZ0RHbmVXOGkxWFdsNHdkS09CUFE0eDBBSWo5REJuOUNna3hyNHVoa0RpREh4eHpPT2dVZGVpMlpVdHlEQThmVFl0UnRVREVDZVJ6ZXdr?oc=5",
+      "date": "2026-11-30T12:35:27.000Z",
+      "source": "Prefeitura de Timon"
     }
   ]
 }
