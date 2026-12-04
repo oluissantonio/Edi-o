@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:34:14.461Z",
+  "generatedAt": "2026-12-04T19:00:27.759Z",
   "indicators": {
     "ipca": {
       "month": 0.14,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.5912,
-      "change": 0.40584707107710616,
-      "ref": "2026-12-02",
+      "value": 5.6934,
+      "change": 1.5499866226701147,
+      "ref": "2026-12-04",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "A Bolsa teve saldo negativo de R$ 8,9 bilhões em novembro, o terceiro pior resultado mensal de 2026, segundo dados disponibilizados pela B3. O fluxo de saídas só foi menos intenso em maio e agosto. O movimento ocorreu em meio à volatilidade provocad",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTW9zeHVFd1cyU3F4c0hKek51bDFpNkxaaHZKSmRJazd2ZkRCOVJFbmVvdUhuMzRYRW5MTl9xWk8tMV9xX295ZC1SaXpLV2IzMVE?oc=5",
-      "date": "2026-12-03T12:22:40.000Z",
-      "source": "Instagram"
-    },
-    {
-      "title": "Contabilidade ganha destaque no mercado e abre caminho para carreiras com salários de até R$ 93,5 mil em 2027",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFBieFBRZlpJd3ZZZTlOdXJubkVoQ19JLW54MTBHd1JNTFJ6V2NnanY2em8tRTAtSS1hSzd2Sl9Xekh6WlMweXp4TmQzWjRwaHJpb1Ffcmo4RjJoQVJCQmpqSWJVRjhuLTIwdGYtemtKR3gyNUpfdzhMSF9DbmNmYXBXbXdNMGl4elJmcTU2NjBzWk9WUVdjMGpBbUFZRnc3cG53Z1h0LXhPbkxiRWRsaDRzU193bDRGb3d1eThSTVp3WlZYUUtqU184M09tSmwwRnc?oc=5",
-      "date": "2026-12-03T12:20:58.000Z",
-      "source": "::Conselho Federal de Contabilidade:: |"
-    },
-    {
-      "title": "Dólar abre em alta com mercado de olho na produção industrial brasileira e nos dados de emprego dos EUA",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml",
-      "date": "2026-12-03T12:00:01.000Z",
+      "title": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "date": "2026-12-04T18:26:09.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil",
-      "link": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml",
-      "date": "2026-12-03T12:00:00.000Z",
+      "title": "A indicação de Trabuco não encerra a guerra",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LNDZfMGJQLWFXbFFjd1VrdUNoWno2VDBlQlE2VGt2bUtxQXo0UndlVks2MWx1emVFSFU1VE1XRGtXdkdRbDhtdm1jWGh3ZlNRcFhobjlZLWZia1FjNXBCWG5sNUliT2JqUjk2eXI2WUI0SDBKYmcyR2hybGQ?oc=5",
+      "date": "2026-12-04T17:56:46.000Z",
+      "source": "Diplomatique"
+    },
+    {
+      "title": "Emprego nos EUA e ajuste fiscal dividem o mercado: dólar cai a R$ 5,68",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONEt6RzRPT05HMEZzdk4tRy1vb0hyRmVSWVJhLW5LZlNlcGR3VF9PY29PUWNoUFBLNWFQVmhDZW80WmFDZTdDMTVFLXN3QXN0ZHNNcnJGdGkwa3BiVGphSTZ3T3RncDZxUkN3YVloZ053amNVa2NzZ0pXWUJZWmZMNHYwck14bUlQTlJiS1paemFUeHdHRVR4WU5WR3AyQl9NMkFaWTJLek9wWVZM0gGyAUFVX3lxTE9NdlYzbm1WMno1WVdQOTB2RjkyOTJQZ1hxWGZYUi1DWm50MWY5S1FiQUhuMGJSYzFyWndPVlJBNGNCcGlfMEkwUk01ZW9LdWhUSE1UTlA1Z1RsSkJFZzU5YmJ6empsTkx5Y1J6clF0MC1sUEg2cG1NZ01jQTRmT3BMOWstcGo2UVNod1VLSTljdEZNN1Q0MmYtOXJwWmJ0ZnVLakxweC0tLVMyLU9YQmxxYXc?oc=5",
+      "date": "2026-12-04T17:38:04.000Z",
+      "source": "InvestNews"
+    },
+    {
+      "title": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
+      "date": "2026-12-04T17:37:36.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Poupança? Veja como começar a investir em outros ativos",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbVdycHBTcmhfWm9HWXQ2bnM1d2xFQXJTckFGOVFxZU5sdlo4UzdsMTNXZkNaY2p0aXd1UmE4OUFXRG1WZVV6d3Rubi1XVmxZOENWUmNTVGpWb3ZyeVNvbk5wWEFrSXNoMlh0NXluc2E1NW1zZkpvckY2RXg2MUljem4xX0tCUzRFRFEzVWlqX2Q4TVhkd3V4WjdpR0MtOXZuaTMwdUh5cWlqYWtQT0lzWl9nd3ZiUEdrRWhwdldlOXNIY2I5Nk9zS3MtYVVONnUxRTl1YVdqY2gtZXRhM1VROWZWWUI1SFUydFlRV2QtRGI1eXVyR1BZdl9WQ1ppcDZTQ0FDZXZkYTdGV1hERl9Ccg?oc=5",
-      "date": "2026-12-03T12:00:00.000Z",
+      "title": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
+      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+      "date": "2026-12-04T17:33:26.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+      "date": "2026-12-04T17:17:05.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "O trisal de Warren Buffett: bilionário dividiu a vida com duas mulheres por décadas; entenda",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/buffett-trisal.ghtml",
+      "date": "2026-12-04T15:57:24.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "ESG: O capital aceita financiar a sustentabilidade?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0xwT0R2ZVdYTEc1Y3I0OHJiSFFDRTB5cmROVEd1Skw2VFRLM3BQdFJnQWR6RXlGZW1CdWUwMThpTkZQYkJMRElsdTZOVUtmMVlNMENCNXFIeUpzWlM0UGkydDVHcUd0N2VqNjdfWUJXNWlkSXkzUkpRbndUYkhRMUNPX3hnZ0t2cUJnZDdlOVFoT1lRdUE?oc=5",
+      "date": "2026-12-04T15:37:57.000Z",
+      "source": "Outras Palavras"
+    },
+    {
+      "title": "Supermercados vão fechar até 2h mais cedo no ES com fim da escala 6x1; veja horários e quando começa",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml",
+      "date": "2026-12-04T14:51:30.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Dos 178 mil aos 170 mil pontos: mercado desconfia de ajuste e Bolsa cai em dezembro",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk5GaDBjaGdoUlR2RDRKZ1hRZjg2bk5IOXFuQ2h3bXozUTlmOGVOUGxZY3QzM24zNDhpS0VUVWZwN0tvOHlJdDRoLUc1NWhrLWJZWDBONEtOd3huVkVMVF93NXpvWGprWC1sOGJTTmhIT2NOaWdCUTJncUJtcG4tMkN4cEJUZk5GdlpaN0ZSbl9kbzh6RFh0XzBFWFVNQXdubTI3RXZxSmpPRU9ROVM1U0VyVm1Oc0J5TDRaaTBPbG_SAcYBQVVfeXFMTVpTbnNIc09MQURLdlVkRUhRZGcyMTFacmtWZzdXNHE1VUpfbGVsWTNxZ1BLeE9oVUI3amVidlZFQnN5LURZbFJhVlZWVVhUcGhaOFNPWU5fdWNrRG92YmEtYmk5d2Y5QmJqZFBxNlN3Qm5Yb25ESTFEbFptaEJLN1d3V3daODFkSHF0SlA1eDNFWkQ4U2xyWHJCd0t0S0NabXJNVWFFc2p1b0tad2Y5aVJUckwtLWN4N0g1cHlCem84X25tY0ln?oc=5",
+      "date": "2026-12-04T14:43:37.000Z",
+      "source": "InfoMoney"
+    },
+    {
+      "title": "Queda do PIB muda o humor dos investidores? Veja a reação do mercado",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVlhcWVqSnNHNUhrLTQ1S0RsNWh5NGRzUEVWSU45eExWekhiRENLTUFDSjlOT2FoTGRhRDFkMlFEdUtyOWxXZGJ2THM1UHFPNkRwcGpkNm94b3VtOUl5QUhVbDU4YWV4OTU2VXZ1Y0ZrVWdJS3BZR25yZmhxX2RKWllHSQ?oc=5",
+      "date": "2026-12-04T14:43:26.000Z",
+      "source": "ND Mais"
+    },
+    {
+      "title": "FGC se reuniu com BC antes de comunicar afastamento de presidente",
+      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/04/fgc-decidiu-afastar-presidente-apos-reuniao-do-orgao-com-a-cupula-do-banco-central.ghtml",
+      "date": "2026-12-04T13:59:56.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ibovespa: dólar toca R$ 5,70, bolsas asiáticas caem e mercado aguarda payroll dos EUA",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONFFtcVdId0tjVEFTNHkydGZRRElXTTNhVUs1VnNLdWpxUmFjaHJwX2xRM0NoUC03NE1wOVRydG1SVFhkNm45N2FuUDBXdVBmajcxNVlFZTk3RXZLNGFLMzRUdmdWZnV6YWl2c1VOZkVwczR2clY2TEM3UUV4bnFENmR5NXlGcXdIVjV6VURuczcxN0lOaFVrV1lucTV2TVI1UVJ0Qy0taVRfZHRWblJlVUZiVXFfc0tNcFdRVE1XQzg3cldNTVhuN1NoWGJhQWVjcDlzQjdjc0NTVldTNURJVHo1amVOSmVsVFROd1M2NA?oc=5",
+      "date": "2026-12-04T13:55:00.000Z",
+      "source": "Portal do Agronegócio"
+    },
+    {
+      "title": "Pesquisa em Chicago amplia repertório para atuar no mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFlCcWpLOUowajBmaDNOSmtNYTBDcFRSd1dNcDhKdTB4OTNlQjlLTVBMZmx2NEZsb2VqU0ZrUW5iT2hMTm1zaUZPYmpyOHpXVll4Ri1uWDhBeUw4ZHRjdkNNNjFmRlB6NGlaZGhUTzhZRElTS3U2Y2xSSkxwbE9iR0xLQzVUSUJHN19mbTY0QUxfQlExNERFQk42MzdzVTlnR3pJN05OOWhwMFlCTktrdXBGQTNPMFFhMG9OdFFGRUJrZko0Y3VkMg?oc=5",
+      "date": "2026-12-04T13:48:00.000Z",
+      "source": "Insper"
+    },
+    {
+      "title": "Dias melhores para a bolsa? A economia e os mercados com Trabuco na Fazenda",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUkNXZ29UdTZlMkxERkpRLWFYOHFhRG5FcGF5dzMxY1lQWmJIRlJ6TXZTZWg4X2h3Y19sUWVyTXFCdmVOblJQZDVJVUl3RjREd1l3VUd5TUtFd0Z1bjFhSExZR1JqUk1aaVdaZ0g1NzM4MnZRUXpNaU9rS3VKSG9aTlZUSXZCTFlUUEtiUEpjRFQ0MEd6NVd4YUVmcEdic0hjR01HYlJORzczZFM3Q0dpZ2lFc1N4Q2VlZmh5eWozaw?oc=5",
+      "date": "2026-12-04T13:15:00.000Z",
       "source": "Seu Dinheiro"
     },
     {
-      "title": "Governo prepara medidas para beneficiar companhias aéreas; MPs serão assinadas nesta quinta",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml",
-      "date": "2026-12-03T11:49:14.000Z",
+      "title": "Sexta-feira, 04/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2FDWUVxRkFBMGloeERjMGxXWC0zOW9mcGdtWWpHYnhkb0dQQUI5RnRIbjJMZzZURVRENlhJYVVTYTdJaEQzLTVDWm9Tcm4ybzE0R1ZxRy1LMlRlekM1bGJCTGY3Q3BrcDJocHhxZjk1WUhNeXVlcXZZeF9yNUIxWE1iMXg4Z096TEhtLVJ1MEM1V0FxeG0tc2dBcUdHb1ZtV3FhdUxNZFlqeDBhMjZRcG9WMUFleTNqbWFwdHZaT0VHQlF1eTNUX09ZWV9uNEk?oc=5",
+      "date": "2026-12-04T13:13:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "FGC afasta presidente após divulgação de conversas com Daniel Vorcaro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml",
+      "date": "2026-12-04T13:11:13.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Meta pode ser multada pela UE por não proteger usuários do Facebook e Instagram contra golpes",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml",
-      "date": "2026-12-03T11:44:06.000Z",
+      "title": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml",
+      "date": "2026-12-04T13:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "México limita importação de frango sem tarifa e excedente pode pagar até 75%; país é um dos principais mercados para o Brasil",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml",
-      "date": "2026-12-03T11:19:06.000Z",
+      "title": "Proporção de jovens que não estudam nem trabalham é até 7,7 vezes maior entre os mais pobres",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/proporcao-de-jovens-que-nao-estudam-nem-trabalham-e-ate-77-vezes-maior-entre-os-mais-pobres.ghtml",
+      "date": "2026-12-04T13:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Estudo identifica alta atípica nas transações via PIX em 66 cidades da Amazônia Legal",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/estudo-identifica-alta-atipica-nas-transacoes-via-pix-em-66-cidades-da-amazonia-legal.ghtml",
-      "date": "2026-12-03T11:00:08.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml",
-      "date": "2026-12-03T10:49:03.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mercado homenageia Warren Buffett e exalta lições deixadas pelo megainvestidor",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkY5T3VlWlk2ckwwZEVOdUN2US1NdXh2bG41VFBRRHFKczFwUHdEeGpVSzlZVlVpY0phOGJHOWJDOVhBRHNwQUNnUVhEM0lhcDNqUWhjZXBORXBFX1BIN01WekJUUlhoYVdKeWMtUXpxV1VYczlzOUJGb0lqVDJhOXFoMTdZMTR0U3N5b0lGM0JzT0FxMVg2Vk1FMmt4R2JjeDVMS01ONTF3bDkwUDFMY0Q5a1lDV1R4WlQ3dEhoVU4zQ19VeVhvb0pldWJCaUJjS2IybTZTakdBZw?oc=5",
-      "date": "2026-12-03T10:43:40.000Z",
-      "source": "Fator Brasil"
-    },
-    {
-      "title": "Thera Funding registra crescimento superior a 15% ao mês e amplia presença no mercado de mesas proprietárias",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTnpZZVpFWFBwZDRpQjdWelM1eGZFUVN4RGdHY1BSdS1sMldRY2tSckNwaVo1cURZamdlMkJvMEppTHNNTjZVUm4tMjVlS1JBZ2FycFJRcUotMFRycUM5ZjhJRXEwQVBxaXNaMWZvSmhkdHB6elk1X2pIZFNhVWVCaVo5b2VseW9wM1UwbUFQN2FoWHJFcDFpRGtRUktHUVFfdS1yb0poSnh3ZjhxekN6OUxHMjFXQkdON1NzV0NaN2VZaWdWNVhSNmpQLWdwX0laUzVnV2RmamxCbG5aaFR4N2lGXzU2UGhqWVNuc2RqLWJSbllaQ0ZzX0xEZ0hXUXljLTBJS29GOXJGNEpla1HSAZwCQVVfeXFMT21lM1R5em5Nb29WYk9PZVhaOWZKQjVFSzFTMG82M2QxblA1Y1g4dFBmYlF1MVdMRkR4dWxyd1BUcEpKeWYzMWVUN2FUcW9FZUU2Rlp6YmcxLXk5N2dZSGtkY0FnTV9zcThpbUsxbnJFR1ZkTUd4bVJCU2RvVkoxN3N4YUN3SnYwRmNnNm1iOUxzOEhoeXk5WERJeUlRcWpPUGxWZ2hfakhSM0dFSG5ocTBwRGVfYV9XR2huZXlqSmtvNHRyQWNfaEt1eXlyclZJWnlpNC1DMVl3TG8wUWJkRG1sZWNJUTR4bktvbmNld2JyVnd1d1dqSVY1N0FiNUUxdGJRLWFIY2lyS0Y4eHBFemtjMWV5UDhiSHJuUlY?oc=5",
-      "date": "2026-12-03T10:21:14.000Z",
-      "source": "Valor Econômico"
-    },
-    {
-      "title": "Do Mercado Financeiro À Pista de Dança: a História da Baila",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1o2QXFBUGZlTGR2czBSb1hrZXFJd1lpM1NZdmtiNm55UDVIbjBJSW5rTlFHaENnOUdQTHRmN0t5R1pkVDBzdW1Pb1ZiQVdJTTBJTW9Lb3dHT2N5RmdweXhYZUNmbEdmaV9mMzV1ZDRXWm4yUVpzOFZmWUlCWlRDQUluSmR5Rk96QTRxbEx6eURWa1Y2U0JqbUtYanlmUTNINy1z?oc=5",
-      "date": "2026-12-03T10:00:00.000Z",
-      "source": "Forbes Brasil"
-    },
-    {
-      "title": "É #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amazônia",
-      "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/03/e-fake-que-banco-do-brasil-tomou-calote-de-cpf-fantasma-dono-de-112-fazendas-inexistentes-caso-envolveu-banco-da-amazonia.ghtml",
-      "date": "2026-12-03T08:00:03.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/03/efeito-trabuco-por-que-economistas-estao-mais-otimistas-com-a-economia-apesar-da-queda-do-pib.ghtml",
-      "date": "2026-12-03T08:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Privacy passa a ter vídeos gratuitos para 'bloquear' a vantagem do X na divulgação de conteúdo 18+",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/privacy-passa-a-ter-videos-gratuitos-para-bloquear-a-vantagem-do-x-na-divulgacao-de-conteudo-18.ghtml",
-      "date": "2026-12-03T07:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "DAY TRADE 03/12/2026 | Abertura de mercado e minicontratos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXc2LW9vMHNMdmxReGY1WFZNSEN5bGtsSU5aYUJybDhpY3A4WXowMEFRQkoxcDliNWZaLVdfSlcwbU9qb3BkaXdVVmpNNWNqZGlhdTlsUHdsOG1aZExIeE5HQ1pnUHlIMzBLdGw4X0Zzek52ZHhoLS04WmNMeEhkV3EtakhYb2NqUE5BZmFVR2F6aGVaUjJGc1Z3VkQxV3AxekZ2SnQxSV9KTEtVU3drRDlDYw?oc=5",
-      "date": "2026-12-03T05:22:04.000Z",
-      "source": "XP Investimentos"
-    },
-    {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZV9JSWd6VlAzN29LTUNXeFIxVWRmNEpDY2J3VHZaT3psRUNndFNJTzRHQlZZX3VwenZDVFNSSkVHam5XWE9uWG9nRWlZMGpBMnpmb1VzdGRWU0l3M1V1Um1uU2lINFVNMTEzc0hrY1dqemVadG5XaUltYkxxamV5ZmYxbDJOZFlRV0NEa242MllzVTRpaXhpNDM4ck1qR0tvMk5Z?oc=5",
-      "date": "2026-12-02T21:33:00.000Z",
-      "source": "UOL Economia"
-    },
-    {
-      "title": "Mercado financeiro gaúcho destaca legado de Warren Buffett para além dos investimentos",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbERaMzdFTEd2OThLWEJER3oxMmpBOEE0R1h2UGdmZ2xSQTFHSXMwYjVrYnMzSkRBd3VnUnM1WXBaQ3RpbVBmRUFfYnc1eHIycEZUV1BTQUZGaVRQbkNQbnF6S2IzZzBxNHV6dWJTcTJmeUpjZ2lzVWxmdlowRHpGcFVqUVN1NEVpSnRsTGRtNDFYcWJNSm14Q2FYbVdic2pWTGxKY283VHNnSVFOSmtRekxkNmRFREl1czBsSVpONTBCQy1kUWRjYXhVRjlzaFNySkFORFBGUEFqejBYVEw0RE1VWQ?oc=5",
-      "date": "2026-12-02T21:31:56.000Z",
-      "source": "Jornal do Comércio"
-    },
-    {
-      "title": "Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVB4MzE2aGtRZEVRN2FRcWdBWEFiRmplWkxnV0t1N25tbENaa0hDTkJ4SU9ORWxYako5ZUxRcWZMLUtOV2hGYkpNMHplME1kQjFBUEpSTEtISE1ERmFYNHF3WUVEWjc5aWQwMjdndzJJNzNocVhxLVgzOGtfSFdJa0I2c1hhMk53TG45aTNmM0swX3JwU3RoV25hWlY4M0FKU2VFcFR1cmdOUFZSZU4zNzVXUWdMdVE?oc=5",
-      "date": "2026-12-02T19:46:00.000Z",
-      "source": "Agência Brasil"
+      "title": "Mercado cripto flerta com o ‘velho’ mercado financeiro nas apostas para dezembro",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRElyZWtRdkxwamNVb2JjZmpMNXJ5V1RSMGhtejZQTWotV3l4RHdpTVI1dkJiejRBMkxFeEhGUXIwdGtobjFOdW4xVE9RMDYtUHJzZEtyWktYSnFpUlBlZmtqMDNobC1wZFg0Ulk1UlhqbzYweF85T2VKRVE4UHNEWGNyTmZzMWRoYmZ0WU1saVNZQ25FQll1Rk5TNmZXOHpJVnRtMlF1czFHRUZ2d2VWb0J0OWJSTFNMYUNpZHZVVFgyUC1XXzZjd3JGOEJobTdBM3BWdDczZ0wyb04zMnhnOUNvZmvSAfMBQVVfeXFMTUEtNHhheUZYRVRzbXRMeFAtMmpmZ1B3ZE9VSThIczZzV0c0M3k4S0NGS3pGQjhFUGFNRWJlLXZ4XzQ5clNDNjJWWTcwTExodmtOYnFvdGM5UlprN0VWb1F2aENVUUVRektIV2UtYzB6djVlbXhhaUo1RDhUWFFnd0hVdS0zT0FPbUhMRGVoMmRJQXg5N24yWGlEQ3FNdVJ1RjdZWngwRWdfZWM1ZWhoQnFtbjc2dW1wa1pBV2N6UTBSOEh5OGhnZ0FTbzFaSmczdGsxMVJlWnR5MWswNllRMlNLb0NuZ1pVeTB6N2hpOE5PYTgw?oc=5",
+      "date": "2026-12-04T09:10:01.000Z",
+      "source": "Valor Investe"
     }
   ]
 }
