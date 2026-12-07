@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:42:44.986Z",
+  "generatedAt": "2026-12-07T23:48:01.492Z",
   "indicators": {
     "ipca": {
       "month": 0.14,
@@ -21,132 +21,126 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6934,
-      "change": 1.5499866226701147,
-      "ref": "2026-12-04",
+      "value": 5.6706,
+      "change": -0.40046369480449767,
+      "ref": "2026-12-07",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Alta do dólar testa apetite de investidor por emergentes",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaHZhWnE4MmNSdmtHYy15YzFhaTcxREhQRTRDRUZLSWlUUjQ1WHVJREVZcEpLaE8zcHNURzRkbnVvaW14TDRMd20yQXE3VXNhOHpWaW9jb3hJNlQ1YWtVQmhOeXdwZnpGSHlPRlhsQjkzQWZIU3FCcm9iYWJIekXSAYQBQVVfeXFMUGZFdXR4eVJkSEtPSnlXRnhMbUNheWhXWnNYTkdseFgtNlNQRzUtVUZtMkMwbnFWMlFyMVFPTWtic0V0a0tyOXZoVXdHSDRvSlp1aWc5WlllVTR4WUg0V1F1ZlBmdlFOZkpoeURKczJteUxhTHlJWUF3QnBRemkyeG5MR3k5?oc=5",
-      "date": "2026-12-06T18:36:06.000Z",
-      "source": "InvestNews"
+      "title": "Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeW9rWl9halgxM1NVT1hGdjJTZmgwdFVzQmtKa1pXRWFwdDdBOUZ6Ujh0NEtJUEhLNnRGdnlVSHh3SERXM0VCenUzckpmX0ozbE5malNxMFdHUGFRRVhLdE5CZWdUaXN1M2N6WDYzVVhEXzZpZ1E?oc=5",
+      "date": "2026-12-07T22:30:21.000Z",
+      "source": "Seu Dinheiro"
     },
     {
-      "title": "Juros no Japão a 1,5%: o que muda para o real e a Selic",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajB4N2JRZ0gyRi1CVjE2cGNRNU5ER2hfWTVQbFNvZDFmb3hqVUlzNEZKSXZtQjVZeTZCU0VzYmQxTXBjTnA5VFhjdGxNSDcyQ2tMUHlOSmxJbkZXU0hxYU03UUJaRkFFSUl4ODN3b0hzY2s2c3hWUGxOYmxzT3NSS1h0SmVoODQ?oc=5",
-      "date": "2026-12-06T18:36:02.000Z",
-      "source": "BlockTrends"
-    },
-    {
-      "title": "ITUB4 - Banco Itaú - Resultados, Dividendos, Cotação e Indicadores",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TdzJFbjEwRFdLbXJ5dFVQZjk0QW1hbjRoM3lHOWRjZXc2b3p0YjBTaENUQy16eTlVRmhPeW1KS25VWEFfeC1Lb3hYbWFOR280aXc?oc=5",
-      "date": "2026-12-06T17:04:05.000Z",
-      "source": "Investidor10"
-    },
-    {
-      "title": "Será que “o mercado” é homogêneo?, por Luiz Alberto Melchert",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWVONXdGNWJTeXItZkFTb2tHVGt2ZzdQUHh4VFZnVmkwcld0ai1VQzRUeXI3MHUxV0JhNnh6dnZuM3pDVFctM2RpMlVWMkdmaGR1U2tZZGVGVnBydlpjMzM5TjN0bTdGNWZXb2FRQVpuTF9TeV9FZVNtRE11U3pua1ltcWFzZ1Y1X1VVRUhiRl9TT2Jt?oc=5",
-      "date": "2026-12-06T16:05:00.000Z",
-      "source": "Jornal GGN"
-    },
-    {
-      "title": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
-      "date": "2026-12-06T14:02:44.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O astro de Hollywood Matt Damon mobiliza o mercado financeiro para levar água aos mais pobres",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblhMYkJCU0tISjdIRE91bV8yTVppemFKZDFndEFVRkxONWI5TUVHS0VJeHN2eTRFZC1VdXFEVVNUbjRjYmh6bVRWZ3FlMzhyYTV2RDZYejREREhFcUtndlZGWmFrX3pfSHhFdnpGWkR4Z21sbk9DTDRxMFZGVkFzaThhb2hyZ1RXOVg1ZUd3LVpuN1VLbV9POXdWVlFjeGRQdjg1MTNLMUZUUTBuRmVKLXYwbnFWOE9sbzlmcC1OcXg?oc=5",
-      "date": "2026-12-06T12:05:00.000Z",
-      "source": "NeoFeed"
-    },
-    {
-      "title": "Como Warren Buffett começou a ganhar dinheiro ainda na infância?",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUx4aHdBVzI3Tm84dmhkYlBmVFFyUF80QTNXWUg1d2F6ZFVHQTlKY21YWW9Ya2YtMEEwWEREOG5CcWFsYWMyd0VEMjRLMEJUdFZFZ1lMWDZuSEhwUHBaVjctZHdOSHJuVUJpZGJNUHh3T0xHQ1R0ZUp3bFhIX05qNlV4X2lzNFVnN0NkT1kwTUJQbmtIWXVncnVsVXYwdw?oc=5",
-      "date": "2026-12-06T12:00:00.000Z",
-      "source": "Times Brasil | CNBC"
-    },
-    {
-      "title": "Além das ações baratas: o que Warren Buffett ensinou sobre a escolha de empresas",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHA5d3pxRW1jM2o1cGQ4REk4bDdOX2ZZVzdlTnlsTHUxUGllZzNGU3o4ZEF4WVJaX0swMFZFYUZUalRHbXhaY1Fzd3Y1aXVMenB2eVNVcUlZb05iZURvYkpOUC1mYnRCSzlWd3lPdFhvSDJzRjdXRFozcmZSc0RGX3VWWjZEQnF4YXg0b2JFdnBDUTJVMEHSAZsBQVVfeXFMTUwyaGYzN3dxeXZzQ3J1MlVXV3FVWjdtdXFuSXJtbXV1aldOcnZZMVRYSVN5SVNVRzJLVDNDVlFTU0ozeGY3WFAtUnFEMVNpMTFkWXROMTVaQTdjQUVkVzFiSlEzb1ljMU9vcm5nWkNIYUFDVTVwbExsRkE2MV80MGFtSWdmWnIzUGNORmd1cGRJSkR3ME4xcFpuX3M?oc=5",
-      "date": "2026-12-06T11:00:00.000Z",
-      "source": "InfoMoney"
-    },
-    {
-      "title": "Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml",
-      "date": "2026-12-06T10:30:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml",
-      "date": "2026-12-06T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O mercado nunca está satisfeito com Lula, mas só a esquerda não pode cobrar",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUlpGYW9ITWNMbURmaFo4aGFSaHlsQ3VFNEU3SEsxVGVVMDM1bVpzTHgtUWhsSjZWY1JjU0tYcmJvMW5iaUNGMmhpM2QyWjFnT3MzSTlPYUQ4VmFYYkVENlFCWlFuSkVfQTFHa1FwVGNtSVhu?oc=5",
-      "date": "2026-12-06T08:00:46.000Z",
-      "source": "ICL Notícias"
-    },
-    {
-      "title": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
-      "date": "2026-12-06T08:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
-      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml",
-      "date": "2026-12-06T07:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "China tenta proibir que pessoas se apaixonem por robôs",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
-      "date": "2026-12-06T06:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
-      "date": "2026-12-06T06:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "De investidor a 'oráculo': como Warren Buffett se tornou um dos nomes mais cultuados do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaEQzV2RJTVg3cXMxdTBTSUpMM3NJeXNMeTg5bWpPTm5yX3lSdXRfQ1N1Q3k2TUYxYXo0V2FDek9YdVJGUW1XSWNJYWs5TjlzWjdVMzRsbXhDOG85N1Vwd1JyY1dYcE5HZEtYUnA5TEs4SVd0X2VCTHk3SDF1V3U0bUw2emt3d1VaNmVaSXRqTWJaZ3BtNHVDbDdyM2E1WTl4ZWtKRWlUUFFPeEFmMF9SRDYzME5hc2VhU2R2RmFIbUV5VnJnQ3F4SFFZa0xqczVsVmdB?oc=5",
-      "date": "2026-12-06T04:57:07.000Z",
-      "source": "Expressão Rondônia"
-    },
-    {
-      "title": "Mega-Sena 3095 pode pagar R$ 130 milhões neste domingo; g1 transmite ao vivo",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-pode-pagar-r-130-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-      "date": "2026-12-06T03:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Anbima lança ferramenta para avaliar como o mercado financeiro se protege de ciberataques",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeUtfbERUS29mSUhEZWJnaTRRXy1tTC04ckhMYVVSc3BnQjNvT3dqaVo5N25ISlY4VjBXV2FXWk1faHRRTEh1SmZZOWFqUUlYMXF6Njh2ZTliUVFsY1U0Yk4xRDlSVjVzdHFCenhVZEtmeWM3M3VNRFNyY0FBck1ockphTmNaSlZaVzdvQktFbkFrcFRMam5mdkJOWXNlWWo1eDFmTFRob1BzblVtNkdLV0lPS0Q0RF9WRXh4YlcwSjdJWWlJVC1ZN3NvMFJLUdIBzgFBVV95cUxOeUtfbERUS29mSUhEZWJnaTRRXy1tTC04ckhMYVVSc3BnQjNvT3dqaVo5N25ISlY4VjBXV2FXWk1faHRRTEh1SmZZOWFqUUlYMXF6Njh2ZTliUVFsY1U0Yk4xRDlSVjVzdHFCenhVZEtmeWM3M3VNRFNyY0FBck1ockphTmNaSlZaVzdvQktFbkFrcFRMam5mdkJOWXNlWWo1eDFmTFRob1BzblVtNkdLV0lPS0Q0RF9WRXh4YlcwSjdJWWlJVC1ZN3NvMFJLUQ?oc=5",
-      "date": "2026-12-05T19:39:01.000Z",
+      "title": "Seu banco está preparado para um ciberataque? Veja o que uma nova ferramenta avalia",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTBmTWEtYUxxV2daN3o4eEY1RXBhQ1hEajRNdFB2Wk9CanN0bElOZkdHcjluSF96ODJMaXVoeUNFWjNXVVg3RHkzTUNOQ0RDYjJVS28ybkFpQWhvRzJ6YzdjOVliazdVUEpNWFUwNkxoYVRxcllLQmp4NEYyUFVsUDladE95YjF2RWpEYmxJTjF3VGRtY01XSHpqT3pNb2R5QlFzXy0wVVZqeDNwdFpzM0Yyd1l5cktSdmJDbWVrVkpUWUJwVlUyZ1NZdV9OUnlnNGVF?oc=5",
+      "date": "2026-12-07T22:03:27.000Z",
       "source": "Estadão"
     },
     {
-      "title": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-      "date": "2026-12-05T17:51:06.000Z",
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTRtX0VUOF9KMlBscEt0RUdyMHdzTzVEQWIteGlHU0xmbml6LUM1S2JObFpHYmZqUjBiWWNUSnU2b1lGcC0xb0ZjNUlMNGZKZHNSWVVGUUNJWEFLLTRPQmo3d1V6ZTdmc0ItYTVzc1UtaDJ6VENuSkkwMWdqTmNfaHZaMEZhNThINFhBRnZOeXQ3YVpubnFtUzh0RHpuTjFJc19V?oc=5",
+      "date": "2026-12-07T21:32:00.000Z",
+      "source": "UOL Economia"
+    },
+    {
+      "title": "Setor financeiro alerta que PL pode enfraquecer combate ao crime organizado",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeDRKNmhRTVVIczIxUTdHWGdPa2w0QktqZmZQbm1Cc1doNEFvQnFkYnd6by1HblZGMjY1SUFfdGhXRGhoVk1TQUU0LTQ1bDJmY0UtblZGUkY5X3Z2XzVFdjgwcWRCVkRhOXZBMVpiUnF1RGxWRkVPMWhtUWI5X3p6VXNlNVltTTZFUzQtT0xKR0hray1WQUZxSHRTZVZJX002U1R6VnlWRG5HU21sXy12YW12Q1c1ek5BcUlaN25YNHhkaVFvb1NzaWhteEtvdHc?oc=5",
+      "date": "2026-12-07T21:25:50.000Z",
+      "source": "CNN Brasil"
+    },
+    {
+      "title": "Alavancagem sobe em 14 de 24 empresas do agro, e juros altos pesam na expansão das lavouras",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeGgybFh0WXlEc2p4YnBmeGZlTjN1MldBVDkycEw1RVU3T0pKNld3MDNUd1NRbl9EdWFid29TdTB3SXlTVzh1NWNrT0NlSVNxMktiU0xuSmNWM1dMTExLYmxnSEF1NUJQb3ByLXVibFBXS1JrcHg2SXNQMm1kMW4yekdEc0M0OVdnTVNPbUxpSG9vdGV6eEJKWjFaVEVONVhJbmxJQlpsdjV4cXc4SGtPSFlwblN5VzRNWDVWOUUxMmUzb3B2VmtSdUxsUlJHdk1WM3pyanNaNm41MXo0M0Y3bEFWMmotQ2ZnT2QxbE45b3NIUmJuQkMwd2V3?oc=5",
+      "date": "2026-12-07T21:20:00.000Z",
+      "source": "Portal do Agronegócio"
+    },
+    {
+      "title": "Pacote do estelionato eleitoral não consegue cativar o mercado",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjhUOEVDYzFIUkpNY0xVOWxPTjJERmNhM0JFZXAwbjlseE5UVTdHUnZ6M1ZQX2tYbGVLSEJSYi1pXzhEUFhwNk9rMjlaSk5yYWxxR2RZb1FYLVpIdGZoQUNTNXNIbmRGelVMOUpXVUlxaHpVdk9ZeVBDN3QwdldfbGhnblVqbVpTMmx2bHZXUWJNRFdBWmZJcENLdw?oc=5",
+      "date": "2026-12-07T21:16:28.000Z",
+      "source": "Monitor Mercantil"
+    },
+    {
+      "title": "Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+      "date": "2026-12-07T21:06:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
-      "date": "2026-12-05T08:42:44.000Z",
+      "title": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+      "date": "2026-12-07T20:44:42.000Z",
       "source": "g1 Economia"
+    },
+    {
+      "title": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
+      "link": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+      "date": "2026-12-07T20:27:34.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Governo propõe programa permanente para combater fraudes na Previdência",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+      "date": "2026-12-07T20:22:03.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Bolsa perde força após anúncio de pacote fiscal e mercado reage às falas de Trabuco",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0FvX09DNWZfWk82RlFPdG5VbjVkelp5ZFd4V3ZoZlM2ZTFwcUxsUkNaeDdRY3pkSzVkMVduOFZSd0doS1VzNVo2bkJlSW5xNXdDbGtjcGpYN0QxQ1dRbWljci0zNmFHNVdHRll1cHVxMHFZc19xSE9ZUVdySWVZdEVxMVN3SWh3Qnd6aUkwRjFCVV85eHgwV2pCeU1hZzBCT2dvaWFmYzAyYW9nYnQ0MTk5TDE5OVAyUC1n?oc=5",
+      "date": "2026-12-07T19:40:00.000Z",
+      "source": "VEJA"
+    },
+    {
+      "title": "Lista de mulheres mais poderosas do mundo em 2026 tem duas brasileiras; conheça",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/presidente-de-banco-e-fundadora-da-kalshi-as-duas-brasileiras-entre-as-mulheres-mais-poderosas-do-mundo-em-2026.ghtml",
+      "date": "2026-12-07T19:14:57.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
+      "date": "2026-12-07T19:12:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
+      "date": "2026-12-07T19:11:20.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Bilionário leva tapa na cara na entrada de tribunal na França e ouve: 'Você é ladrão'",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/bilionario-leva-tapa-na-cara-na-entrada-de-tribunal-na-franca-voce-e-ladrao.ghtml",
+      "date": "2026-12-07T18:26:03.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "date": "2026-12-07T18:24:05.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Brasileira que acusou empresas de MrBeast de assédio chega a acordo para encerrar disputa judicial",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/brasileira-que-acusou-empresas-de-mrbeast-de-assedio-chega-a-acordo-para-encerrar-disputa-judicial.ghtml",
+      "date": "2026-12-07T18:17:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Mercado eleva previsão da inflação para 5,18% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0tGQzYzd24tRTB6bGFIWTlCczh0THkzUE1FZW5tdmNUYnlPQmtJa0NXbGdpbGY4NkZBbGtlX2tUVWVmbUtJQTNQU2dMQVU5UXBKX2lXSEZwVlZQcUthLUlLWUE2bHd5ajNwVzRJVTFOVHdFVWwwMHktQ01HamRvRF9WSFV2RzNpYThVTVpGQUVjRmhUenVDMkw5cXFlWkdDbUtNNzMzUEExczdVb0E?oc=5",
+      "date": "2026-12-07T13:08:00.000Z",
+      "source": "Agência Brasil"
+    },
+    {
+      "title": "Segunda-feira, 07/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU3pPNDQ5WVBXcEs1OTJUazYzWWV2VjhNVlRHejZZR3hJTnVrSjFSX3hudU5Ib2lFNHlRTV92NlJuTTJVM3MwVDJISk04QUdJYlFXQUtsbW5MUHVOSnlvVGpJdWVjZFVHdGZ4WDBPanVUNHJkdmpGMnd5cXllX1dTc3c4X0lDelFLaXotenhmaWo4Yy1wTFhvX0ZpOXg1N2UzMEJBOGFTMVN1VllZX19XNUgwdjF4WXdGMjdfekx0VzI5ZXNWdFJZQWx3UDB5aFVjOFE?oc=5",
+      "date": "2026-12-07T12:08:00.000Z",
+      "source": "Jornal do Brasil"
     }
   ]
 }
