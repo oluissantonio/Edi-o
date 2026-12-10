@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:55:43.442Z",
+  "generatedAt": "2026-12-10T00:52:24.868Z",
   "indicators": {
     "ipca": {
       "month": 0.14,
@@ -8,7 +8,7 @@
     },
     "selic": {
       "value": 13.75,
-      "ref": "2026-12-09"
+      "ref": "2027-01-27"
     },
     "inpc": {
       "month": 0.22,
@@ -21,126 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6706,
-      "change": -0.40046369480449767,
-      "ref": "2026-12-07",
+      "value": 5.6853,
+      "change": -1.51231680698472,
+      "ref": "2026-12-09",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
+      "title": "Câmara discute projeto que aumenta impostos de big techs",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "date": "2026-12-10T00:38:12.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "OPINIÃO | ALVARO GRIBEL: O Banco Central manteve os juros em 13,75% pela segunda reunião seguida e não deu sinais de queda no horizonte próximo. Esta semana, o órgão recebeu duas más notícias que vão dificultar os cortes nas próximas reuniões.",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45QlVQRWJ1WGhNQlBvMTJFa19XckRnQ2RER1JNUmpiR2JfT1JrUG11R1F2MjB6eHZFN1h4RlEyLWFST0RTZzNtcGNRVUx5X0Q3anc?oc=5",
+      "date": "2026-12-10T00:35:28.000Z",
+      "source": "Instagram"
+    },
+    {
+      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEZZUjVXUXp2NjRoZkhackY4eXd4VzJ0aHkyLWEtTEdGUHF1Z1BKR1hxeEY4NFBOSm9aUHlSX1E0UmJ2eWNwMldEcWQzT2VpVjROYVdJRENWank4M0FxSGxvZ1ZuMlZNS090TTR0Q015dmI4Z2VVM2FtWFhGZ0UyeC00TjZPUlMydVRWY3JGbHE5bDJzcXh5UG1GTFJVNVcyRUU5Zkt2RDZCVGx0MEVyOUp0Yk00T2N2T2RHTnBiY3FieVpBNlU4?oc=5",
+      "date": "2026-12-10T00:28:00.000Z",
+      "source": "Agência Brasil"
+    },
+    {
+      "title": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "date": "2026-12-09T23:53:34.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+      "date": "2026-12-09T23:19:17.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
+      "date": "2026-12-09T22:17:06.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
+      "date": "2026-12-09T22:06:55.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
+      "date": "2026-12-09T22:02:46.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml",
+      "date": "2026-12-09T21:54:57.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
+      "date": "2026-12-09T21:54:31.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Brasil critica decisão da UE de manter restrições ao frango e ao mel, e avalia retaliação",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
+      "date": "2026-12-09T21:52:37.000Z",
+      "source": "g1 Economia"
+    },
+    {
       "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWJpQlRvcmNWa3ZfYnJnWGljV1R5WEwtZjQxcDFYd2ZpTnJHT01lbXdYTGxOY3BrQlRpZDljdFUwbER2VkZGeVhwdEhlWU9KVXF1TFpXZGNsOVk4eC1xODJEaC1ubFNGaTdPR1p4clZRa1doTEZvWTRmRlFGV1lrLTN6ZFZfUzV0bVRHOWc2TzNMNXdrZXgwMVNETmVfUjZ5Yy00?oc=5",
-      "date": "2026-12-08T21:33:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkotdlY1YklKcGlUUmVGSzl3dlFOdVZYU0xid2JfSkJIX1F0WXBCVUlMVnFQazJHXzdKNmhyZmRKdTRzSG1ORjlBNXJPNW40blNVRlN1a2pTZEpLUVo2Y0pGWC1uci14eEoyLXBicWgwNWNjb2ZlX2VSaGdqTWJWY2xBeVFoMzZOWDNhdURJb1V3WC1JakNrVE5ZbEk4bWs3d3NN?oc=5",
+      "date": "2026-12-09T21:49:00.000Z",
       "source": "UOL Economia"
     },
     {
-      "title": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
-      "date": "2026-12-08T20:55:42.000Z",
+      "title": "Carteira Fator | Dezembro de 2026",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk1uWWN4d3lJQlhEeUIyaEhlQ2pONkl4VkNmSUtsU0pTWnBtWDZlcUlQdlh5YTFCTERZU0xpQ3hpNEl3OGF1UmdleW5oZ19LaXdIdXVMc2pFMEpxQ21wdXA5bG1aYm9kcGZOOVNpTW41NXhPUG1GVTZ3bkNsSTd3MW5wQWs4QlJvdk9pQ21kaUw?oc=5",
+      "date": "2026-12-09T21:18:17.000Z",
+      "source": "XP Investimentos"
+    },
+    {
+      "title": "JBS e National Beef são alvo de nova investigação antitruste nos EUA, diz jornal",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
+      "date": "2026-12-09T20:47:59.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "BC vê corrida pela IA no setor financeiro e alerta para falhas de governança",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYXRkSHp0STdJMXhtbjNuaWNscURKUkRWTE84VTFFOExZMVlfSjJnaC1BUVhwZFEzYVV5UDhUQ29ROUQ2a1lnbHlqTXNBVnBtRGFXUnd3cjJfcGlpT0xWby1fMnJSUGVZQTlzRGo1TEg0bXBfS2xzanlrd3NWdkx2UUNmcTd2OXRMOFlFZGswYw?oc=5",
-      "date": "2026-12-08T20:53:20.000Z",
-      "source": "Finsiders Brasil"
+      "title": "No mercado financeiro, só \"clube\" dos 3% conquistou vantagem competitiva com a IA",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1FOVEhIZ0VuRDNoNTFyNzhRRXVOT2ZrWWRtYnZBTmF4OF95WEVRY2djZ3hvcFNaeHV3eWplU3hhV2V6b1paM1pQOHdTdm82RW5udmY0TGNTaHRyWDBJeTVtYnI2X1VYMjFnaktJNk5oOUYtSkoydTROR3pxd3lrOW4xMGpRT3ZCVXh5MUlILXp0QXNWSkpoOXJQZlZVai1sV1NWQUNJck5vRW1TT19qb3pOTThVZnBZSWdwR2JR?oc=5",
+      "date": "2026-12-09T20:26:15.000Z",
+      "source": "NeoFeed"
     },
     {
-      "title": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
-      "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
-      "date": "2026-12-08T19:59:47.000Z",
-      "source": "g1 Economia"
+      "title": "Santander abre vagas no Paraná para pessoas com deficiência no mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdG5teUZTWmpUaTFLUHFYV2FONmhTWWxreEdpU0tfYzc4YmJ3LXpfVEJKSk5NZXNrRUsxNUsydVF5cDJEanJ0TFphdmszdWdwTHJSQUdBaEJvaGljZVY2U3NEQ3F1OG1EWjdWekZhdUVGeDVfdG1fU01xOW9BTTM1cFVvZTRCWkV2dkhKNi1PallRODEzMVRkdTFwRHBmUE5iYzM0N1FFY3A5aVVfWWFaWTk2WHJSeFVhZ3NsZExmQQ?oc=5",
+      "date": "2026-12-09T20:17:43.000Z",
+      "source": "Diário de Curitiba"
     },
     {
-      "title": "Nubank alcança 143 milhões de clientes e mira maior participação no mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbk14bzBDaEViZGI3QW91V0Q3R0JEek9LQkhxaWJwajNERTRNenJ1Y1ZfdE1wYXp3SWRzallEbEZuakFiLXIzVU5UTEotYWFxbmloc3AyRUpYWS02LUZVVXFXcnVZUG43UGhvVXRzMG9ONGxlTkd0ZjB0VXg0SkY0U0JwbkZqR1R2N1ZtcjBpTDFid2ZxOTQ1Q1QtT1pXSE82Y1JqcG5EWUxwOHhJR0l1czF5c016UGdMZElsVmxMRVRIZw?oc=5",
-      "date": "2026-12-08T19:57:00.000Z",
-      "source": "Portal IN - Pompeu Vasconcelos"
+      "title": "Insper participa de programa gratuito que prepara universitárias para o mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3AzY0NsTGpHY3NDTEhLQXFxemdlaVF4TURzRTNBZEdGcWpRRXdYTS1jZmRaVzMyT0FUeE5QTExjNVZiSnAxSHcxRmRtM1NfMzVLelpBYm9hSGhyQjBld0kzbWZwVy1Na05QeU12SkxZRU5CMUR1N1QtX3VEcTRaSEZ2eEV3dHFDWFRPazgzT0NLOTh2NXZyRm1VUmtEdG84UU9QQTBnb2Zhd3AyaXpqMzdfLWo4dUpTS3BTM2VUekhfU0hvOW9KNlZUaFNlODdMMWRRRGtEcEZxZ1Y2dTdrNGJB?oc=5",
+      "date": "2026-12-09T19:45:37.000Z",
+      "source": "Insper"
     },
     {
-      "title": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
-      "date": "2026-12-08T19:07:43.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "A evolução do Banco Sofisa: 65 anos de inovação e vanguarda no mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVVvV3REZlJyNWZJbk5nOXVHcXpIZi05V0FDMGtTckJPNTloQ1NQLTZnMGg4SldoZXBvWndIaTFIM2V1MkR5cm8xVmRxWndZRjFGdVdwR1NTTVNnYTE3X2VpcGdOX1hOTUlZQU9meHBhUHNRWTg5dDBpeUVHTEoyd09nU0ZsbC1QOER2N3VsVEI4U3R1NldnUjJoMzZoSmpERk5DSWM1VEVFNWRYZU4zbXNOZWttaFpoZTJJ0gHAAUFVX3lxTE9RNTdTajM5dkhmTEpzOE1BZ2NsdnlvLUZlTC0xUGFpQVloNnBzd0RpdUdhY1hhanQyM3hPdXc5Yl81NjZwS2NfNndtSnhZWmJWYlU3bkotSFpERE5yUWdFYzl5bG1ER3luRnRlZjlabVpaNUprRlNrSmNUN0JOOXlEMklocFRwbmx0Z0xmemVnZ3FjN3dTUzZQREF5bTFBcVB5QW5kZklwQkZtMkZCRW1zZEo3dXI2eWRpbTE0U2dCcg?oc=5",
-      "date": "2026-12-08T19:00:06.000Z",
-      "source": "InfoMoney"
-    },
-    {
-      "title": "Web trading: como a tecnologia está transformando o acesso aos mercados financeiros",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2RxSmhyWkdDMnJWRXZvaHZHVkxBQzltQ2NiVlJTSVdSWXVTN2JxcDdBV1Iyc0JqeXhHcDl3cVNtZjJ0djFRU1JNQjlFOUtZX2lTTTBsQVpQSkd3ZTc3WW8xYmRfVE0yTDZYWUlaLXBfc016blBCVnZYWDZrdHYwcXFNU2FrdTU5N015NmRlcnFHUHFYTk51cklJMVhYeHN2VlB4R2VvWWp1Z0VhejB0U05qc0Z3Zw?oc=5",
-      "date": "2026-12-08T18:45:26.000Z",
-      "source": "Monitor Mercantil"
-    },
-    {
-      "title": "Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
-      "date": "2026-12-08T18:29:55.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "CEO da Ferrari admite erro na cor do primeiro carro elétrico da marca, Luce: 'Erramos'",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
-      "date": "2026-12-08T18:24:37.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Brasil registra 320 casos de passageiros indisciplinados em voos desde setembro",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
-      "date": "2026-12-08T17:46:37.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml",
-      "date": "2026-12-08T16:22:54.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
-      "date": "2026-12-08T16:22:46.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Accenture demite chefe das Américas após investigação revelar relacionamento mantido em segredo com funcionária",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/08/accenture-demite-chefe-das-americas-apos-investigacao-revelar-relacionamento-mantido-em-segredo.ghtml",
-      "date": "2026-12-08T16:17:44.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O mundo nunca esteve tão endividado: dívida global bate recorde de US$ 372 trilhões",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml",
-      "date": "2026-12-08T15:54:19.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Febraban Educação completa 50 anos com mais de 650 mil alunos formados",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4OUtGZGpMU2EzUUdRdW1CTEVZQ1ZlLVhYcTBicFRhT0djNVZXMlJUeVlUSG1Tclo1cEFRWjYwWFZxU3V4SjlyMjhvUzZZTDdzbER1X2VkWkszQ25VcUdN?oc=5",
-      "date": "2026-12-08T14:19:01.000Z",
-      "source": "FEBRABAN - Home"
-    },
-    {
-      "title": "Terça-feira, 08/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWNZc1RqMXI5OUlLX3hpV3J6dnh2Z0RLZVR3MF9aVVFMNkFud2diYThxMzFaQnNXczJ5bFVnRFh3RENkaEtvQmRWT0pvQjlJSjBYUUJJOEs3dm9KMXBmaC1tdTF4R2ZDQ2JvUndueUNSVnZiXzI2RmVTbzZ1ZGZ0V0ZYa1NxaTg5bVVZSWxrcm1WQzNaQURMZGNIc1ZEVXoxMUZ5VVZfT0diSW1YM3AzdVdkVTRGc1ZaNV9ha1hvUWE4RDZVV1Z0US13?oc=5",
-      "date": "2026-12-08T12:28:00.000Z",
+      "title": "Quarta-feira, 09/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGhwRnhjRWZQMmc3S1JkUnQ3WUdBSXExZFpVYzNnZUdlZkttQnB2bDh0LXpNX0xHNmRlZEJXT3MyUGFBQ1BpNTZacXZCTTM5QjdHOElBUzN4cTBMV0dCWFNjTEd1Q3F2QTZnOVpkbV9KWGZURXNGYWNtNmFJRGJWang3dm9XZmpuZThKeEJibDVzTE1GNHR1Ymx2RC15djNJUlpnZDVmb3lpODdiSzhDblh4UnUwY2ZfMUgybExUMzdvVEpCQ0gzelpNYw?oc=5",
+      "date": "2026-12-09T14:01:00.000Z",
       "source": "Jornal do Brasil"
     },
     {
-      "title": "Empreender no mercado financeiro: como o BTG Pactual prepara novos assessores parceiros",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0Q3ZmUybVhYSGp4OHdib2tFWkRfTlR5WFhDRmY3REY0YmhSNlRBUTFKWWNJUk1laFVicWJHMU9xSmlBOFlsb3FNekFkMGF0QURnS0VFWEo3bHRSWWhxRmljN29lMlFDSWVnNnlfWDdoVFNnWmJ2RXlfZzdlSm1WTlBXWkJaYWZtc1ZtSE54MFI0Nld1NHJUSjM1R1BMd3g2eGlGSVRPb3FXTFhTNTdWcnAtVXd3VDBqMEhFYmR1UVZ5cGM?oc=5",
-      "date": "2026-12-08T12:20:02.000Z",
-      "source": "Exame"
+      "title": "Vão a Plenário novas regras para infraestruturas do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUZCaENSYkhWdGFJV0U1QWUwcVdWUkRFT25oQTZCRWZPeXNEU3NCZk1PdEkzSDVOUnpLWTliZm1sVzlTSkY3Y3RPMVJGbFJFcWVsS1JpMHZyN3VMZ3JLNGNJbzI2M0hhZ3pHNWt6UmhLMkZzS0VjMmdfd0Z4d0tzdWdQblVMd1ZLZDdTaHY4UjJKMWIzdkREbTBHUkkwMVplTnRjREVZSVowbldGY1hhcC1qUHVrcXZQSEM1alFnbWxPZXUwdHc?oc=5",
+      "date": "2026-12-09T13:50:08.000Z",
+      "source": "Senado Federal"
     },
     {
-      "title": "Mercado financeiro defende ajuste fiscal de R$ 3 trilhões e nova reforma da Previdência",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1JnQ1dCNnp2bGtsUXp1OFM1XzNkdDF5bndjNEp5MjhYVlJtRE00TnlVWndTTklCd0ZrWldKQ0hkT2VUYzZXTmkxd1F4N1BjWE1SdU1KMkNGRWxKU2ZmdGJsR2tzMlE2ZFZPTFJMT2FhTS1fQlNnUURQamE1WGxVS1NGdzJDSWNzelAxbHNpRDdFeVh5NmFuSjZtZkdJSUg4WTdqejhSZEJXRlhySEViUUJoSVhfM0hQZWstMU9B?oc=5",
-      "date": "2026-12-08T10:54:26.000Z",
-      "source": "Vero Notícias"
+      "title": "Consultor legislativo diz que pacote fiscal do governo acaba sendo puxado por pressões do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeWtJbkpwSF9UeTh2RFprWnctcEZCbzg1MVFoQmdRQVlaSV9HWlREcTJCWThkMUVzRzZvcFJvdjhTcHY1TnBnOEJIUTZmQmZLekdKN0QtcG15U25JMi1qTXA1VGdpMkg3bXU0VHhDSlplOWJKQ3RPOGJkbjc2djZBUUVFb0JHQ0hRb3JrVHFrOHZIRVh5RGRTeFYtTHFjZXRIbk1LdnVwS3ktaWhTaTNLVHluNkt2azZkVlpKcWhoMHNBcjhMdXhvX3FweFBkd2pJNENRVlk3U0ZwSlZPSG9uclBqRXpLRGhCSE1ycWE4dTU3MGRLLWRJN0tVQ2xvZDF2QkNLSkd4dw?oc=5",
+      "date": "2026-12-09T11:00:00.000Z",
+      "source": "Portal da Câmara dos Deputados"
     }
   ]
 }
