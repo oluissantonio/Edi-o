@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T03:22:47.063Z",
+  "generatedAt": "2026-12-12T03:19:54.638Z",
   "indicators": {
     "ipca": {
-      "month": 0.14,
-      "acc12": 4.628360717970881,
-      "ref": "2026-10-01"
+      "month": 0.36,
+      "acc12": 4.8163533804706615,
+      "ref": "2026-11-01"
     },
     "selic": {
       "value": 13.75,
       "ref": "2027-01-27"
     },
     "inpc": {
-      "month": 0.22,
-      "acc12": 4.491731610149863,
-      "ref": "2026-10-01"
+      "month": 0.41,
+      "acc12": 4.888681105419868,
+      "ref": "2026-11-01"
     },
     "igpm": {
       "month": 1.24,
@@ -21,125 +21,131 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.7344,
-      "change": 0.8636307670659445,
-      "ref": "2026-12-10",
+      "value": 5.7407,
+      "change": 0.10986328125000726,
+      "ref": "2026-12-11",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Tendências 11/dez/2026 | das principais ações da Bolsa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFpc3N3ZWZWUXZXMGlKY3ZiWEpGRkVsckx5VXRfaE9Za3dsWHNKRDlPZTNmZkVidmVqRjZWNm1CRTBKWEFpdGVsNGZmM19KM2JNc0RpYWM4TDlTclYyZk1ETjFEdXJTSGJDNnR6M3gzSnNyZFdONHFZLXlRMFlfYnF0SGN5LUQyeGlLa1JMMlo3dEt1RkJZMFotNnhRdXN2SmRCU09tWU92X1A3d3c?oc=5",
-      "date": "2026-12-11T03:18:07.000Z",
+      "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjNIVzZXdjJud1FkTUYzLWtxQkU3bGFGb1pGRk5HVzIxRzZLU1h1NEtuemNsZVBmZC10RmI1Tk5rQVBJYy1qR0NSaWhkWDRZMklIYmJkMmg0WFdMLTVOdUtNel8teFFwUFlvQkRiZkh4OHM1UmpGUUdjWG1hZmNjWHN4N1IzSkJGVktHZlBqYzFOaFRWRXpibVRhMy1FejIz?oc=5",
+      "date": "2026-12-12T01:06:00.000Z",
+      "source": "Portal IN - Pompeu Vasconcelos"
+    },
+    {
+      "title": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
+      "date": "2026-12-12T00:33:30.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+      "date": "2026-12-12T00:03:04.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+      "date": "2026-12-11T23:50:52.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+      "date": "2026-12-11T23:47:50.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
+      "date": "2026-12-11T23:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "A Semana na Renda Fixa (07/12/26 a 11/12/26)",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdnNJcTEyaktjUVNDaXViaVJ6WG92V1pDSXdKV3JuT2w2MDEzLTE5SVVveVBENEd0WWpGSkdpdDJjSjQwWGxyRVZ3Y2NzSDUxWHBrajdQVlhLUGNwZE5seG9UTmtQMF93QTdIdkcxcS1wcUlCbDFoYWF4RDFpV0V2djFsM0NuOHIwOEVPWFRYWVZNVzBBTGI3MHVn?oc=5",
+      "date": "2026-12-11T22:12:39.000Z",
       "source": "XP Investimentos"
     },
     {
-      "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
-      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "2026-12-11T03:17:57.000Z",
+      "title": "Fuga de IPOs para os EUA coloca B3 (B3SA3) em alerta sob novo comando",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORzNoYmVVUldnTTR6OWZKX3llNEQxanhmeF95aDVkWmNPMVVjWE5nTGExbEZ0ekV6dFIwYmtIRG1UY0Y2ZEFDWDNyZHB3ZFRuQnlLamw4YmRwaHh6VTQ4TjluN01zVlp6VmJ4SHdrU2FqajcwcWItNGN0ZERrQ1hWX1U5N0p3TWZVWXd3SVBsdjhDYjRBQzdsQlhBZHl1UF9SUWxTV296UkRVTjJiRlVvcXlzODNMTjTSAbcBQVVfeXFMTkczaGJlVVJXZ000ejlmSl95ZTREMWp4ZnhfeWg1ZFpjTzFVY1hOZ0xhMWxGdHpFenRSMGJrSERtVGNGNmRBQ1gzcmRwd2RUbkJ5S2psOGJkcGh4elU0OE45bjdNc1ZaelZieEh3a1Nhamo3MHFiLTRjdGREa0NYVl9VOTdKd01mVVl3d0lQbHY4Q2I0QUM3bEJYQWR5dVBfUlFsU1dvelJEVU4yYkZVb3F5czgzTE40?oc=5",
+      "date": "2026-12-11T21:52:55.000Z",
+      "source": "Investidor10"
+    },
+    {
+      "title": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+      "date": "2026-12-11T21:42:34.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Moraes vê omissão culposa do mercado financeiro na lavagem de dinheiro",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcG1EOFVLczdGUy1obUt6OHpadDY4T0ZuNUVGaEFRQlRBdE1HMVM3SHh2ZEFwaUNtU0syUG90VzBnVHIyc0dBVExSeE5LY1hEeHUwRDluQjNOM1dhOUUtQ2JwTWlDcUlfUXIzMmFqYnhRQ2tTb21qU1lOdlFZbEN3dGZPMXU5bmN3T0wyZGRtZ0FBT3NjX0d1N3BXZmx3ZkQ4ZVZ5TEkxZHdYaEZYTTlSWVhmNA?oc=5",
-      "date": "2026-12-11T02:18:16.000Z",
-      "source": "Poder360"
-    },
-    {
-      "title": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
-      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
-      "date": "2026-12-11T01:34:24.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
-      "date": "2026-12-11T00:17:16.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-      "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-      "date": "2026-12-10T23:45:08.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "BC mantém juros em 13,75% e Galípolo termina mais um ano dando prejuízos ao país",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3dLWGpmeDE1LVluRlVCQk9FTnkzcFljOExkaEFOalppamVOb0p2OWRBcGpVODYtMk9veDhBbmJubEdocFRHcUdCWTVGRVBXbVhpaEwzX1R6M2ZxblVvXzNGa3hkV1NaaGxyRDJITkxfVHFkY0FONXFsbTN3OFROZ05MVkN4TzdmeHRGa2VwcmpSX21uU09TTmNiZDB1WDJ1Ukc2Sk5Yekc5YTQ?oc=5",
-      "date": "2026-12-10T22:50:58.000Z",
-      "source": "Sinpro-DF"
-    },
-    {
-      "title": "Nunca é suficiente",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TaXk0MTdwVlphcDVZNDFuT21pclR6TVhEdmZ3cS0wajdnUHhYUTEwVHFUUGxFMlctYnlFZF9DY2tZNlN4V0E0TDJSQVFYc3lEN2VSbXQxOGRyaEVJakZRbUpqSjVyVDdwLU5iZQ?oc=5",
-      "date": "2026-12-10T21:46:00.000Z",
-      "source": "CartaCapital"
-    },
-    {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXJIaV9YMlFZSWpjc0x4TGZzbE1xSU9Sa1pjb2xuT1N3RkNRdWVzVmg3Q2REUDZ6ejI1R3FmZHExRGRVam95Z3p1NGtRUGxOWnF1Wm5aMDNpaEFfWXQ2eEtMbnNMWnN4MU04X1l4WHVEaU1POG0xWEhwTkNLMUNNdDUtYjY1eXJhbTNQcGI0NXYxWW1SckdodkFwQUxZRlZtR0d3?oc=5",
-      "date": "2026-12-10T21:38:00.000Z",
-      "source": "UOL Economia"
-    },
-    {
-      "title": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTZmbEwwZFpMMDdPdnZZc0NBZ2hpS0JHSVdHbFBraDlqbEp3YVVSRUQtcGN5OWdrVTlkVE9DcHVHSFltajhwZm1IQWRIOUJGMmt4eU5BVkpmTE5wS2pnc2RLaGxQVjV3MTQ4bHZOQ2Zvd2ZNOG5QdEJJVGJSMlNyRGFnSVA4cDVCZm5aTmQ0Zw?oc=5",
-      "date": "2026-12-10T21:30:49.000Z",
+      "title": "Ibovespa tem nova baixa e cai 3% na semana, marcada por pressão externa e fiscal",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlNvYllHU1dRSEpiaUZKTzktUm9JaklCZWdIUUZXRlhQVE4zSUdjVjZUUGxvZnNPT2czMlpDLW96Ym1kWFhXZzdEQ2Z6cUNJUmtURWU5Tnl6eHdINzdDMnF2anpHMVdQSzdLS0RMTXFxY1VKLVFDYUNkV0JQLURxbXlBNkp3T0ZfZHI2UHlFb2FsbGxwZEd3M2tPNXo2OWkxdkt0aE1yRElWdkYxSHEyM0ktam5DWWNRYk1YTXF30gHDAUFVX3lxTE5aTDJtLW55LWMySENaNDRwcW55cGFRR2hyNmZaclNzNzJGa1RIdDIzajlPY2VYbkk2WUNkck9UNDk4WXBjUUtSb0xFeVk3Z0FOaEZNVlFvMl8xa1VDcmdsTEJ6RHdaQUJWeXd2MUlNblU3ZWxITldRc3lkeEhrdHVWYTk0VG5OTmZkV2tLS0NyM1g2WHpvTnJFeTRzYnFvQVd5TzZEVHFKMXl3ZGk1Zm5XVzFiNHM0TUZ2eXd1elZhaXpfaw?oc=5",
+      "date": "2026-12-11T21:41:54.000Z",
       "source": "InfoMoney"
     },
     {
-      "title": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
-      "date": "2026-12-10T20:47:28.000Z",
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcmxfdnJNMFQ1RVFKZDRLQXE5ZlI5Z2FOQ0hWVFpId3FtTW1NWXhoTmZnSUFpVFBicTE1cWJ0VHRnQWc2SkVNaUJhSW1pcERRSkNaWnRmX0RsOHdkczZnRmtVdEJDZ3daZUpuTDd4bzhBbHF5MkZzSkxiSGJPUll6Rkx4WG1GZTBKTnFFZnc1UVhETnNNcURRUm42SlJhcUxEOGhj?oc=5",
+      "date": "2026-12-11T21:34:00.000Z",
+      "source": "UOL Economia"
+    },
+    {
+      "title": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
+      "date": "2026-12-11T21:17:28.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Como se posicionar na renda fixa em 2027",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfLXphZjRIcmpCUy1RcXNsZnJvcm4wV1hYeHNrdlVNM0VEZnZWX29wbjAxYTM5eVBnSEY0OFhORVJXOVUzcnVhUlFJb1g2NFZEbHduYzFxZ2dMMlBhRFR1Rkw5anV3WjlyS0JRU1BidDA0dlpGejQ3TmxKUFBUUQ?oc=5",
-      "date": "2026-12-10T20:15:27.000Z",
+      "title": "Veja como cultivar uvas, do plantio à colheita",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/11/veja-como-cultivar-uvas-do-plantio-a-colheita.ghtml",
+      "date": "2026-12-11T19:09:42.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Match Point do investimento",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqNkFLRlhpTWYxdktBdDBWR0ExZVJGSV9HZGRaRXFRdWhmenNOTkIwa25fU0U0STgwTEw1UklwVzFrOUtBU21sLVhhbVJrUTJ1NGhJ?oc=5",
+      "date": "2026-12-11T18:00:00.000Z",
+      "source": "Broadcast | Financeiro"
+    },
+    {
+      "title": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+      "date": "2026-12-11T17:23:08.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "date": "2026-12-11T17:08:38.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Mercado financeiro brasileiro iniciou dia em ajuste técnico",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlMwWTg5ZFRNT2tmUTVibTQycjNycUNKYUZhUnk4UjRKR1FEdlFDNmdkWVhyOUh5WHl0Tmk5dDg3VlRibUtla0FfVlNDR2puSy1mampNdEpUYUdUQ0J5NzBYUWJRYWVjWkdiSmNvSzlZbGRNRDNXZzdOck5HZTZod0NzYjBiVVF1RnFRdWlmV2Izby1wNEEw?oc=5",
+      "date": "2026-12-11T14:24:28.000Z",
       "source": "Monitor Mercantil"
     },
     {
-      "title": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
-      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "date": "2026-12-10T19:52:29.000Z",
-      "source": "g1 Economia"
+      "title": "IESB tem conceito 5 em Mercado Financeiro e de Capitais e conceito 4 em oito cursos | IESB | Centro Universitário",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEVLTGEyeEpPOWw1Y2t2cXQ4U0phVmRSYm9heGtpZ1pVdnUwTkVoVk5Yb3FNRGxZTXppMy02Z1lFTmdoQ2dWZjVabFRyRjRIcFNPNGpEQnBMWHllWHhfVEdiMUhjWFRoQkZiMGI0UzNPTnJiU0FiQU1mWDRCWEZabndTZ2FfbVRxV3BlaVNCRXc5SzRnOUNIb3hKc2Myak1WazZqb2FlWEF5WGdTM3dMaTh4UQ?oc=5",
+      "date": "2026-12-11T13:30:33.000Z",
+      "source": "IESB"
     },
     {
-      "title": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
-      "date": "2026-12-10T19:09:36.000Z",
-      "source": "g1 Economia"
+      "title": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2hmUElVZG9idGdxeEpWRmZrTnhFX05IOG9EU0dILUZ6d1RnaV9JQ1FmOXJpek1XcHZ6bmxTNllja18wSHpIc20ydkpxNG5ZN3lHLUpkakY0Z1ZUd3ZzTmVfb1o4d0pFNUxGQ3VGZ2dpZTVnMDc3NDh1eUl5RDlua3UwOHBuVFJXMzlBWVZ5bGdxNjFWX191blJwUWEtSGZfbXg2cGpJTHlIUm5JX2EyaVNJTXp6NnhEdEdn?oc=5",
+      "date": "2026-12-11T13:09:00.000Z",
+      "source": "Agência Brasil"
     },
     {
-      "title": "O impacto dos kits chineses CKD na produção de carros e por que a Anfavea vê risco para o Brasil",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
-      "date": "2026-12-10T19:07:45.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
-      "date": "2026-12-10T18:26:19.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Prazo extra para CNH vencida acabou; veja como renovar de graça",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
-      "date": "2026-12-10T18:22:05.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Patria e bancos de fomento mobilizam até R$ 1,3 bilhão em crédito para empresas da Amazônia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTFzVlhLeUE1MS1LSnZ6ck50V3JOVkluYzczd1ZITzdrS0s1djBJeDFvNGFteldnVlRZdHJFeTNRSFNzOEJZczRteTluTHdBZ3plVld1NnlZNmNvSjlfVUl6eTllNmJvTkE5Q2Z0Wi1mRXpZZGxrLTRMalBkbGpGaV9VVjg4ZFZRdzRSTENfTDBIWGZpWWotdVNmLUZZc3VpVDV0UXBoOU8wWlBMX21ZbmFuMExnZ3Z6bkdscWJLSQ?oc=5",
-      "date": "2026-12-10T17:58:00.000Z",
-      "source": "NeoFeed"
-    },
-    {
-      "title": "Quinta-feira, 10/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHdRU0lQUXhGSzM0dlBpMExkVDBNSmJvdXIwaU5QR3gwRXpybEQ1NklXV1dIbjM4OVBNM0VrV1FqVmJ2a2RSY0Y5RW9QejlmTTc5MHhuN0NEdExCR1BRdzRGR3hDTnRyN1ZvazBEdTE2eVpRNWd0ZlVHXzhDLW5ORHdRZ2F5S3lnVVZPSFZhenRhSThUXzBzT2FMWFA2c2tTbjY2YnJKQ3Bjb0NGVHJTTU5NSXhDOTV5ZHhDZk1lYXNRbkEwUWVFSlJEOA?oc=5",
-      "date": "2026-12-10T13:15:00.000Z",
+      "title": "Sexta-feira, 11/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcVo1MDN0c2ZtSmpqeGk5YkY3ekE4aVlKX09CbFZJWTd5RFFNc1p0ZDhkLXExajFpaDJuVU5fU0NFdDRLbjMzcUZXenVRV2hxdkF2SVpKVDhTS1QtMUdSLWRRZ0h5eGVDaDZyOFJEMC1mV3V5OGNvNkZ0MWRBMU1iLTV5UTBoak5xYTFhNW1mS2dETDFSMzNMcS0yOUhLUkRfUUtkLWxpSjNNNkpFV0NpUzdkQ0hmNlEyYjZrOXoyOUxHbWg4dENzZWt3?oc=5",
+      "date": "2026-12-11T12:35:00.000Z",
       "source": "Jornal do Brasil"
     }
   ]
