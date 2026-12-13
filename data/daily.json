@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:19:54.638Z",
+  "generatedAt": "2026-12-13T01:59:06.946Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -29,10 +29,112 @@
   },
   "news": [
     {
-      "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjNIVzZXdjJud1FkTUYzLWtxQkU3bGFGb1pGRk5HVzIxRzZLU1h1NEtuemNsZVBmZC10RmI1Tk5rQVBJYy1qR0NSaWhkWDRZMklIYmJkMmg0WFdMLTVOdUtNel8teFFwUFlvQkRiZkh4OHM1UmpGUUdjWG1hZmNjWHN4N1IzSkJGVktHZlBqYzFOaFRWRXpibVRhMy1FejIz?oc=5",
-      "date": "2026-12-12T01:06:00.000Z",
-      "source": "Portal IN - Pompeu Vasconcelos"
+      "title": "Resultados de empresas com ações negociadas na Bolsa brasileira acendem sinal amarelo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWptOVpCRXBWdXc4NmtCN043LXhOQlFCSTJQbVQ4T3QtdElDYzhJYkRLT29VRnVqU1BMWHVfUWpObE1USXc3cVhySkFEYlIzQXlxbVdnYzVOUWpWeVNvcGQ0andEZ2lOaGhhdHVEeWhfWjVYekpyRjV2THZzVnRxSjZDNE1wTFN6a21MVXRJRGdoRzlEU3RFTG9iWWtwdG9WZGV1NzhOdm9FTlRFU0t30gG0AUFVX3lxTE9DVmxYa0dERzNCR0xWY05wVFNXQnpsVEdIemV3Qnk0ODJ2ZkFxaF9zblVPY0tmMHNhSnM3am5qWG91aFJtT25aaDN4N19GTzUtcC1IYzFzSFpQVWw4THlXWXpRczZZT3dULU9nQU5qam5tci0tZXBjaFNwQ3Q2OUhXczR3OC1EcXpvRl9ick5ZTzg5cFdDUko4MXpDLU1yQlFXeUJPWnc2S0xRNGVMR3lmT3hERw?oc=5",
+      "date": "2026-12-13T00:22:30.000Z",
+      "source": "Jornal O Sul"
+    },
+    {
+      "title": "Panda Bonds: o que a estreia do Brasil na China muda na dívida",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUxtR1F2X1ZpRE5TZnMtaTQ0Y2lvOGVwd3JPZ210YzZTR08yQ3ZCVkl3RFI1aG1qYk5OUC00R1RXMFlHTDZTUXBnVWFiN3haaXRjYWdhbS1OSG90aVJYMXZDeXVPczk1aHlpTXozcWl6T2Q1dkF1UmhTYWZQZkZFSjY3ZnFLWDZuQXpWcQ?oc=5",
+      "date": "2026-12-12T21:35:53.000Z",
+      "source": "BlockTrends"
+    },
+    {
+      "title": "Tendências 14/dez/2026 | das principais ações da Bolsa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjR3VDYwSEhGamxQbmVVbUI1THhFb0hwMFE4aXNLV1VnSHZaNXBURlJBTkNaUGxnYUlaOEs4bnFqSWNRa0dsSEJ2VllGX2ZOYmEtRDFLYkZEbnlDbnd2YVYwc1lja3Iwcm9zZnhCbEVSOTI1V2ZkdWk2b2NQTjBsMGFqR3BpYkhhNkZoZE42eTFaMDNkQWVzYnMxNi1URWdIaUFheFllV01HblNMZlE?oc=5",
+      "date": "2026-12-12T20:23:14.000Z",
+      "source": "XP Investimentos"
+    },
+    {
+      "title": "O que Boulos ignora ao receitar Rivotril ao mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcFIxUERzZXpqeFJWYUc2dkVJSGdKVWItQ3MydDlGQVVzaXozZnUtMlNrQnRoRWM4RmowN0dnTmVqM1YyOEdoalFrbVlrVmN3enpCemp6dVVDcGQwSk14clMtOEhlS1VpWExIYmo2WkdONnZKZ2hjc2xyQnFpTUJyeW5xYTEybjMyalEyRzJvUmoxaFc1?oc=5",
+      "date": "2026-12-12T19:30:00.000Z",
+      "source": "Revista Oeste"
+    },
+    {
+      "title": "Grana.ai capta R$ 2,1 milhões para ampliar infraestrutura de recebíveis e avançar em novas frentes de crédito",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVM0Tkhqa1FMVHotTGVWRV9tbGloVHNGZXRyTm9tckpISXVoS0l4YkxSQ0lwTFRaZlI1a1dQaDhkTFVfTGp5OUpkcUhKRDZxSkQxZkRURXBtNmJCR3BzeW1LNjd3QlhLYm1kaWhDVFVEaG04bkwtalZvVnRiUDYtUERFMWtNVnlk?oc=5",
+      "date": "2026-12-12T17:48:40.000Z",
+      "source": "Let's Money"
+    },
+    {
+      "title": "PIB de 2027 deve ser o mais fraco de Lula desde a crise financeira internacional",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3NQUnp6dDd2NGgxMjNrUzNKR1Vld0MydTd5Y1hwTkVOb3p6MUNBcVgzQzhlZWYyTnZFaUlDU29BeWxXeUM4enBQb2k2Skh0U25mb2RGSlFUd25kZklNM3N1VDV3NmZKTHBWUy1pQUxqeUFXUlM2VENMM01DZ25aclpKM01Wbk9kb0IxRGhNYl9qbndfWXZsTGdHNzdNM0p1cTRObnFBNmRoUThkdlZhWmhxTDBZYV9mNW9N0gHAAUFVX3lxTE0zbWltVEwzSXJDWkxwWW1ubnZGQXJRTi1vaE9yY3Z0R2ZxcWVMeHRieEtZZHlLUDRUQWI3R1phMmdVNmt6SFF4Zk5XeEJsRWJqQUMzT2N6TzNOYW9jMGpZb05nN2c5SWV4OFVpWThyOGEzeWJxSnA0cHZ6LW5CM185M19LT1VmTV80T3ZNelBYRkdpSkxwb05kVW14bjVEMUhhQm8zbndRcmR3V282YS01M3VtaklkVjZkaXpQWHhZWQ?oc=5",
+      "date": "2026-12-12T16:54:00.000Z",
+      "source": "InfoMoney"
+    },
+    {
+      "title": "Risco de ataques com IA ao setor financeiro mobiliza OpenAI e Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnZzLWtHSUVic0VDWll1bXZZTVpxdXJwV2trVHdSSDlVcFVCQzBfbXFtVnNJSzl1NUhWRXZGMEttQi0xeWFEOEc3Y3o1UVNBY2Z4WjBWaEdJWFZPTkRNZGtYZ2VDTndYSkVTcGxWXzRTZkNxQTBGM3BiRE83c0RSM29rcFZTeEdpT01SemRfdzBnZzBGWUc1MWxsVFJ5T3lwSjNwVmNxTHg0aXpxVkp2WkpPZnNadF9fV0JqN0k0M0VmQWxiTF9ZS1V2blFYOHVuVUxqbQ?oc=5",
+      "date": "2026-12-12T14:52:35.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
+      "date": "2026-12-12T14:29:54.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/12/toyota-lanca-nova-hilux-a-partir-de-r-273990-e-confirma-versao-eletrica-para-2027.ghtml",
+      "date": "2026-12-12T14:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
+      "date": "2026-12-12T13:15:48.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
+      "date": "2026-12-12T12:15:10.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "A taxação tarda, mas não falha",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42enpxdS1WbzNCZU5rSTRMaVZGQklkM3pfdE5kTnYwbUhxODl0eHZLR1F3bmN0cWVTUjZrZjZsTnZVUmpLYlhyRFZMS0c4bnd1cmZ4VzhwRS1kREhvN1B3WXQxSE5yOEp0Uy04?oc=5",
+      "date": "2026-12-12T11:07:00.000Z",
+      "source": "Broadcast | Financeiro"
+    },
+    {
+      "title": "Zagueiro do Inter de Milão bate Lamborghini de mais de R$ 4 milhões em poste; conheça o carro",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/12/acidente-yann-bisseck-lamborghini-conheca-o-carro.ghtml",
+      "date": "2026-12-12T11:02:13.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Mercado financeiro eleva previsão da inflação para 5,18% em 2026 e mantém Selic em 13,75%",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnNPbWRkVVBlOHZFbkc0VXljVGFoeEI4cExpMld0QWhHajlhWnFIUWN2eXBzcUhZS1MzN1RtTXJEMVB3TkRYZ1FuUVI2UHIzWG1oQWJmYXhfazkyc3Vyb0d1SGdlclhxV0NvakZYR05JR3B1NGpkSmtJTGxfcy1vSnBudjBVU3ZGb3FnTGZXT2JtRW9PYUthaTQxLTVNUV8xVzVBLUswVU5DMnhDN1lUSzlDNmlIejlNN2NoMTY1OWhFVnpqOHc?oc=5",
+      "date": "2026-12-12T10:00:05.000Z",
+      "source": "Jornal Grande Bahia"
+    },
+    {
+      "title": "Mercado vai de euforia pós-Trabuco a frustração com pacote de Lula",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2lPcWpjU2xDNE9McGY3SWlrU3JvT3RjUGY5NU9jY3RBYkRndUdWbFZlQlp5b29mQjh3Vjh1QlhuVkdPUUhtdXZLSlppM0dWc05vOXd0eWJ1SC1ZY0xzTUctTVpRZ2tDV1FQZGRaSTlhY2FMZ1VXaTNEbll1RjA3QzJCM3dXNTVEeW55UWltbFhTVGFoMk1iRC1kSm1xUWxIWEUxbjktbHVuUXc?oc=5",
+      "date": "2026-12-12T09:06:06.000Z",
+      "source": "Poder360"
+    },
+    {
+      "title": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+      "date": "2026-12-12T08:00:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
+      "date": "2026-12-12T08:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+      "date": "2026-12-12T06:00:01.000Z",
+      "source": "g1 Economia"
     },
     {
       "title": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
@@ -45,108 +147,6 @@
       "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
       "date": "2026-12-12T00:03:04.000Z",
       "source": "g1 Economia"
-    },
-    {
-      "title": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
-      "date": "2026-12-11T23:50:52.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
-      "date": "2026-12-11T23:47:50.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
-      "date": "2026-12-11T23:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "A Semana na Renda Fixa (07/12/26 a 11/12/26)",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdnNJcTEyaktjUVNDaXViaVJ6WG92V1pDSXdKV3JuT2w2MDEzLTE5SVVveVBENEd0WWpGSkdpdDJjSjQwWGxyRVZ3Y2NzSDUxWHBrajdQVlhLUGNwZE5seG9UTmtQMF93QTdIdkcxcS1wcUlCbDFoYWF4RDFpV0V2djFsM0NuOHIwOEVPWFRYWVZNVzBBTGI3MHVn?oc=5",
-      "date": "2026-12-11T22:12:39.000Z",
-      "source": "XP Investimentos"
-    },
-    {
-      "title": "Fuga de IPOs para os EUA coloca B3 (B3SA3) em alerta sob novo comando",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORzNoYmVVUldnTTR6OWZKX3llNEQxanhmeF95aDVkWmNPMVVjWE5nTGExbEZ0ekV6dFIwYmtIRG1UY0Y2ZEFDWDNyZHB3ZFRuQnlLamw4YmRwaHh6VTQ4TjluN01zVlp6VmJ4SHdrU2FqajcwcWItNGN0ZERrQ1hWX1U5N0p3TWZVWXd3SVBsdjhDYjRBQzdsQlhBZHl1UF9SUWxTV296UkRVTjJiRlVvcXlzODNMTjTSAbcBQVVfeXFMTkczaGJlVVJXZ000ejlmSl95ZTREMWp4ZnhfeWg1ZFpjTzFVY1hOZ0xhMWxGdHpFenRSMGJrSERtVGNGNmRBQ1gzcmRwd2RUbkJ5S2psOGJkcGh4elU0OE45bjdNc1ZaelZieEh3a1Nhamo3MHFiLTRjdGREa0NYVl9VOTdKd01mVVl3d0lQbHY4Q2I0QUM3bEJYQWR5dVBfUlFsU1dvelJEVU4yYkZVb3F5czgzTE40?oc=5",
-      "date": "2026-12-11T21:52:55.000Z",
-      "source": "Investidor10"
-    },
-    {
-      "title": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
-      "date": "2026-12-11T21:42:34.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Ibovespa tem nova baixa e cai 3% na semana, marcada por pressão externa e fiscal",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlNvYllHU1dRSEpiaUZKTzktUm9JaklCZWdIUUZXRlhQVE4zSUdjVjZUUGxvZnNPT2czMlpDLW96Ym1kWFhXZzdEQ2Z6cUNJUmtURWU5Tnl6eHdINzdDMnF2anpHMVdQSzdLS0RMTXFxY1VKLVFDYUNkV0JQLURxbXlBNkp3T0ZfZHI2UHlFb2FsbGxwZEd3M2tPNXo2OWkxdkt0aE1yRElWdkYxSHEyM0ktam5DWWNRYk1YTXF30gHDAUFVX3lxTE5aTDJtLW55LWMySENaNDRwcW55cGFRR2hyNmZaclNzNzJGa1RIdDIzajlPY2VYbkk2WUNkck9UNDk4WXBjUUtSb0xFeVk3Z0FOaEZNVlFvMl8xa1VDcmdsTEJ6RHdaQUJWeXd2MUlNblU3ZWxITldRc3lkeEhrdHVWYTk0VG5OTmZkV2tLS0NyM1g2WHpvTnJFeTRzYnFvQVd5TzZEVHFKMXl3ZGk1Zm5XVzFiNHM0TUZ2eXd1elZhaXpfaw?oc=5",
-      "date": "2026-12-11T21:41:54.000Z",
-      "source": "InfoMoney"
-    },
-    {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcmxfdnJNMFQ1RVFKZDRLQXE5ZlI5Z2FOQ0hWVFpId3FtTW1NWXhoTmZnSUFpVFBicTE1cWJ0VHRnQWc2SkVNaUJhSW1pcERRSkNaWnRmX0RsOHdkczZnRmtVdEJDZ3daZUpuTDd4bzhBbHF5MkZzSkxiSGJPUll6Rkx4WG1GZTBKTnFFZnc1UVhETnNNcURRUm42SlJhcUxEOGhj?oc=5",
-      "date": "2026-12-11T21:34:00.000Z",
-      "source": "UOL Economia"
-    },
-    {
-      "title": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
-      "date": "2026-12-11T21:17:28.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Veja como cultivar uvas, do plantio à colheita",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/11/veja-como-cultivar-uvas-do-plantio-a-colheita.ghtml",
-      "date": "2026-12-11T19:09:42.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Match Point do investimento",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqNkFLRlhpTWYxdktBdDBWR0ExZVJGSV9HZGRaRXFRdWhmenNOTkIwa25fU0U0STgwTEw1UklwVzFrOUtBU21sLVhhbVJrUTJ1NGhJ?oc=5",
-      "date": "2026-12-11T18:00:00.000Z",
-      "source": "Broadcast | Financeiro"
-    },
-    {
-      "title": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
-      "date": "2026-12-11T17:23:08.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
-      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "2026-12-11T17:08:38.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mercado financeiro brasileiro iniciou dia em ajuste técnico",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlMwWTg5ZFRNT2tmUTVibTQycjNycUNKYUZhUnk4UjRKR1FEdlFDNmdkWVhyOUh5WHl0Tmk5dDg3VlRibUtla0FfVlNDR2puSy1mampNdEpUYUdUQ0J5NzBYUWJRYWVjWkdiSmNvSzlZbGRNRDNXZzdOck5HZTZod0NzYjBiVVF1RnFRdWlmV2Izby1wNEEw?oc=5",
-      "date": "2026-12-11T14:24:28.000Z",
-      "source": "Monitor Mercantil"
-    },
-    {
-      "title": "IESB tem conceito 5 em Mercado Financeiro e de Capitais e conceito 4 em oito cursos | IESB | Centro Universitário",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEVLTGEyeEpPOWw1Y2t2cXQ4U0phVmRSYm9heGtpZ1pVdnUwTkVoVk5Yb3FNRGxZTXppMy02Z1lFTmdoQ2dWZjVabFRyRjRIcFNPNGpEQnBMWHllWHhfVEdiMUhjWFRoQkZiMGI0UzNPTnJiU0FiQU1mWDRCWEZabndTZ2FfbVRxV3BlaVNCRXc5SzRnOUNIb3hKc2Myak1WazZqb2FlWEF5WGdTM3dMaTh4UQ?oc=5",
-      "date": "2026-12-11T13:30:33.000Z",
-      "source": "IESB"
-    },
-    {
-      "title": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2hmUElVZG9idGdxeEpWRmZrTnhFX05IOG9EU0dILUZ6d1RnaV9JQ1FmOXJpek1XcHZ6bmxTNllja18wSHpIc20ydkpxNG5ZN3lHLUpkakY0Z1ZUd3ZzTmVfb1o4d0pFNUxGQ3VGZ2dpZTVnMDc3NDh1eUl5RDlua3UwOHBuVFJXMzlBWVZ5bGdxNjFWX191blJwUWEtSGZfbXg2cGpJTHlIUm5JX2EyaVNJTXp6NnhEdEdn?oc=5",
-      "date": "2026-12-11T13:09:00.000Z",
-      "source": "Agência Brasil"
-    },
-    {
-      "title": "Sexta-feira, 11/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcVo1MDN0c2ZtSmpqeGk5YkY3ekE4aVlKX09CbFZJWTd5RFFNc1p0ZDhkLXExajFpaDJuVU5fU0NFdDRLbjMzcUZXenVRV2hxdkF2SVpKVDhTS1QtMUdSLWRRZ0h5eGVDaDZyOFJEMC1mV3V5OGNvNkZ0MWRBMU1iLTV5UTBoak5xYTFhNW1mS2dETDFSMzNMcS0yOUhLUkRfUUtkLWxpSjNNNkpFV0NpUzdkQ0hmNlEyYjZrOXoyOUxHbWg4dENzZWt3?oc=5",
-      "date": "2026-12-11T12:35:00.000Z",
-      "source": "Jornal do Brasil"
     }
   ]
 }
