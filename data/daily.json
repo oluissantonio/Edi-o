@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:52:27.787Z",
+  "generatedAt": "2026-12-15T07:37:25.145Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.7407,
-      "change": 0.10986328125000726,
-      "ref": "2026-12-11",
+      "value": 5.7686,
+      "change": 0.48600344905673193,
+      "ref": "2026-12-14",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Dinheiro, negócios e escolhas: 8 conselhos de Warren Buffett para a vida",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzFjX0lvV29zSXc3S0dJdTJSdVd2VzY5N0FBd0NqYUZ2YndzTVVpNEhZdzRjdVhwaElSQXQyVXRUZlc5cjc3dnh6SUtRMktLc0VqSHRhTnVLdXlxaVZ5QXFtRGdNb1l0VGlwYjFySTJldmhHV1lGdHBfcjhlejFpNGlfQzhDbGFUT29GRXQ5OXlJX0xrR2lfa1diU3JjQ2dDLTdZTWIweHBGaWNNelNUTG9n?oc=5",
-      "date": "2026-12-14T01:30:00.000Z",
-      "source": "Times Brasil | CNBC"
-    },
-    {
-      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
-      "date": "2026-12-14T00:36:30.000Z",
+      "title": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
+      "date": "2026-12-15T06:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "APIMEC Brasil e IBRI anunciam vencedores do 7º Prêmio voltado ao mercado de capitais",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzNOcnF1ajJjZkVCSkR1RG1tVzRwZUY2dlVWUGlSNUN2b0dqQ1FzU0RrUnk1MS1ERUh6VUVHUlFkQ2dYVVU5Ni00OGhVU0FCU1FPdzd6S2VCVG1JWllxUEcxRlJTd2Z3UmRBYWdzcU5fVVNXR0dDWGRYQ3FETVJ0Q29kZXJNdVJVOXpiSGx1cVBqd2ZHQWg0c3luVzhtVlFGUzFsSkt6dG40azJuUWVDZGxsd0Q1QQ?oc=5",
-      "date": "2026-12-13T21:40:08.000Z",
-      "source": "Brasil Inovador"
+      "title": "VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml",
+      "date": "2026-12-15T05:00:01.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Até onde é sustentável a expansão das grandes redes do varejo brasileiro?",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEh2dlozVW9hRFZrNV9mdW5SQzRkYWV2aFlTNE9xTmJoQnAzVXVTNTdwM05TOU9LQUR3ZUxRZXJDRkE2cks4OHkxd21vMVNmZm5XMDVuOTVCX2FTaEk0cFRPVVZlQTUycnNOeDhYUTllbnppMjJ3bjNwNHlJd010SEZ1Tl9CNERma0NoVl9hTkxKZlZteWdHRVBWWVN0aGJ4eG1BT1JKYmk4YTV5Qk1OVQ?oc=5",
-      "date": "2026-12-13T20:10:00.000Z",
-      "source": "Bahia sem Fronteiras"
+      "title": "Em crise e com um déficit acumulado de R$ 700 milhões em 2026, a Geap, plano de saúde dos servidores públicos federais, criou fundos de investimentos e aportou nas instituições financeiras que foram pivôs dos últimos escândalos do mercado financeiro.",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BNVZpZ3BISXVTbDRaREVyZ1ZVaVVuMjhnVzJ0UlRSY3lZM19wREQ5THl5UHFyajNZMGxoQ2xSQmt4b1BlUWhVQ3hVaEd5LUtpUUE?oc=5",
+      "date": "2026-12-15T04:54:47.000Z",
+      "source": "Instagram"
     },
     {
-      "title": "Bitcoin atinge menor patamar desde 2024 com juros altos e incertezas no setor",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGJTLW1BTTJuSjYzTW5mUUM3M013bTFBTkNKQkVjZHJod0VQMG9nYW5DWUpEZEctdGZ3Q2RzdXVXbVNCUHNXRUFwSzBJWGNsakdtNy1OdjhqTl9MQlZEN1JVT2d3akFFcmt5eUZqeERTQzBpV2N3Ykk2OVlUOTc2N1pyZVhvWi14Rjc4UkVGd0hQSHhXYmVyNTgxVVBVdG9wYzZUTFpyOXZUT0o4cEpGYjBFQXZQNlZyTmFvUDVpREplTjM3T3NQS241M1dKajBNWUhla2ROQQ?oc=5",
-      "date": "2026-12-13T20:02:12.000Z",
-      "source": "Jornal do Comércio"
+      "title": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+      "date": "2026-12-15T03:00:01.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Mercado corta a previsão de crescimento do PIB de 2027 para 0,6%",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWENyeTRQa3V6R3IwLUJYN2JrMTlIdFkxWEtEZXM0WXcxSVRXWXFzYVdZdktHbThQeHlSY2ZYSDIyZ2pfYTJrVEx6V2lRUzBWeDdYQUFESzZuSy02bUlGcE9VSTdtVXRYaGJKQjlmRmV4bFlmcWJzR3dTUl9JNmtvRVUxWTVlLUpmcU14WDh6T0hSWDl6N0tqbFlrLVFmM0dpd0tR0gGoAUFVX3lxTE5lYmprZGFUTlpuX3pBZHVFc0VtQ1c4NjNEdU9mNGVYUXlFUkhXSEE5aXY0RUc4SGdISkg0WDFQOFgybWthTnFvMTJZMnRNSVRZVk52ZGJCT0ZiZ0daTGVtVVBTRjJxTV8wcF9wZTQ1LUNUSE5hNGZZaEtpN1JCX0RsSk5MTVV3dXk0dEgzTWNieVlscDFnX3RJWENPNzZHVE5SLXJfYXJRQg?oc=5",
-      "date": "2026-12-13T19:51:00.000Z",
-      "source": "O Cafezinho"
+      "title": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+      "date": "2026-12-15T03:00:00.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "DAY TRADE 14/12/2026 | Abertura de mercado e minicontratos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2xFQThXanZ4c2t6SFZCcU85dVI5Sjh2R3Y4V2VHVHlHdXJjRFN4SlNvNUY1TmRSa2hOOUJad3NlTzRMdnRKTXpyb3FyNnMwaVoxaEh0Sjd2Q05XRWp0YUpCWGpCYkJBY3FjbVlieDZ2cXB1ekJOcmFuTHNuRld4WDV5WVVGRUwzc1JWUUduOGdodXlPM1RlNFJSeVk3MDFvYkhQLXhjc2VNNUtBQkVDNkEzbw?oc=5",
-      "date": "2026-12-13T19:21:54.000Z",
+      "title": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+      "date": "2026-12-15T03:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+      "date": "2026-12-15T03:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "DAY TRADE 15/12/2026 | Abertura de mercado e minicontratos",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakMtdjBaUklveUl1QXpTUTJZeDlRVXJ5WVNQQno0NDhuS2ZLZ1BGNEt3QmlXaXNqZHEzMkVuaVE3QnlrN3lhamxHMl9ZcFdtbUEwa0pLV0xKMzRPVm9IUGk3ZHQxcmdDd2d1cjdNVkdwSmtGUGZNa3ltS0F1SEZXU3c3eVpFc1J2Q3htLUpKWFAxVE1pSjFYbWNQRjV4R0VWNy1lM0hFYkpFSlY3ZWFmSmI3WQ?oc=5",
+      "date": "2026-12-14T23:48:10.000Z",
       "source": "XP Investimentos"
     },
     {
-      "title": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-      "date": "2026-12-13T19:11:15.000Z",
+      "title": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+      "date": "2026-12-14T22:49:52.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Da dominância financeira aos juros e spreads civilizados, por Maurício Luperi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVA4WktjR0JibzEydFhycHc5TlI2VDdNQ0VjbDJxVXNKbUJBZ0theFRXR1JvRDZ6TV95bTJfbXZpVXUyRVFkYW85ZUI0Y1dzbWtQb0NGdnBNSFAyRWFNUTNTdjZXRFI5TUM5cTVPdl96d2RYWjB0UGpkaU5XbjhlZUhndWhib2FkVmV1ME1BX3BmVmd2Vjc3VlVQM01iUER3UFE?oc=5",
-      "date": "2026-12-13T17:04:00.000Z",
-      "source": "Jornal GGN"
+      "title": "Mercado financeiro eleva previsão da inflação para 5,2% em 2026 pela quarta semana consecutiva",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVV9yNFNRWHlFT05PcXRGc09hYVAtSVZzRmdxdlBDa2t0VEx3dkFHVUVKVXQ2UHRfQVNJb0lGWklPYS1oeHYtOGJVWEh6Szk0aGRCWjJxeVRsclpfRWxnRUNNQzNZYldDNERIMVRCSWYtQ0xlZnljUkZKVWlMZV9idTJQbUJFV3h2Z3VEUWgyeWhvb3dVcFo1d3JzSGlRblp6UjZtS3RKMmFmVFA3cU0tRXp0YnE4U2RydG9KUmg2OXFRLWxWR1U5LXRHYjc4TVM5UnZ1Zm1yYmhwa3c5S1BZMG9BZw?oc=5",
+      "date": "2026-12-14T22:33:00.000Z",
+      "source": "Portal Ponto PB"
     },
     {
-      "title": "O plano do Banco do Brasil (BBAS3) para virar o jogo, fim da isenção do IR, a escala 6×1 e mais: veja o que bombou na semana",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNlUxelJ6dl95bkczYXR0VmtnemdaUzJWcHA2Q2FHUVdzSDZEY2ZuR2RqYnFFaHR1NTk2X3VFbExITGp6d3o4WVdLRDgxSm8xNngyQzgybWE5OXVOQjNqOVhQSUhTOERKNEEwTzl0U2NjbmQ2ODdYaVhqZEY1QWczM3dOeWprMVZiWE95R0FVeXNjck00UVJ3cjFNSTFSbzg1Qng0NDgxVzlKT2tDc2Y2Qi00QlJjMVkwUTd5aDJLSk1tSDg1WTBhcnI5Y21Nc0RpYUtGR2RoSktjalBKa01EM2M3eUxYMlhCZTlFczFocGN5dFh5ZmxEYUhKMA?oc=5",
-      "date": "2026-12-13T16:01:00.000Z",
-      "source": "Seu Dinheiro"
+      "title": "Mercado financeiro eleva previsão da inflação para 5,2% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEdDMXpNOTlMZDJmdDcyVTNiS25tMGFLX2sxcFQ4VGJUWURXUXgzLUJoNjI0cTc3ellEelBIRjdJcWtqVGF2OUNra3pPVDFXeHJEYWI1SlFDcFJoRmdZYjFmTHVjcXpHMmlIeXg5RE5CdWhMQlhuc0U1eDZlSmlLNFZtMEd0ZWdrS3RaS01EbmZZTVhBY2dyVDRfRVVNRGRYUFpiWVRHTUtHVndKRjMzcDZfRFE?oc=5",
+      "date": "2026-12-14T21:52:00.000Z",
+      "source": "JD1 Notícias"
     },
     {
-      "title": "Brasil lidera dividendos na América Latina, mas concentração em Petrobras e Vale é um risco subestimado",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeTRkSzROTmFVb2JaTjN4OVFOQW5tUEt3eHNRUDhJVkl6Rms1aGRMUFp3UnZka3d5ZUJBdGpETVp6T0lkVmN4ek00bDBiQ3ZHc0dvNkc4dGdnNnhyVURDMF9QQWoxOWdEWTQ2cUxBUW9VQTZvUUE3TzA3a2o3N1FFNVJqSVFNQ1JTdmQwanRmWGdDcUpRVUxV?oc=5",
-      "date": "2026-12-13T15:36:13.000Z",
-      "source": "BlockTrends"
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlR1dmdHR2xlaDRKckJRSW81bUpxZVhQNjJmVWJWNEF1YXBnbWtheWE0Z0c4bjZ3ZWNHaVIzTW9NVnZYd2VDRnFNQzh6NkpCbktxWWZNbXBINGpoeXZsNU82YVBSa2dFbVBTejRBYW5WNTlFTGpsbWVncjUyalJnYmZzQXpDR1U0bm1TTTZIYzlENFpaWEhtMjlPdmNHVk9HLWpr?oc=5",
+      "date": "2026-12-14T21:32:00.000Z",
+      "source": "UOL Economia"
     },
     {
-      "title": "Mega-Sena 3.098 acumula e prêmio vai a R$ 16 milhões; veja os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/13/mega-sena-concurso-3098-confira-os-numeros-sorteados.ghtml",
-      "date": "2026-12-13T14:05:06.000Z",
+      "title": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
+      "date": "2026-12-14T20:31:51.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Mercado financeiro projeta crescimento de 0,6% para o PIB em 2027",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVE4zSGVHcjNEalBjaUhZOU1GLUFUZFY2M3JLY0Iyb3FEbkhFRFZHb01UXzZleVlZZ2dxLWo4OEM4OWZydVROSHZubGFfYWZIQ2dqZTR1X3RKU0lyM3VDSmdNd1lORGJVQzdCXzZveTZCcmVlM200MUM4ajVpU3ZFdk9FU1RaRE5vbWtHNG4xbGRMazR6OURiYmdwYmJDVlBTcVFoUFZB?oc=5",
-      "date": "2026-12-13T11:21:55.000Z",
-      "source": "Portal VV8"
-    },
-    {
-      "title": "Influenciadores transformam a rotina no campo em conteúdo para as redes",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
-      "date": "2026-12-13T10:30:00.000Z",
+      "title": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+      "date": "2026-12-14T20:23:24.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-      "date": "2026-12-13T10:30:00.000Z",
+      "title": "Geração Z redefine mercado de investimentos e 84% dos jovens investidores já recorrem à IA",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSE1mOVFRczlPcmo0dU0yOWlvblJEVU01TGhjX1lhSXFwUTV0dWhFYzE0allsTmNPOUVjRldHTVpoaHpFc1RFUUxzaEdWeWxPR3Y3M0JLeS1RRGxGLUVpVXdUekxxX2RmREVBQkVzbTJUODZKNTM5WDhDaEg5a0d3Zm9XQnl3WXhiM1VmZGJtVENPeGFTV252RGZFUnZhTENLaXZxSzE3aHBOMGRqMEluajByckF4ei03Uk5GRU8yU1hzaG5PUFE?oc=5",
+      "date": "2026-12-14T19:30:00.000Z",
+      "source": "Portal IN - Pompeu Vasconcelos"
+    },
+    {
+      "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+      "date": "2026-12-14T19:05:32.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-      "date": "2026-12-13T09:36:36.000Z",
-      "source": "g1 Economia"
+      "title": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
+      "date": "2026-12-14T15:05:00.000Z",
+      "source": "Agência Brasil"
     },
     {
-      "title": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
-      "date": "2026-12-13T08:00:00.000Z",
-      "source": "g1 Economia"
+      "title": "Mercado financeiro abriu o dia com direções opostas entre Bolsa e câmbio",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjU3MWFkRlo3WE9XUktTRm5LNll3ckZNSDBjVkZJb2h0Z2d6QWNkSzdUMWMtRnJjR1VJbFZaUWtvejZKODg4Y2JaenZkekV2c2ZuWUE4VnBScGM4T1lwTllfcU1zU1lDeDBUZjFMR2VmVm1rQ1RvZVM3WHlKMmFvamg3dE5ldkwwS3J1X21wQkVyV0dvc3lhbm9TMDBoUTVjUXFNbG9pQUo?oc=5",
+      "date": "2026-12-14T14:42:44.000Z",
+      "source": "Monitor Mercantil"
     },
     {
-      "title": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
-      "link": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
-      "date": "2026-12-13T07:00:01.000Z",
-      "source": "g1 Economia"
+      "title": "Boletim Focus: mercado financeiro eleva previsão da inflação pela 4ª semana seguida",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjhVSC00ZGZ6Ulh5OWE2MHBibXhDaUtqRWxqdDZTQlZ6ZXZrS1ZReW5uTlljZDZrelhQaE45R2dPZ2sxbGJoRFFnTTdGZzZ4eDlXQlhaYUdPYVR3RXhtSnhmODQ1WTFKMXVIMlpZdzFENk9ZNThSelg3eGtmWldGREZNcHlhX2VwZlNHSVBCU0xUc0RTY1lqU2x3SUljTmdqNXIzSURhMl9PSlZPNjFIaWI0alNtbjR1dk1xNmdVeUVuQQ?oc=5",
+      "date": "2026-12-14T11:54:00.000Z",
+      "source": "CartaCapital"
     },
     {
-      "title": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
-      "date": "2026-12-13T07:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-      "date": "2026-12-13T06:00:00.000Z",
-      "source": "g1 Economia"
+      "title": "A previsão mais pessimista do mercado financeiro para o crescimento da economia em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWVLOVBKMFFqOVRhOHVDMG1iZVNCRVhhMFJwdE53QXlOMHRLdDh1VU1SYW5NSGx5dWtBa0UzQ3BoX3JZYXdZekN2d0VJVHFfNUZPMGdyd1d1aUdfdGMxNVhpWHpKZXlZV21pUXVSV292UkphZUNqRjBGQWZYOWhmaldLS0x5c1NqTTBvSFpPV082eXVRbjhXVzdFTURwckRXMjRxVWJFS3JWZw?oc=5",
+      "date": "2026-12-14T11:29:15.000Z",
+      "source": "VEJA"
     }
   ]
 }
