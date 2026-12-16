@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:44:24.115Z",
+  "generatedAt": "2026-12-16T19:54:59.834Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.7868,
-      "change": 0.31550116146032336,
-      "ref": "2026-12-15",
+      "value": 5.7691,
+      "change": -0.3058685283749307,
+      "ref": "2026-12-16",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
-      "date": "2026-12-16T04:36:56.000Z",
+      "title": "XP lança documentário sobre seus 25 anos e a transformação do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGdpQ2FHckJHYXpMTjVpb2Q4dDNRQnR2VTBuYk9QSlR0VzFVb2lWY1cwQmNZWklFWFVkSVVNMEZodDBIbFM2UDRaR1BxM1N6SHJJZnN2UzN1ZjQ0SFAtTEFjb1BwZjJpOTZnVTdCMjNkYUJNVF9hQ3NWbmFJdm9aVlR1bkl1eVI10gGOAUFVX3lxTFBqcVVGUnpiQXgzeHJ1Q2ZGOTdUNkZDX0pJSk02ZFR1ejVIZEwtd085bUtLdWhZZ21rRFpyQXZCRU9yVGdHV1hJRFY2c244LUJoeXpWZ0dYenV6X3RYdURERjJDYTBWOXE3WGgxZFY2dHgxNGVvbjZBZzNyaFg2LTd5RjZyalJzanBPMk9tYnc?oc=5",
+      "date": "2026-12-16T19:05:11.000Z",
+      "source": "InfoMoney"
+    },
+    {
+      "title": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
+      "date": "2026-12-16T19:01:31.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Senado aprova marco legal que dá ao BC poder sobre mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUtteWVZYW9UM3BqV2pTcEFtZ1RTODI4ZGlUS1JsbkdiQUQzbFhscW1XYmY5dGpJVDU4S3c4T1VTREV6NW5KUmJrN1BGUjI4bk5Way0taW1iU2lsLU1OSm9EazZoSU5la0E4RmNHNmFkUjRIOHhaNTA3ZjRyNkJYeTAxbm45TXhldkhzXzF5RUwxSFBZTHJNNzRyQnVJcHRLdTFJdFdKNXRzZEgzZl9kMzhESQ?oc=5",
-      "date": "2026-12-16T04:18:47.000Z",
-      "source": "TV Sim Brasil"
-    },
-    {
-      "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
-      "date": "2026-12-16T03:00:01.000Z",
+      "title": "Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
+      "date": "2026-12-16T19:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
-      "date": "2026-12-16T03:00:00.000Z",
+      "title": "Enquanto novas gerações diversificam e se aproximam do mercado financeiro, mais velhos ainda enfrentam dificuldades básicas para guardar dinheiro",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMWEtM2k0TllNc0NoTW9xbE9IcmFaZWwyVXowZk4tbFhQYzdYTVI1VktSdTVCWVdzdnp5TjI4MnNEMDA3dWQ1NW9XaGVmTUxfLWVkSTlfM2tMbDNpRWhadVZkdEVEYzVqMmlPZnVNUDMxTnhMbm1NejhLZUJ5NFR4T0V1bHRlNUppUGVMLUtpZW1jQW9wbTBBdUhSMTJDSkUyZTRLWlJkcGw3VmZKYU9EQkhiMFpLNll3X3dudDlWTl93REVlRERFOU13SEdySXlRNFR1NDE0VVlwWkxwcGlxYllBRzVWU3dqYXFnNjlKazJfNXRVeTBOd1g0VkFnVXZyYXhxUQ?oc=5",
+      "date": "2026-12-16T18:36:58.000Z",
+      "source": "Confederação Nacional de Dirigentes Lojistas"
+    },
+    {
+      "title": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+      "date": "2026-12-16T17:06:13.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-      "date": "2026-12-16T03:00:00.000Z",
+      "title": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
+      "link": "https://g1.globo.com/economia/negocios/noticia/2026/12/16/cade-aprova-compra-da-medley-gigante-dos-genericos-pela-dona-da-ems-mas-exige-venda-de-dois-medicamentos.ghtml",
+      "date": "2026-12-16T17:03:43.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
-      "date": "2026-12-16T03:00:00.000Z",
+      "title": "BC divulga Fluxo cambial mensal e IBCR de outubro",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxWkk3cVE4b2hGaERvLUtwQTlwV0xreXdSazg2WXBSbnoyd08wSlBDSnZlZGdnOGdKejMyak5UZnV5RUJXV1JsTEM4aUdxOWs2aXJ6VFh3MmFNb3F4?oc=5",
+      "date": "2026-12-16T17:02:05.000Z",
+      "source": "Banco Central do Brasil"
+    },
+    {
+      "title": "Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-pela-bbc.ghtml",
+      "date": "2026-12-16T16:07:10.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
-      "date": "2026-12-16T03:00:00.000Z",
+      "title": "Quarta-feira, 16/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb0J1T2JEQkVRSnRRdnpzRkd0anRjTUhwYzBRVTFVOWhZa2lGMllZeUFGVGdwOWkxV1ZmYS05ZTFiX0MxREtESTgySEtZWHQ2MWY1YzNYRjRjalFDR2I1OWlaUVg4WnhmUG14WXZCZTllQ3hBWjV3TGVFMklEQkNkR2U0aDBBYWxmcTFrb1NsZUhUT0J2bXdSNGlWREd4N29wdVdURnU2UHZrVmJWTk44Nmx0X3NTUmVKWmp5Z2lya01jMkZWMHdkVnV2RQ?oc=5",
+      "date": "2026-12-16T15:41:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "Azul fecha parceria com Air France e KLM para ampliar conexões entre Brasil e Europa",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+      "date": "2026-12-16T14:50:16.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Senado aprova novo marco legal de infraestruturas do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcU1FallhOEpfQ09Kc09fUDZSM21TVUxDdXp3QXJuZjdFZWRlbERSTkNPdXRlVmoxTk1JM0k4WXdxN2RSY0xMdHNjU3NBSEp2SG5KNmw4NzM2UmVFY3hzYV83ajNxZFlnU1pmLWdMUzA3OHNwVC1Qd0xaVXRlT3NXYzhZaW5YbENUaG80Z1VWYTBXaVRNbDRTQzg4czE5UURZWVRHTTdIeVF4RzBCODZV?oc=5",
-      "date": "2026-12-16T02:48:12.000Z",
-      "source": "CNN Brasil"
-    },
-    {
-      "title": "B3 [Bolsa de Valores de São Paulo Bovespa BMF] - Tudo Sobre",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXpEUnctUmw4RENjX2IxR3dxdTZtN3VRZ3FVUXFGZVJMank1MTY4OGtfRFJWbllsclE4Ulp1YTVoWHlFeERIaHk5OGRER09IOWdXUElMcWxGUm5GUlc5cjRLazFJSzdhUU0tTzZ0STlWay11eEZlc0NWZnhRLVd2VWM0bmhSRnFTMzlr?oc=5",
-      "date": "2026-12-16T02:42:54.000Z",
-      "source": "Estadão"
-    },
-    {
-      "title": "Plenário aprova novas regras para Sistema de Pagamentos Brasileiro",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVhfRExpbDR4RzU4SEt2R0J0MUtHd0JMMFNyeDc5YVlEMUtEX1JzMmJxbF9zaVN5VWxUS0x5TUlOVEpvTm9aNFBIeUU3R0ZQWm10VF9qU2MwVmpVOFRxYjBIVjNfSG5fZjVLZXQxWkFfbFdzUDN3d1E5MG44MGdRMmFyR3FYblRMNUoxd0VGZ0J0eVYwOHJHb21QeXBWRkEtb1hyaF9pRzRuRjlfTHg4ck9UaGdGSlNSc3ZXc2JB?oc=5",
-      "date": "2026-12-16T01:46:00.000Z",
-      "source": "Senado Federal"
-    },
-    {
-      "title": "Senado aprova PL que define papel de BC, CVM e CMN na fiscalização do mercado de capitais",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnhPTUN2NEIwUFVJQjVZN3cyWU90TDZuX2luWVNFemZGWkNEbFRDWGpKNzR5enJINGFLblJ0VjloVnRvZVFBMnp2WGNpYkxpYjF1NWg4anRHSElzVGtPU2hrYW1JQjFObnROWXRrVjlxZ00wUEZ0SFFoa0JFbEx0dGw1WFBqQjFjY0xTWDhVd0puTl9OR08yTWp2SU5XczJIWGNzeEVldDRaalFRZ3JPLVVNTUZjVU9pUEZHU0ZBRVFFTHBISWVpQmN5ZzlYVS1SakxnZGkxU3hyOEVn?oc=5",
-      "date": "2026-12-16T01:37:44.000Z",
-      "source": "Valor Econômico"
-    },
-    {
-      "title": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
-      "date": "2026-12-15T23:44:46.000Z",
+      "title": "Dados de chaves PIX são expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/dados-chaves-pix-parana.ghtml",
+      "date": "2026-12-16T14:35:37.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
-      "date": "2026-12-15T23:16:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml",
-      "date": "2026-12-15T23:04:53.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
-      "date": "2026-12-15T22:47:21.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Bolsa volta a cair e fecha no menor nível desde janeiro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUlONFItemJ2VmcxZzZ6c2Y4ZzlVNElXeGhzVDJoQTE5d2MtZDVLNlhCNnRZTmlKUXBDMlRyeThjY1dEQjROWFFqNk9UcGRmNE5WXzNjRm9rY3lBUjNNSXh5M3VJQ2s2RktWU0xORGVlNUJleHZuZzJnZE9zUmJkUnNzckJwQ0xfOE5kYjJmTFJhQ1BseXI5ZlJmaFJhM0NiRGNsQS1yZFpEQXFuS0xFcw?oc=5",
-      "date": "2026-12-15T22:28:00.000Z",
-      "source": "Agência Brasil"
-    },
-    {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZ4ak5sV2ZiV2FXTV9sZkhuT09ORnlkNGhjeTZNUXU3b1pHN0JwQzlzZU5GSUlYdjAzSk1QOHNMRDc1SGtPWGFNNXhqSThMLVZrOHNpMkUtci1HUXRJcEtZRkxnRE1DXzVvMTE3akYtMnVIOElwWWZoYjRwLW1SUXFaU0dUZVVaMmRCRGFadGN1RnA0VEVqUVlmNmFIZzAyYmRZ?oc=5",
-      "date": "2026-12-15T21:33:00.000Z",
-      "source": "UOL Economia"
-    },
-    {
-      "title": "Einar Rivero: Bolsa registra recorde de volume financeiro em meio à quarta maior queda trimestral do Ibovespa desde 2020",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWFhVVEtckV2YjhxTnZIcVJGRmVSVVBzeXVtYy1URWpsLTFVelpvNVdwSzJRMGJpbXEydGZmTnNuenVxTngwMkQ4eUw5aWtMdmE5bXk5Q2hzY0VINFAtbHV1cFJOUVFXMTRPUDJSd0NJQVpCRlM4b0g4azRfSGZPVklOa2hoZnBNZE44Yk90YV9RT29nSm1PU0FiU0s5SXZIWWN4QnowMEltZFhyQzZFZHg3MmoxZXpGSnoteDM3Vi1YQTBoYW41d2p6MmtYZjdGVWI2azJkUjNrTmV5d3RwenhfQVBZNEdyQVVCZ1NFbWxBdVdG?oc=5",
-      "date": "2026-12-15T18:52:50.000Z",
-      "source": "Bora Investir"
-    },
-    {
-      "title": "Mercado financeiro iniciou o dia em compasso de cautela",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdS1BZkdEV3F4Zk9LM3pBZWNXY090RFFweXZYdEpxaDJLSzd2bmRRaHFCNk5ma1h3TS05SHZSamlLSkVtRkIyYlJLTUpFX1RBWUJnYlVsT1VDN1pHSURuTlBUeFJjcl9sOVZFXy1wRVN5SDQxekZ6UTc3azRKLTRrZGtmOWRMRDRJMGxBQ2FaSGZCUQ?oc=5",
-      "date": "2026-12-15T14:27:33.000Z",
+      "title": "Mercado financeiro brasileiro iniciou dia em movimento de acomodação",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1dyXzM0QS16eXdkRkM3alpSbHFrY1dxWE1ac2xvOHpvTEpEV0dxSFdhNVdGTTJVVTYyOTRkcVp4WTRDLTFKcC1ZT2pRVTVpR3EzVnZZZmJqUUNlSUk2Mmtja1VqeXJ1U0lvT1VncjFaRXdnNmwxUHNFbnE2blN2b0U0RGxNa3dZWjN6Znc5alZXaUFpeXZHek9qNzhneV93Vmxj?oc=5",
+      "date": "2026-12-16T14:24:03.000Z",
       "source": "Monitor Mercantil"
     },
     {
-      "title": "Private Equity na prática: disciplina aproxima graduação e mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTFhVlVYYmd1Nm5wZXliYjFlWkMzU0FmM1BwZC1sWEloVEVzV3pqVlp2RWlTMFZOSHVJYlBkLVJXT0FlX0F0SVFnamJqWG1WaEhZb1RSLXIzNTBiVzdWZDhDUndlaTZEd1IwckM4V0tUSUNPbGhTdElPWWZvOW4zX1JuNnc1bWN0RE1GSV9nektrRDRJUTNOOEVVSTlKelVIaUNfdDl4WUQtdzA?oc=5",
-      "date": "2026-12-15T12:00:00.000Z",
-      "source": "Fundação Getulio Vargas"
+      "title": "Nordeste amplia espaço no mercado financeiro brasileiro",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81UlNQbmpJVDF6amdNcG42MEU3UTk2R3JLQUFtYV9ka1lRYjRfdGdDbTY2NDNjUmdicEhmeFNfb1h3Rm1Td0xHR0pYd2lnWmZJQ3AzcEN4aFc1UmpQZXdRSi1uWDVsRDRuSlRqZGlYdTM4MzdpV3BsMzNXbXBrQTg?oc=5",
+      "date": "2026-12-16T14:07:47.000Z",
+      "source": "TrendsCE"
+    },
+    {
+      "title": "Senado aprova marco legal das infraestruturas do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNalRTVW9YTkkzOVdJZ29yZVNRQnBTM2VSWnBLYUpUVC10THdNV1lqYjF1MlhiOWpXdEh1blI5NkpjYTBpS19OYW1sS1piaENXWlgtaG16SWQ5ZEpGamxRUHdqSGp2SGE1bGk2V1dSNmE5QXVfbGdpRGpEeTlYaUc1NWgxM09xbExJeXJwUVRiX0dOOVVfY2FYZFlnY3JGcUkwSFdVZkxPaFRiaGs0Z1Uzc1JsOUdVUVR3b2x5VWVKcndOLWdPb0gtZUNB?oc=5",
+      "date": "2026-12-16T14:07:19.000Z",
+      "source": "Jornal do Comércio"
+    },
+    {
+      "title": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
+      "date": "2026-12-16T14:06:11.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
+      "date": "2026-12-16T13:33:33.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Senado aprova projeto de regras para infraestruturas do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWW5RZkNvdzVNM1Bockp0RkFJNkxudVhKYkdGdFd6VGFYMUF5VkNwQWN4SnVnbEdJYXBpOGFVRHFncjNIekxWamYtMFdqTjc4Q1NvVEstZ1ZabTlBVjN1aFQ1UVhwSTlNYkZ5RXE5MktHSmdrSWdtSC1OejY2REVGM2Zma2VXQjd1Y3QzcUdoX0tnOFBpWldGUHRfX3ZBdWxWdzN4b2ltNF9wck9ERE1oWUIxYkIyZ3ZPRXQ5VXNsdF93RlF6NXhHSzJ0RnJsdw?oc=5",
+      "date": "2026-12-16T13:30:13.000Z",
+      "source": "CNN Brasil"
+    },
+    {
+      "title": "Carros terão etiqueta com origem das peças e só alguns poderão dizer 'feito no Brasil', entenda",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/16/carros-etiqueta-com-origem-das-pecas.ghtml",
+      "date": "2026-12-16T13:19:18.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "CVM debate avanços da tokenização no 3º Encontro com o Mercado do GTT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHRxb3ZNRldaV1hSTnZBWkphbmw3ekZMeFdtWkNMWHgzeEtEWExHVEh1UG5SUDFsVFZ0ZjJiN0JobUZtdGlSWXVzN0ZWZWpqMHJLMk5ZcVFxVlFsX0MzQW1abVpMYVhtWUdSZmQ0SzJJUWFLMk9TT0NCVS1iTnhrQ25zMjRYeXFNZjZSUk5qMTFkTWlObVQ4OWxpSGRFSGFOcFFQXzlucnpuWUMzb3N4VUM5d0l3Rk9VRVlJM3RB?oc=5",
+      "date": "2026-12-16T13:09:00.000Z",
+      "source": "Governo Federal"
+    },
+    {
+      "title": "Senado aprova novo marco para câmaras de liquidação e outras estruturas do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdndFZXR2X3RCbnlFMlhrTi1CR2w1MWpMRG5GR0lRVzRRR3prRUg0Mm5IZ0ZNaVI4dEE3Ykh2QWdDSDdNcHBadmtWZ1RWaUdiWm0zYl9CUGdHTlM1dzhwQkVleTZDaTVIelh6OEhVSVROVXluSHktX1hja3lwaEFXbFNHanhqRFZSV19ra2szUnJUQ2VJQnJv?oc=5",
+      "date": "2026-12-16T11:49:49.000Z",
+      "source": "A Crítica de Campo Grande"
     }
   ]
 }
