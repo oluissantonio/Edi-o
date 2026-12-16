@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:37:25.145Z",
+  "generatedAt": "2026-12-16T04:44:24.115Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.7686,
-      "change": 0.48600344905673193,
-      "ref": "2026-12-14",
+      "value": 5.7868,
+      "change": 0.31550116146032336,
+      "ref": "2026-12-15",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
-      "date": "2026-12-15T06:00:00.000Z",
+      "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "date": "2026-12-16T04:36:56.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml",
-      "date": "2026-12-15T05:00:01.000Z",
+      "title": "Senado aprova marco legal que dá ao BC poder sobre mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUtteWVZYW9UM3BqV2pTcEFtZ1RTODI4ZGlUS1JsbkdiQUQzbFhscW1XYmY5dGpJVDU4S3c4T1VTREV6NW5KUmJrN1BGUjI4bk5Way0taW1iU2lsLU1OSm9EazZoSU5la0E4RmNHNmFkUjRIOHhaNTA3ZjRyNkJYeTAxbm45TXhldkhzXzF5RUwxSFBZTHJNNzRyQnVJcHRLdTFJdFdKNXRzZEgzZl9kMzhESQ?oc=5",
+      "date": "2026-12-16T04:18:47.000Z",
+      "source": "TV Sim Brasil"
+    },
+    {
+      "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+      "date": "2026-12-16T03:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Em crise e com um déficit acumulado de R$ 700 milhões em 2026, a Geap, plano de saúde dos servidores públicos federais, criou fundos de investimentos e aportou nas instituições financeiras que foram pivôs dos últimos escândalos do mercado financeiro.",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BNVZpZ3BISXVTbDRaREVyZ1ZVaVVuMjhnVzJ0UlRSY3lZM19wREQ5THl5UHFyajNZMGxoQ2xSQmt4b1BlUWhVQ3hVaEd5LUtpUUE?oc=5",
-      "date": "2026-12-15T04:54:47.000Z",
-      "source": "Instagram"
-    },
-    {
-      "title": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
-      "date": "2026-12-15T03:00:01.000Z",
+      "title": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
-      "date": "2026-12-15T03:00:00.000Z",
+      "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-      "date": "2026-12-15T03:00:00.000Z",
+      "title": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
-      "date": "2026-12-15T03:00:00.000Z",
+      "title": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "DAY TRADE 15/12/2026 | Abertura de mercado e minicontratos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakMtdjBaUklveUl1QXpTUTJZeDlRVXJ5WVNQQno0NDhuS2ZLZ1BGNEt3QmlXaXNqZHEzMkVuaVE3QnlrN3lhamxHMl9ZcFdtbUEwa0pLV0xKMzRPVm9IUGk3ZHQxcmdDd2d1cjdNVkdwSmtGUGZNa3ltS0F1SEZXU3c3eVpFc1J2Q3htLUpKWFAxVE1pSjFYbWNQRjV4R0VWNy1lM0hFYkpFSlY3ZWFmSmI3WQ?oc=5",
-      "date": "2026-12-14T23:48:10.000Z",
-      "source": "XP Investimentos"
+      "title": "Senado aprova novo marco legal de infraestruturas do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcU1FallhOEpfQ09Kc09fUDZSM21TVUxDdXp3QXJuZjdFZWRlbERSTkNPdXRlVmoxTk1JM0k4WXdxN2RSY0xMdHNjU3NBSEp2SG5KNmw4NzM2UmVFY3hzYV83ajNxZFlnU1pmLWdMUzA3OHNwVC1Qd0xaVXRlT3NXYzhZaW5YbENUaG80Z1VWYTBXaVRNbDRTQzg4czE5UURZWVRHTTdIeVF4RzBCODZV?oc=5",
+      "date": "2026-12-16T02:48:12.000Z",
+      "source": "CNN Brasil"
     },
     {
-      "title": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
-      "date": "2026-12-14T22:49:52.000Z",
+      "title": "B3 [Bolsa de Valores de São Paulo Bovespa BMF] - Tudo Sobre",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXpEUnctUmw4RENjX2IxR3dxdTZtN3VRZ3FVUXFGZVJMank1MTY4OGtfRFJWbllsclE4Ulp1YTVoWHlFeERIaHk5OGRER09IOWdXUElMcWxGUm5GUlc5cjRLazFJSzdhUU0tTzZ0STlWay11eEZlc0NWZnhRLVd2VWM0bmhSRnFTMzlr?oc=5",
+      "date": "2026-12-16T02:42:54.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "Plenário aprova novas regras para Sistema de Pagamentos Brasileiro",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVhfRExpbDR4RzU4SEt2R0J0MUtHd0JMMFNyeDc5YVlEMUtEX1JzMmJxbF9zaVN5VWxUS0x5TUlOVEpvTm9aNFBIeUU3R0ZQWm10VF9qU2MwVmpVOFRxYjBIVjNfSG5fZjVLZXQxWkFfbFdzUDN3d1E5MG44MGdRMmFyR3FYblRMNUoxd0VGZ0J0eVYwOHJHb21QeXBWRkEtb1hyaF9pRzRuRjlfTHg4ck9UaGdGSlNSc3ZXc2JB?oc=5",
+      "date": "2026-12-16T01:46:00.000Z",
+      "source": "Senado Federal"
+    },
+    {
+      "title": "Senado aprova PL que define papel de BC, CVM e CMN na fiscalização do mercado de capitais",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnhPTUN2NEIwUFVJQjVZN3cyWU90TDZuX2luWVNFemZGWkNEbFRDWGpKNzR5enJINGFLblJ0VjloVnRvZVFBMnp2WGNpYkxpYjF1NWg4anRHSElzVGtPU2hrYW1JQjFObnROWXRrVjlxZ00wUEZ0SFFoa0JFbEx0dGw1WFBqQjFjY0xTWDhVd0puTl9OR08yTWp2SU5XczJIWGNzeEVldDRaalFRZ3JPLVVNTUZjVU9pUEZHU0ZBRVFFTHBISWVpQmN5ZzlYVS1SakxnZGkxU3hyOEVn?oc=5",
+      "date": "2026-12-16T01:37:44.000Z",
+      "source": "Valor Econômico"
+    },
+    {
+      "title": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+      "date": "2026-12-15T23:44:46.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Mercado financeiro eleva previsão da inflação para 5,2% em 2026 pela quarta semana consecutiva",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVV9yNFNRWHlFT05PcXRGc09hYVAtSVZzRmdxdlBDa2t0VEx3dkFHVUVKVXQ2UHRfQVNJb0lGWklPYS1oeHYtOGJVWEh6Szk0aGRCWjJxeVRsclpfRWxnRUNNQzNZYldDNERIMVRCSWYtQ0xlZnljUkZKVWlMZV9idTJQbUJFV3h2Z3VEUWgyeWhvb3dVcFo1d3JzSGlRblp6UjZtS3RKMmFmVFA3cU0tRXp0YnE4U2RydG9KUmg2OXFRLWxWR1U5LXRHYjc4TVM5UnZ1Zm1yYmhwa3c5S1BZMG9BZw?oc=5",
-      "date": "2026-12-14T22:33:00.000Z",
-      "source": "Portal Ponto PB"
-    },
-    {
-      "title": "Mercado financeiro eleva previsão da inflação para 5,2% em 2026",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEdDMXpNOTlMZDJmdDcyVTNiS25tMGFLX2sxcFQ4VGJUWURXUXgzLUJoNjI0cTc3ellEelBIRjdJcWtqVGF2OUNra3pPVDFXeHJEYWI1SlFDcFJoRmdZYjFmTHVjcXpHMmlIeXg5RE5CdWhMQlhuc0U1eDZlSmlLNFZtMEd0ZWdrS3RaS01EbmZZTVhBY2dyVDRfRVVNRGRYUFpiWVRHTUtHVndKRjMzcDZfRFE?oc=5",
-      "date": "2026-12-14T21:52:00.000Z",
-      "source": "JD1 Notícias"
-    },
-    {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlR1dmdHR2xlaDRKckJRSW81bUpxZVhQNjJmVWJWNEF1YXBnbWtheWE0Z0c4bjZ3ZWNHaVIzTW9NVnZYd2VDRnFNQzh6NkpCbktxWWZNbXBINGpoeXZsNU82YVBSa2dFbVBTejRBYW5WNTlFTGpsbWVncjUyalJnYmZzQXpDR1U0bm1TTTZIYzlENFpaWEhtMjlPdmNHVk9HLWpr?oc=5",
-      "date": "2026-12-14T21:32:00.000Z",
-      "source": "UOL Economia"
-    },
-    {
-      "title": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
-      "date": "2026-12-14T20:31:51.000Z",
+      "title": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
+      "date": "2026-12-15T23:16:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
-      "date": "2026-12-14T20:23:24.000Z",
+      "title": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml",
+      "date": "2026-12-15T23:04:53.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Geração Z redefine mercado de investimentos e 84% dos jovens investidores já recorrem à IA",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSE1mOVFRczlPcmo0dU0yOWlvblJEVU01TGhjX1lhSXFwUTV0dWhFYzE0allsTmNPOUVjRldHTVpoaHpFc1RFUUxzaEdWeWxPR3Y3M0JLeS1RRGxGLUVpVXdUekxxX2RmREVBQkVzbTJUODZKNTM5WDhDaEg5a0d3Zm9XQnl3WXhiM1VmZGJtVENPeGFTV252RGZFUnZhTENLaXZxSzE3aHBOMGRqMEluajByckF4ei03Uk5GRU8yU1hzaG5PUFE?oc=5",
-      "date": "2026-12-14T19:30:00.000Z",
-      "source": "Portal IN - Pompeu Vasconcelos"
-    },
-    {
-      "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
-      "date": "2026-12-14T19:05:32.000Z",
+      "title": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+      "date": "2026-12-15T22:47:21.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
-      "date": "2026-12-14T15:05:00.000Z",
+      "title": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUlONFItemJ2VmcxZzZ6c2Y4ZzlVNElXeGhzVDJoQTE5d2MtZDVLNlhCNnRZTmlKUXBDMlRyeThjY1dEQjROWFFqNk9UcGRmNE5WXzNjRm9rY3lBUjNNSXh5M3VJQ2s2RktWU0xORGVlNUJleHZuZzJnZE9zUmJkUnNzckJwQ0xfOE5kYjJmTFJhQ1BseXI5ZlJmaFJhM0NiRGNsQS1yZFpEQXFuS0xFcw?oc=5",
+      "date": "2026-12-15T22:28:00.000Z",
       "source": "Agência Brasil"
     },
     {
-      "title": "Mercado financeiro abriu o dia com direções opostas entre Bolsa e câmbio",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjU3MWFkRlo3WE9XUktTRm5LNll3ckZNSDBjVkZJb2h0Z2d6QWNkSzdUMWMtRnJjR1VJbFZaUWtvejZKODg4Y2JaenZkekV2c2ZuWUE4VnBScGM4T1lwTllfcU1zU1lDeDBUZjFMR2VmVm1rQ1RvZVM3WHlKMmFvamg3dE5ldkwwS3J1X21wQkVyV0dvc3lhbm9TMDBoUTVjUXFNbG9pQUo?oc=5",
-      "date": "2026-12-14T14:42:44.000Z",
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWZ4ak5sV2ZiV2FXTV9sZkhuT09ORnlkNGhjeTZNUXU3b1pHN0JwQzlzZU5GSUlYdjAzSk1QOHNMRDc1SGtPWGFNNXhqSThMLVZrOHNpMkUtci1HUXRJcEtZRkxnRE1DXzVvMTE3akYtMnVIOElwWWZoYjRwLW1SUXFaU0dUZVVaMmRCRGFadGN1RnA0VEVqUVlmNmFIZzAyYmRZ?oc=5",
+      "date": "2026-12-15T21:33:00.000Z",
+      "source": "UOL Economia"
+    },
+    {
+      "title": "Einar Rivero: Bolsa registra recorde de volume financeiro em meio à quarta maior queda trimestral do Ibovespa desde 2020",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWFhVVEtckV2YjhxTnZIcVJGRmVSVVBzeXVtYy1URWpsLTFVelpvNVdwSzJRMGJpbXEydGZmTnNuenVxTngwMkQ4eUw5aWtMdmE5bXk5Q2hzY0VINFAtbHV1cFJOUVFXMTRPUDJSd0NJQVpCRlM4b0g4azRfSGZPVklOa2hoZnBNZE44Yk90YV9RT29nSm1PU0FiU0s5SXZIWWN4QnowMEltZFhyQzZFZHg3MmoxZXpGSnoteDM3Vi1YQTBoYW41d2p6MmtYZjdGVWI2azJkUjNrTmV5d3RwenhfQVBZNEdyQVVCZ1NFbWxBdVdG?oc=5",
+      "date": "2026-12-15T18:52:50.000Z",
+      "source": "Bora Investir"
+    },
+    {
+      "title": "Mercado financeiro iniciou o dia em compasso de cautela",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdS1BZkdEV3F4Zk9LM3pBZWNXY090RFFweXZYdEpxaDJLSzd2bmRRaHFCNk5ma1h3TS05SHZSamlLSkVtRkIyYlJLTUpFX1RBWUJnYlVsT1VDN1pHSURuTlBUeFJjcl9sOVZFXy1wRVN5SDQxekZ6UTc3azRKLTRrZGtmOWRMRDRJMGxBQ2FaSGZCUQ?oc=5",
+      "date": "2026-12-15T14:27:33.000Z",
       "source": "Monitor Mercantil"
     },
     {
-      "title": "Boletim Focus: mercado financeiro eleva previsão da inflação pela 4ª semana seguida",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjhVSC00ZGZ6Ulh5OWE2MHBibXhDaUtqRWxqdDZTQlZ6ZXZrS1ZReW5uTlljZDZrelhQaE45R2dPZ2sxbGJoRFFnTTdGZzZ4eDlXQlhaYUdPYVR3RXhtSnhmODQ1WTFKMXVIMlpZdzFENk9ZNThSelg3eGtmWldGREZNcHlhX2VwZlNHSVBCU0xUc0RTY1lqU2x3SUljTmdqNXIzSURhMl9PSlZPNjFIaWI0alNtbjR1dk1xNmdVeUVuQQ?oc=5",
-      "date": "2026-12-14T11:54:00.000Z",
-      "source": "CartaCapital"
-    },
-    {
-      "title": "A previsão mais pessimista do mercado financeiro para o crescimento da economia em 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWVLOVBKMFFqOVRhOHVDMG1iZVNCRVhhMFJwdE53QXlOMHRLdDh1VU1SYW5NSGx5dWtBa0UzQ3BoX3JZYXdZekN2d0VJVHFfNUZPMGdyd1d1aUdfdGMxNVhpWHpKZXlZV21pUXVSV292UkphZUNqRjBGQWZYOWhmaldLS0x5c1NqTTBvSFpPV082eXVRbjhXVzdFTURwckRXMjRxVWJFS3JWZw?oc=5",
-      "date": "2026-12-14T11:29:15.000Z",
-      "source": "VEJA"
+      "title": "Private Equity na prática: disciplina aproxima graduação e mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTFhVlVYYmd1Nm5wZXliYjFlWkMzU0FmM1BwZC1sWEloVEVzV3pqVlp2RWlTMFZOSHVJYlBkLVJXT0FlX0F0SVFnamJqWG1WaEhZb1RSLXIzNTBiVzdWZDhDUndlaTZEd1IwckM4V0tUSUNPbGhTdElPWWZvOW4zX1JuNnc1bWN0RE1GSV9nektrRDRJUTNOOEVVSTlKelVIaUNfdDl4WUQtdzA?oc=5",
+      "date": "2026-12-15T12:00:00.000Z",
+      "source": "Fundação Getulio Vargas"
     }
   ]
 }
