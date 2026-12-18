@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:30:10.711Z",
+  "generatedAt": "2026-12-18T16:13:18.622Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -29,124 +29,124 @@
   },
   "news": [
     {
-      "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-      "date": "2026-12-17T16:00:30.000Z",
+      "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
+      "date": "2026-12-18T15:45:25.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "A corrida dos bancos para erguer um novo escudo digital na era da IA",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTzl0WVMxY0dxOGVFajBJamtXejcxM3FZeWZfbE92dUU0MzJIeDZVWDNSdkRFXzFJcEtUenkyNXFMTmRrLW4zbkNUbWY3S3BadURjRk9GaUtrZDNuTFdnejFJNzNTNDE5cm80RmpTNG1URzQ4QTNWUHdTV1JTR0dNYnpoVXBDOWhiNUNTOWYwN0N2UGRhMnJYTEVsenhtZ09leEE4?oc=5",
-      "date": "2026-12-17T15:45:00.000Z",
+      "title": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUdlZjBPaVU3YmRmMnoyOFlHOFBTYU1FRk84S0ZoN29qMnJXaDg2SnZPMVdlZ3FGRlRveGtrSG9LQUVIMzNaVWZsNl9nSGREYk1zTkZpc3A0S3d5aDNoUWgzdC1YbWxvNm5uWjhETnhuOHlzM1pLWWN6bXRYYmJ0a2FpU0YzWEVTdzI1bW1KM0U5NWJ2dUdNYU5PUlU4bHNkZGhlUjZCLV8?oc=5",
+      "date": "2026-12-18T15:40:00.000Z",
       "source": "NeoFeed"
     },
     {
-      "title": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
-      "date": "2026-12-17T15:25:08.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Banco Central não descarta 'risco de recessão' na economia",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
-      "date": "2026-12-17T15:09:12.000Z",
+      "title": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
+      "date": "2026-12-18T15:28:45.000Z",
       "source": "g1 Economia"
     },
     {
       "title": "Informações Financeiras",
-      "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPRTFlQWEwQmc5RWd0RVd2MjJmRU1QRnN3Rk5WbzVQcldDZS1TUi0wamRRUEw1MzJGZ2ZjUEtxMnF0dVJPVEE3dWJ0MWZYQlpPVlhoU25lSUkxMVFNVUpmZ3Q2ZzlhOFBlRTdhUHpmdXpPd282MWxBRmRHYnFRa1JaQWtaR0FOTVczZUFudFZ2a2x5aWJoTE1zTkdLU0tXUXd6aFFYRVdzbnZzQ1JJUFRJeFhXOFFvX3dHY01yLTRpbmRncUsyR2ZQeU1jTzB1RW1qTW51T1Fjd1JkUlM5ZnpkUU5NTV82bkM4cjlxN0wzYXVRRVRScTlsNTNCZkxWMnRDN0x1U3Z6d3RCZWZRa0xhTzhiTWpTb2xobENBNlhZWkdYSkc4NHg5bnI4NHdHNW5PZ2lCZEZWeXU1Rkp4TnA4ZmtUSFZXWEZPVDZTUGVTUHlYVmNlZWlpQkw4amJBTUszUUhnWmxQNjVvci04ektnaUdRdlZ6LWxVRXpMY200bHFXaUFRRnU1Q2ZxWGtHbkNlUkFlUjlaRm0weC1RVnpvZWxYcUtSc3VxQmUxci1Ua2JEaGNMUWZ3VkVEWkpSR3gzN1RfZG02Y0FCWmVFc2RwcGg5ZERfVDJRMGdHRjl2NDZBVVdwdnc0Wl9XLVBwcy0xbXg5QlNIU29TRGNZVWZwTk1PRnphNTEyRjlNRFJwdw?oc=5",
-      "date": "2026-12-17T14:59:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiyARBVV95cUxQZTg1Q1lnTWtwcm5pNllYSk1VY2xUM3hxckdVRnhxdFhaazZROXBwY3JqMzFrQkpxTVY0bzZIN19SMGZCQXZDSThNTXJIM1NmSUhqOE5sd3NFbmd5dk1ZWUNCWHZmNV8xMnFnc2tMbTJoX1lhcTNOUEhJOFBWY2RmYW8zbXpDMW9kYi1NU25UNlI0REFDQVRsYXZWU1ROQWxmcTdteHNYM1RlTnFVZi0ycTJkbmNmVHNqMzNJTHkwUG1ZSlhRWk5NeWJaWTZsTUhsRFhqcjloaFk2cHl2RUFaWENqamQzXy1oSTFKNlR3UEZXbV9NYUhXaHVWQVlIZXJDSkdNejRSZFRzZVBWV2F1ODJsQnlpSHpJNGRENnFldV9kMm5qZ0VJd3g1cS1hbC0xTW9lRlNhYmpnV1BnQ2pCc19jS3dXSXY2RUhlRHJ2VWdxMzlmQzFmcWNVVW53Z1F1TWExSG9hLUdCX1FLeHdfYkhaU3hhR3VOVlNWQ3VwU3dERVVXb3IyQlhnOE04VnlVLW5LLXBNeHF6d3FWWnlNVjFMbklZaFNwS19VdWlCeWVMN2lKQ0JnZUxLU1gybUQya2FENDFfcHA4UEw2cEUwRTRGWkdGYnNKd2NfLWRyX1lvaWJfVXJLZnpUTzRoN0NDM281alFJcExZTFhfaDNwMmJLSVRnekF5UW56SmVRQzVfS3hZbDkzZUtveGo4blBCd19hTFhsWFpJQjRQVUp1akFHU2tYUHpLRWtGQU5wWExRSzIwVnZXTg?oc=5",
+      "date": "2026-12-18T15:01:35.000Z",
       "source": "Enfoque - Informações Financeiras"
     },
     {
-      "title": "Jovens investem mais; 62% dos idosos não guardam dinheiro",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWFUaUg2My1oSnNQcGVTRXJpcjd3M1BOZWhqU2ZMcHVidWF2YXJwZ29aaFcxdzVid1FpcjBKR0ZsYWpZRzh5dlllR3hqaHJQTnhYLXlfUGdBUlFCRHp3OTlHRldnOElDckc0YmxZaThIV0UzZEEtZm1VVm1YcTJjNlhSd0FUMms?oc=5",
-      "date": "2026-12-17T14:48:10.000Z",
-      "source": "TrendsCE"
-    },
-    {
-      "title": "Mercado financeiro avança em Curitiba e abre espaço para profissionais de outras áreas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmdGSEltYzlHX2d1NVZnQ2tIVmlwa3ZtdURxZmh6dHh1TnNuU09Ea2xLOTRCNWdVM0tCbE9EcnhJQmRwNVhDNVVnZTg4VUhJOUp3N0p4d3pGS2pkQWx0WVhMZTc5Zm00dzVudmFqcWZWSTJIT0MweVdtQ2hOTG00NWxKUThNeG9fMHJ2N1FZOUhpZFc2bEtnTmZZVFE0TjgzcUsxdkdZYmFpcllQU21XRVFkSFYwYWljck9xc1Zac0hTUFE?oc=5",
-      "date": "2026-12-17T14:13:23.000Z",
-      "source": "Mirian Gasparin"
-    },
-    {
-      "title": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-      "date": "2026-12-17T13:55:51.000Z",
+      "title": "Mega da Virada 2026: até que dia e horário é possível apostar?",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/18/mega-da-virada-2026-ate-que-dia-e-horario-e-possivel-apostar.ghtml",
+      "date": "2026-12-18T14:42:09.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
-      "date": "2026-12-17T13:55:42.000Z",
+      "title": "Balcão Agrícola registra primeiros contratos a termo para atuar em 'ponto cego' do mercado físico de commodities",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVm40Y0FOUktKc19lejRpNFV0aTBkdDJUTXhDT3VEanRrS1Q3Sl9kaVh5bTVRbGVtYmtla2ppTzdVYkdCVmlkZmRMYnlFM3VwM3c4b2xHTUp3OHAtSVhBZmE3bUgwV0JBWlJnT2tweE03eWJSY1VGNVhsdXZua3o4dGlWVEJKNUQzanpzWHc5RlkxRmk4azZEVHJKbXVOdW9YZTJ0WkliUktCR3oySTlpRlZuTXVCcnRvNHlZU2tXaWRGMFRkNlRlbzV6TjNPUEFVcFRLWW4tRF9jZw?oc=5",
+      "date": "2026-12-18T14:31:00.000Z",
+      "source": "AgFeed"
+    },
+    {
+      "title": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+      "date": "2026-12-18T14:30:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
-      "date": "2026-12-17T13:31:42.000Z",
-      "source": "g1 Economia"
+      "title": "Mercado brasileiro abriu a sexta com acomodação e cautela",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2hyZFhlbW1uWkk2SnV2Yl9veDJCb3VOZTFOYmx0c0VzRHdYQWtLamJQdVZFbVVVOFl2aXZOdUdwa3E4bDhpNnpkOUFUOGRWX01PVUpIRjFTWEJkaXBGTXBuWENuSGwyTm5EQkpSOU5lc0FlcTVhM28zR3lmV01JbVp2dDczYVp5TTlLOUtadXZhWHVHQ21HSHVub0xEaUhKYnZzOUN6WQ?oc=5",
+      "date": "2026-12-18T14:11:00.000Z",
+      "source": "Monitor Mercantil"
     },
     {
-      "title": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
-      "date": "2026-12-17T13:28:16.000Z",
-      "source": "g1 Economia"
+      "title": "Dólar: moeda oscila a R$ 5,68 após forte queda e mercado monitora contas externas e cenário fiscal",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0lUellxejFrTlhWN3JvSVN1YklhZVQ0MUFYUERmSzFLcjV3dWx6US1ubXFmYjV1TkZ6VGItdlNCNVFFdVBBZndfMVpTQk9sQV8yc1ZGTGZsUXBLRXZvVERuMUpKZ0ZnMGpacl9RMWZQNkJLcGhNMkIxNW92REtVZ3Jza0xmR1RCMXdBWWdhUnVLU2NuOWh3VW5kSG1UdW52VzU3YjJxd1h6b0N0QjdMRVB5Y25QZEJCUVBrS1hKMHY5am1UcndZcUlzcl9rTGxEbTZ5aWVQc0Y1TUJsSi1oVC1JcUt0RDBUVl9MYjJ6R3FfQml4QUxmbWdVZ2V0N1JXbkE?oc=5",
+      "date": "2026-12-18T14:10:00.000Z",
+      "source": "Portal do Agronegócio"
     },
     {
-      "title": "Quinta-feira, 17/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWF92YWlCb1JFZmRWLVBLX2U4VWIyVVZqTmVrMnI3SUNia0E2Um5mM2lPYXBZeTB2YnJvNlhIOXhvNGhnMnFwNmc5bGFwVjhpT21qRmpTd1hSTGFLWld6aDN1dGNTdGdhM0YwaGJ6Y3NOUGlHcUZmNTRBa0RCLU9PT2tDRjh6SldSMTBYSjhPYXFhZVU4Rmt6ZHNNMzhHbVRadTFYX3h2bWYwLXd4OEZLUnl6SnFZdmRNZlM2bktIOHc1MFhtVWxfM1Q2UQ?oc=5",
-      "date": "2026-12-17T13:18:00.000Z",
+      "title": "Escolha de Trabuco não afasta risco fiscal, diz CEO do Morgan Stanley",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dIbl9qblZhR1pzR1dLUXNlT3BVUXJmX18teUoweEFLVVI4TTFjOVRseU9vdVVodW9UY3h0R2VnU3prU0h2TVpXNGFVcWJKalRQMWwyb1VEaUFQMTRRSWdWcENnaVlYZGNCV1lReXBiTURtU2JDX29MWmpYaUc1VkRMZ0JCSi1KMEszY2hsb1JTOG9hWl94b3ZkeWFCOXJnbVp4NUNYdjBNdV9IdnRYTUxn?oc=5",
+      "date": "2026-12-18T14:09:13.000Z",
+      "source": "Poder360"
+    },
+    {
+      "title": "Sexta-feira, 18/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOC1sMnFuN3JPSHFNZmhDTE1EWWRfRGpiaTFhdWtqTzAxU290eUIzMHhFVkxlclZlOEdFMWluWnZqOHdkeXBNLXlFM20tS3FKbzhqWF9vcG9TUFFRUWFJRG94WUNISUEwOFZhaTBfR3ROQzkxbGY4QnVoV1FhTTlEazhqLXI3VnMzUy1UUGo2UmVteVFyXzFCdFFQQTZsMkxtMnVfeG45bE1pa3ZNYkJYNG9oNnJDTVhJbjc1N1hFNThjZTFqelhoWm1R?oc=5",
+      "date": "2026-12-18T14:08:00.000Z",
       "source": "Jornal do Brasil"
     },
     {
-      "title": "Selic em 2027: o que dizem as projeções do mercado",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuNVcyU2p1bkdiT2dWalBDWWtHYk00VUhtR0E2WGNkVndBdW1TYU1wN0l5eHEyZ3puNWNRRHRZeDdmZmNTUzBLNzFhV3EwdGRPeEs2WVNldGZaTktlLUpUUnpyeV9adUdZSGU1REZBaGFiczDSAXhBVV95cUxQYWFuWjdGS1pZd28ybGs3Sm1jY3pHcnVqOFJRTzlBLWI2WHdKT2Q4ZzV2SGQ0b0V5d1hLM1FwcjJWR2JpcGdZY0tGemxPNFVucmpaN21qTW4yMTk5dGZMRWNyQ3MwY2dibUZmaFlWMFhfZ3BLSjJON0k?oc=5",
-      "date": "2026-12-17T13:00:18.000Z",
-      "source": "Suno - Investimentos Inteligentes"
-    },
-    {
-      "title": "Abertura | Mercado digere Relatório do BC, espera por falas de Galípolo e indicadores nos EUA",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wNGs5MTc5Q2MweEdoWHBHN0ZaVXRhbHNVc25CRFVRVWFIVTY1R1dBLUZNVW42YXJvSHV5bUw4QnhJaWlsNlJpX3dhbS1BOEdNZjlzZlVNMG1VOUxNRmtQWEZzd3B3RTc1LTFwSTRkOF9uS09jQ2c?oc=5",
-      "date": "2026-12-17T12:56:08.000Z",
-      "source": "InvesTalk"
-    },
-    {
-      "title": "Dólar opera em queda, de olho em relatório do BC, petróleo e cenário fiscal; Ibovespa sobe",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-      "date": "2026-12-17T12:00:23.000Z",
+      "title": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
+      "date": "2026-12-18T14:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
-      "date": "2026-12-17T11:59:51.000Z",
+      "title": "Duplicação da BR-262 no ES começa por trecho entre Marechal Floriano e Pedra Azul; projeto prevê viadutos e pontes",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/duplicacao-da-br-262-no-es-comeca-por-trecho-entre-marechal-floriano-e-pedra-azul-projeto-preve-viadutos-e-pontes.ghtml",
+      "date": "2026-12-18T13:55:29.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
-      "date": "2026-12-17T11:43:04.000Z",
+      "title": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml",
+      "date": "2026-12-18T13:52:49.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "BC divulga o Relatório de Política Monetária",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lU2lRTGZSTkItZndwVXJqZlZpbEdaR3kzWlhocnB0bWJLRVE2bjFETE5RUGFVOFA3TFA5YVcxNnRDUV93WUpWOVQ3ME9UTkxVZmZ3Y2N3MDNsZE9V?oc=5",
-      "date": "2026-12-17T11:01:00.000Z",
+      "title": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
+      "date": "2026-12-18T12:14:39.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
+      "date": "2026-12-18T12:08:12.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Como cultivar hortaliças em sistema de hidroponia",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/18/como-cultivar-hortalicas-em-sistema-de-hidroponia.ghtml",
+      "date": "2026-12-18T11:47:17.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Estatísticas do setor externo no radar; veja o que move os mercados hoje",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVZoYlNqUVpYcEhvYVRuaENydHdiLWxRRV94NWxpU003S1BlM09HcVFGUy1iSGcwXzNkenNzNXNyMzljS0R0V2FZZnhKeFp3eTNvQTk0dmFCU1BBSUlBdFVBRjAzeU1nemtJQ1p6bEg5cm5BTFRKZmdTcEpuSHM1MHdWWUVnY1dUM01JV2EwZU9ZUThGdkZOS2hIMlM1MmJHdzZFYWZRekRHQWYtdkp5bmlPcF8?oc=5",
+      "date": "2026-12-18T11:30:48.000Z",
+      "source": "XP Investimentos"
+    },
+    {
+      "title": "BC divulga Estatísticas do Setor Externo à imprensa",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oTjJTaWNmT1ZuX3ZITWM5V3FPY01mMWV4cGRDMExkelhxYXNmcEtCUkF4bWlXQUxoY0pNS05XNGNpSHpDUlFoZmxHTzRORFJQRjB5RlpDSzh2eXZX?oc=5",
+      "date": "2026-12-18T11:02:32.000Z",
       "source": "Banco Central do Brasil"
     },
     {
-      "title": "Enquanto novas gerações diversificam e se aproximam do mercado financeiro, mais velhos ainda enfrentam dificuldades básicas para guardar dinheiro",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMWEtM2k0TllNc0NoTW9xbE9IcmFaZWwyVXowZk4tbFhQYzdYTVI1VktSdTVCWVdzdnp5TjI4MnNEMDA3dWQ1NW9XaGVmTUxfLWVkSTlfM2tMbDNpRWhadVZkdEVEYzVqMmlPZnVNUDMxTnhMbm1NejhLZUJ5NFR4T0V1bHRlNUppUGVMLUtpZW1jQW9wbTBBdUhSMTJDSkUyZTRLWlJkcGw3VmZKYU9EQkhiMFpLNll3X3dudDlWTl93REVlRERFOU13SEdySXlRNFR1NDE0VVlwWkxwcGlxYllBRzVWU3dqYXFnNjlKazJfNXRVeTBOd1g0VkFnVXZyYXhxUQ?oc=5",
-      "date": "2026-12-16T23:12:29.000Z",
-      "source": "Confederação Nacional de Dirigentes Lojistas"
-    },
-    {
-      "title": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
-      "date": "2026-12-16T22:52:00.000Z",
-      "source": "Agência Brasil"
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2JSdXFrSlBsVXNWWENhVGRDM1B5Sm93aU4tUE5Fa0V5NHJXdDl1b0cyWG0tRXdfYURaNE5ESUh5dy16Y1NYT2U4czloUnNiNUJjLTJsOFpNYV9NSUprUHNaSXFPbVhsZy1KZmxTamFkTmNNQ2xZcGp1LTJld1dYMzJPTnpHTTJaLWU1ODhDVTdoenYtdGFucVByWDBmc2lDdW9N?oc=5",
+      "date": "2026-12-17T21:34:00.000Z",
+      "source": "UOL Economia"
     }
   ]
 }
