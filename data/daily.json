@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:40:40.127Z",
+  "generatedAt": "2026-12-21T19:47:53.746Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,126 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6807,
-      "change": -0.784197289367056,
-      "ref": "2026-12-18",
+      "value": 5.6759,
+      "change": -0.08449662893656541,
+      "ref": "2026-12-21",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "O que fazer com investimentos que deram prejuízo em 2026? Especialistas explicam",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlZBNE9BaFUyOERuN1RqeVdXOVRrWW1IVHJIYTk1LUlJbzkweG95TXFHS0lMZjRFQWg2MnpTdGowWk82SldfaUxKd1FNQmJiZy1jYV91ZW5FdTk4QVkzZlI1cE5ITmtDRFJjLWdIRnduajZjYk11NTZXaGtkUDdCUkVtMTc0bWZScTNtVmJ3QVo5OW44azZuczlvUzZnLURCV2lNRUktRnhMaEhpMGx3bjFOa213WDg4VHVtT2xPWmtJMTJtcVdCV3RtMA?oc=5",
-      "date": "2026-12-20T15:22:00.000Z",
-      "source": "Folha de S.Paulo"
+      "title": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "date": "2026-12-21T19:25:02.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Especulação de moedas atrai brasileiros com promessa de ganhos rápidos, mas sem aval da CVM",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMDVsUXhOTVYybDN5WGRJaFo4VUt0bFBIbWVtQjU1eG5BMkNVVUV4QUhUdXVGQ2RiQnI5M3o0WDh6YTNrb1ZEcnBXaGdrNTR5ZVA1Zkl0Yl9BSUxGbDgtaTFEdDRVVFl3QVJINHFNRUxlaWFUMk5IemNyRnFQcHZvNXdIOVlDRU9FUm16NjZZOHVBZ3JnOFAybEg1elRmVnpJLU1ZTGlJamVCREZTbHlyVXlHRTBVUVpDcERVME9SdkNsZUlnemMzTm1UTnpIeERpN2hpTjlBR2lZQQ?oc=5",
-      "date": "2026-12-20T15:00:00.000Z",
-      "source": "Folha de S.Paulo"
+      "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+      "date": "2026-12-21T17:43:47.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Gestoras globais estão mais otimistas com emergentes para 2027",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVk5HdG13QWtiVUZkek9lUlZOb3pWVjNXZkpXRzN1Tm5vaXJ4M3BuNjhfMVZiYUJvaTBBNVd4eHVZenAzTkdjbm1aRDlpUE01dmNtb2ZYWGMwdzVodmRkTjMtb2NNWjctaVdVWHNaTjRXempJcDhHNEJ4TUtIZ0NpcUVWcVUyM3FvUE16RzJldG9QSm95cDRnUy1pMmF2RzZjZ0tweGxB0gGrAUFVX3lxTFBEeGpBdk9TZlFDa3J1MEJUdjJHZURsU2FGeGI1MzZnX3AxdmtyX2ZJTGloTE1tRlRXZXBZOXpSaFk2NWZTX3N2ZG85V3A0VzlsS3JXVDM5U2ktRm5QempYVkhFTW85eno3d3lOa0lMSmZTOTAya0VHQjU5dnE5aVJobEc3cjVNNmNtSVJOMVZwRTJ2ektVV1hYS2FmTV9zcjhGRl9Vb3FOeWttTQ?oc=5",
-      "date": "2026-12-20T14:47:32.000Z",
-      "source": "InvestNews"
+      "title": "O freio dos investimentos já virou cancelamento de projetos, alerta Itaú",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDFtNVJnY1pndmRZSVNxTS1rWDNQZFp6Q0lIUjhxanlvZGhsLWs3TVp2c1Bka19kU3hTME1iUHgxazQ1MENReTZJZ05zWHpVaDlManYwR242ZXhUOC1zZU5XaGlkWlducGNuVlVyN2dXS0Y1MEczVElNWGlSRDBZcWNpN2pNbmJUbVFKOXVqMzlTZzRyelpmMjZjTHR6VVY3WU9XalIwWQ?oc=5",
+      "date": "2026-12-21T17:35:00.000Z",
+      "source": "NeoFeed"
     },
     {
-      "title": "DAY TRADE 21/12/2026 | Abertura de mercado e minicontratos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEpYSFNTWkRGVEpQbkRQYnlNZHFiclRjMHJQajhSZHkyODhOZHQxbXFzaHpnb3VmSUktdUJRQ2ZOajRJWFdCc1lNRXREVlRfR0JTOTdGY2NnUmp3ZjVTTHhxdnd1ZjRNcVFoOGV3NmFQQ3NrTC1zSzYtXzhhS1FNWjZxNVM1T2d5N1p4a0toRmlkYnhHY2k3c3drX1ZwelBtbXF4cFpDa19PY3VOb2VqWVM1WQ?oc=5",
-      "date": "2026-12-20T14:25:52.000Z",
-      "source": "XP Investimentos"
+      "title": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "date": "2026-12-21T17:00:12.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Trabuco anima o mercado, mas terá conta de R$ 450 bilhões para colocar o Brasil de volta na lista de bons pagadores",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQc2ZoS2NOaVZxeVQ5TlFiZFZycXVSRGlQMTdJVm15VUhid0tfWm9Xb1h3aUZoejZxbTViQlNhR1hxZ1ZKUDZUUnRvYUxVck0zUG5ULWhFWEw0OThRaXMyTFNWMDRvcGk4UWZwb1lnUGtmaFZySHlQem5FZjFLczBBVzVoNG5Da1FKNnhKd3I5Vm1EaEE0QTZxcGhEbENudFZkcjdGQm51RHJwMVJVTWlQZ3dBd2ZJM2MtNGNKbnByWWFkc1Ffa3d5VzNUZ1pvYVhBSC1LZzdudUE5UG1tdkplcDZsa0FnM0FuazJybGEwSk14c2s?oc=5",
-      "date": "2026-12-20T14:03:00.000Z",
+      "title": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
+      "date": "2026-12-21T16:35:49.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "O fechamento da curva não altera a relação risco-retorno | 21/12/2026 MACRO STRATEGY",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXVaRnBwdHdCcjh0ekUybU9Ka3c0STNIMU9lZzJ2X3NkU3hYWm9hTUhDcDhwVXViMG82MnZhNzF6UEtXYzdhQkZqQXpTNmZTaXlMdWFPS3I4RHFWRHJGdVlIS01HMWE5d3RRQ3dsemJwcGRFZy15TjJTTnBMTGZlZjhSYmNnZE5adkpIVW80WGkzS1BjZmNGSG12ZWVoUXBpY3BpRVNwa190c2k4N2s3a05rOElLVWY0NXVXZ1pqNmd0T1RMdlM0WmpldGpWYXloVWJVM1pURTVoeHBVVEdYVVUzZ0dmUQ?oc=5",
+      "date": "2026-12-21T15:52:05.000Z",
+      "source": "Genial Analisa"
+    },
+    {
+      "title": "Mercado eleva previsão de inflação e reduz PIB de 2027, diz Banco Central",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVlEb0RPRWFtS1p2dnl3WmcwWEVuQnRWWV9DeTR5UVYwWUJVYVBvNDNpaE9iZHNleHVkNExYdldRZ1FjUkZwZ3B6WnZ4TE45d1NOcURYMVB4dHJHdDBsV2JMS21BUDNDQVlmclFSVHNSSTllLVFOY3pRcExrWVVJeXgta0VCTTlhYUdPeEE4ZTRyUDl3T24tell6dkQ3OVNlTloxYzM2dm1FM0JMOG0xa0xkRlpTQWM?oc=5",
+      "date": "2026-12-21T15:48:02.000Z",
+      "source": "SBT News"
+    },
+    {
+      "title": "Economia global e El Niño desafiam o mercado de grãos em 2027",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHV1Z3FsUGJ0bXBjWEpzb1BOcVVGYzV6dGJrM2VfU1dDYTNjaC0zeHhTYWhuZUJJUTNfQ2hlZXZjSFVlNDlmNUFxQVhxcVF5emp4TkJZVU96LVk1c2VHZnR2dHVEaEVOT25fZy1idlR3dm5OMldiUExFaFlGdVN4VENZakIwUUowV3BZaVc2dHNKM1JkSlpNemdKaENubFBBNEJfNmNnNEsxeVljNFJj?oc=5",
+      "date": "2026-12-21T14:02:00.000Z",
+      "source": "Agrolink"
+    },
+    {
+      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
+      "date": "2026-12-21T13:45:00.000Z",
+      "source": "Agência Brasil"
+    },
+    {
+      "title": "PIX bate novo recorde com 331,3 milhões de transações em um único dia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "date": "2026-12-21T13:30:27.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
+      "date": "2026-12-21T13:12:50.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Informações Financeiras",
+      "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOV2VJaExyS3RQQVZLOHNSSl9Qd2s5YVlUTWFkRGxZNUNZUGloWHlVa2lDN3ZHU1V3Q3NDVjFBWm1uRDhwYVh2N0xOcmdEc1cxNnN6LVpSRnVKLXBWd1VTZk9Qc1VFNmNrRFdRUUxIM2RRSUx3YmJBZnJQUEJjX3k2OEpVbXhUd1RTSGEtUG14OURZYjQ2ZDhweFAtWkFYUEZuM0p0NUw5Y3FwR3RNOXAtUjBhYWxvZTlpamg5YUVVU3lxUGE0SnhJUWY1dkVNSHh4Zkd6ZFVVNWVENEdQMkNkaktzM2F1YVBJS000dkJHTnptN1dJZHp1Yk1PUW9NSjJQYmFUallDaWdWNi1Ya0lLeWlrUHl1NzVTMmdUc3dSeW5BX0dobFVsZVFRXzJnWU12WFJfZkZRM2lMc3N1RTYxX1BDRVBSbUlfZ0ZEbTZKVmhnUzRhSUNhb3RDd0pfVXBjaDR5VjlUMDRPNlVxSTJsQTZSSG1wNDl3YjBONWRPdDZOc1NPTUEwNlNsQTJVUW9heW93aHdTUzNhZHRMV0ZqN3N1TW5IcUJTMTE1VjVpVm5qOXp6QTFnbTh6UVQ1Y19tZlVhc2dSLWFDUXpVeUsxaE1aWmZLZlhIU3ZHR3o5OG5VMEhwenBJcXVQR1RaOW1NM3JZNU9zQzU3aGNROFB0UmxlOU1xUmpWVTlNVHlaQmVJajd3MmdyTDNWclBqc1hHZk11WnNVTnNzZ2ZsM0E?oc=5",
+      "date": "2026-12-21T13:05:56.000Z",
+      "source": "Enfoque - Informações Financeiras"
+    },
+    {
+      "title": "Segunda-feira, 21/12/2026 - Notícia sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGk3czBWQlpGQWVvazVVWlRPSzZDb1hlN2pBMm00YTVJalp0dVZsS3VfeEN5bFQ4QTVKdWZ1Q2VzQnJvbnJ3U1JSVTE0OFppUEtrLUhfMGljbmlWem1sNG1nMlhhODR1dTNPWU1vcDJKLWJJSVlKenMyM0ZSZnZ6TXdMandFNDlpSnplZF93X01XUTRJMW9PbWY1WmJGZmFoRXZqVnZyOU9PaFhSOG1Qc0M4S1IyaWNFRXd3dEtUbG9YWDJnQTZUWmxwdw?oc=5",
+      "date": "2026-12-21T12:49:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
+      "date": "2026-12-21T12:34:23.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
+      "date": "2026-12-21T12:00:27.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Mercado mantém projeção de inflação em 5,20% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMi12RTBkRWEzbUFuZ1VJSXpBdjBuX0p4VlhkZUVKQVlMNmc5MEoxeE1XbHdkT0dTX2otZEtTWmxkWDRqLU9oVndTUnoxYk1rdWZsSlF1X2JvSU9vWlRFSGdVZTcxQlU0bTFuUFZyTHJfN2I5aWxwTi1NS2xjMVduWkxndzkzS0lSWG1rNEtxaVFLX201eDdWZnNn?oc=5",
+      "date": "2026-12-21T11:46:19.000Z",
+      "source": "Poder360"
+    },
+    {
+      "title": "Mercado financeiro hoje: em semana curta, investidor monitora indicadores do BC e prorrogação de reforma tributária; confira",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXV2WTduZEtMNl9DYk9FUlNVcldvUW4zX0VKTXh2U3pCR0RWWEw2QzBIUW4weWl4cVhubExlaDVxemxPa2hHRlVzUEp0UzQtY2NGQlNtcHJYVE1HcjdaTE5BdmNCMXQ1MTRYUTFZZTZJVmZQRkoxYzAyWkIyZ1A5dTRpNjVjTWt4cG5idHdNMUN2NHhzVERIMVhqUEVVU0dnZDdCQk9yaUNxekdzRWJFcE94dkNWeVBLMERralc4a1VtNWtTS19TamJDNmJPZkx4V3NMOUtNTWRjYUFXN2plTTY0d0txY2x3c1ctNm5SZkVxNXJrMlcyTkpB?oc=5",
+      "date": "2026-12-21T11:40:09.000Z",
       "source": "Seu Dinheiro"
     },
     {
-      "title": "Senado aprova arcabouço jurídico de infraestrutura do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ01TQjJDX2U3N1ZFUzA1SHB6Y29CX3Y3d1JtMWNQMDdnaWFOdHhaQk5qVE1lMFBLbkMta3FBWEZDaEw0SDBvSW9KZk5iSkNaN2d0cmJHNEV4T3hGMzJTQTZTUmtLaE5IeVV4SzNtYUJENHZWb29HSXhJRzJSOFQzTW1pS0hlVDdWUUlMX0hxTl9SaU5tWjlRQnBYczZpaGJ2eExOVXVWNGNYTTVf?oc=5",
-      "date": "2026-12-20T13:00:53.000Z",
-      "source": "JOTA Info"
-    },
-    {
-      "title": "Com queda de mais de 60% desde o recorde, bitcoin busca novas fontes de demanda",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdlJrM1Z0UEJDNDhEdlBBUDFQclZvOXY0N21IUHZlRGwzdXRlQnBSMS1rb2NOVUlHbEFFMUxycDAtRW5TbHJJTmY4ZHRRcHFxNHFMY3ZZaFhmMFZhZVBuT2I3TzJ2MlRscEtGY3hFa1IzM0NZU3RuZmlqam5Nd2kzOEs3WFNTdTl2WkpSR3pqX2ZRb0N1ZWQwSldadTNTOVE5VzZaWTR3NVR4R3ZMM1ZwVjlnSmxrbmNHdHBr0gHPAUFVX3lxTE5KdkJHakluR0dIMFpoRXo2dWJyVWhUOHczZW9OZ3BwS0h1clZrWVdIcS1mMkdtUk85ZTZGSDVoWmJXNUw4LVZMbGs3S3p1UmxENDBOS0VaWThVN0s4TjlfLU5Ed2EzbWxrUE5TUEY2Tjc1UnFLaG1KVWRhTk96c0gwb1gyQ2p0U2drQTNXRUx5bTgyMkI3X0txNWpnZGhrWGV6anBHUWI1T3B6QTZEU2QxdU5SYzlzX1FGdTNWTkVZbWsxa0g4bDhSSDl4WXRxRQ?oc=5",
-      "date": "2026-12-20T11:39:55.000Z",
-      "source": "Bloomberg Línea Brasil"
-    },
-    {
-      "title": "O que esperar de Selic, inflação e bolsas lá fora em 2027?",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3J5WEdGRTlTZmxOMWpVcHpoNUMtTTVVUEhBU0FJRnlJVmdUUWlPYVhQLWl2UENMYzIxdGJSWWdEejZueUo2cjlta05jdEU3aHdMeW5RaXk0SXE5U2tPQU9qa29RVkVibFlqY3kwYXZqc2FwY04xVUlGWlhaQXFycVA4VHd0LXJ2M2xPVjNTM1lVd9IBlwFBVV95cUxPS3FoZ2Q1Z0RyTFY4VzRJVXNoTmhXSF93aDVqdUZQb3ZkSTBzY19wSW56YXJWYXhFYWVNcDNmendMZ21sTTFwZlB0U2xEX0t3N0xneDlSUUhJZTVJb3RjRnlqM0V5X1hPLVdVb0FHeXNzZUstRGFFeGtNMUxTWXZqcV9uMDZzenNSMzFUZnZDc0hRY2FxWmtB?oc=5",
-      "date": "2026-12-20T11:00:00.000Z",
-      "source": "Nord Investimentos"
-    },
-    {
-      "title": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml",
-      "date": "2026-12-20T10:30:00.000Z",
+      "title": "As 20 famílias mais ricas do mundo acumulam fortuna de R$ 14,3 trilhões; veja ranking",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml",
+      "date": "2026-12-21T11:26:25.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
-      "date": "2026-12-20T10:30:00.000Z",
+      "title": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
+      "date": "2026-12-21T10:33:59.000Z",
       "source": "g1 Economia"
-    },
-    {
-      "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-      "date": "2026-12-20T08:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
-      "date": "2026-12-20T08:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Macho vira salsicha, fêmea vai à ceia: entenda por que o peru de Natal é, na verdade, uma perua",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/macho-vira-salsicha-femea-vai-a-ceia-entenda-por-que-o-peru-de-natal-e-na-verdade-uma-perua.ghtml",
-      "date": "2026-12-20T07:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
-      "date": "2026-12-20T07:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "VÍDEO: Cadillac Lyriq prova que é possível buscar inspiração no passado sem ser brega",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/20/cadillac-lyriq.ghtml",
-      "date": "2026-12-20T07:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/20/500-curriculos-enviados-e-nada-a-luta-de-uma-universitaria-para-encontrar-emprego-na-china.ghtml",
-      "date": "2026-12-20T06:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
-      "date": "2026-12-20T03:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
-      "date": "2026-12-20T03:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Natal e Ano Novo: veja o que abre e fecha no mercado financeiro e como ficam os pagamentos",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWHdTTnE5bHBpYU00LTI3bHlKRFZhWHNnNV83ZjEwMTZNR0hZM1hKUXNpUWlNLUgtOXZGZndfWHlBNHQtNjFoTC0tSHp2UzdQRDNHbXl5akZ4REtoSW5aSHlMdjFpNjVrZWczT1BsMG94cFNCSHplX0FIYng3SXQ1aEpUU19CeUtGMzF6VFdWRmtTaWVUbnFLYTg5Y3NTNzRtUE1FRzJkOGV1QXRjLVM3RUhNYmJpSE1ZN21xd3RyOUwyc1JsVnF0MFZuMnVZaXM4azMwc1pUQ3Q2VXdLVkd4WnJZclNPY1ByS25n?oc=5",
-      "date": "2026-12-20T01:04:31.000Z",
-      "source": "Estadão"
-    },
-    {
-      "title": "Agência internacional eleva grau de confiabilidade de Minas para investidores",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMlpwT0lDV3E0RWJVRnJwQVl2c3BhUWdDbEZ5VEhraEtrUkFOQ1hZRExOa3AwQW81WjZ4Q19uRGZLTUhGYTg5eGNWRm96Q1pITWtUQXBmMWtoRG1jRmxoU2ZXcXdZNUxiakNwenh3Um1FZ0NHVDNfTjB3clQ1b1dxdTlEY05DZ09fU0xiVXI5TGZha1hVT2VmVFBxemJDZHZWT3lUOE5vdnBvZGtiVXppSnp0aUpaMEExZDFQLUp4VExzX2Yt?oc=5",
-      "date": "2026-12-19T23:39:25.000Z",
-      "source": "Agência Minas"
     }
   ]
 }
