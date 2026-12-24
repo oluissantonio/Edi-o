@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:13:49.253Z",
+  "generatedAt": "2026-12-24T17:14:28.318Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6568,
-      "change": -0.11830140372561795,
-      "ref": "2026-12-23",
+      "value": 5.6779,
+      "change": 0.37300240418612224,
+      "ref": "2026-12-24",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
-      "date": "2026-12-23T16:24:39.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml",
-      "date": "2026-12-23T16:18:36.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml",
-      "date": "2026-12-23T16:17:33.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
-      "date": "2026-12-23T16:14:35.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Trabuco anuncia nomes da nova equipe econômica do próximo mandato de Lula",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
-      "date": "2026-12-23T16:02:43.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mercado financeiro brasileiro iniciou último pregão antes do feriado em ritmo de cautela",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHkyclVkcEUzazRzc0R3bGwtdVd3TXVYSTBpVEdXRmdsSl9mSmlXYXFQd3BfSVA3TkRuOHQzM0F5aUE0OFdjS3J4TUlibWExbFRDMGZKTWhXYTN6TjNXMDgwWXJGczlRS0tabjVzOVJyZXBTM1Nmc1JrUDRNNTM0UDl5N1M1R1I3bnhoVkxYc2tiRS1VR3NaMUNkMmlvdnlyT19XM0JCYV9STmtIM29jRUd1bGUxVW91RUx6MTlB?oc=5",
-      "date": "2026-12-23T14:37:01.000Z",
-      "source": "Monitor Mercantil"
-    },
-    {
-      "title": "De criptomoedas à renda fixa: Binance acelera expansão no mercado financeiro tradicional",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMV9xbmlwOGhUdUF1SXRzS21aS2RaR1p3RlMwR1c0ZlM3d3hQWjJabzBOUUFVZ2Y0bVBiUUpFcXRCVnZCNzdvYWxYVTMxSm51d2t1R3RpakRvamNqb2NPRjV2QUsxZ0pYVVZXdGh0R3RsNklDWFRhQUd0TlZuZ0hLUDBmUVVDTk5rRXFvRml6Y2x2MmhIYWk4SVVGYzNfQ01zM3dfc1BoMUdtLVd1bXZSNC1mRnN4RmFBR0VqRjJ2b3g2OVg4eG1MUUllb1RfMHJPaVJtOFFPWUdRdw?oc=5",
-      "date": "2026-12-23T14:31:27.000Z",
-      "source": "Estadão"
-    },
-    {
-      "title": "Negociação de derivativos dispara quase 50% na B3; entenda os riscos desse mercado",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSjI4LVdjV3hJeWU0Tm5CTnUwbjAtSFZmUW1zOFJ3d2MzYkZIM0RsWnVCTURFQjl4a25pdXlCMXV3VEdRQXltcUpKa05NVzJWRURNck14bHpZRTZrSGxsblV2WWxGenJGWEZncVBWaThhc2JuNjk4d0ZBVTJmNjJ5c29JRi1QSGN4WldBa01pcmEtWkxwSVhPbUg0T25YTmMxNWpsT0RuRzZmSFVlZDhFT3FiS2JfLTE1VHdtYXZUX092NDA3NTJzZzE3LU5SeEVPTm9GVkh6WjJpSTkyVlhuVDk1T2NpSVlQenFJV2JUWnJIa21BVk5n0gGGAkFVX3lxTE1wN0l0dXhLZUw2WEUxbk1DNmpfSmV0Q0tGR1QwWmZ0MkpVSXU1NEdWMDloRFhyMXptbmh2SFpuYW9xYXFSR2diQnNsWEhULVVwRUVoNU1mOU5kR2NubDdqal9wSjFNeWN3MmFnY0kxZXVZYm1YZWp0WFp2alhEUV9Ub01sbFlfZm1BNDI3cjR2Znhpb2RiMl9wREpkSGVTbGc4Zi1CRHJQX3JCYTZKajU3eWtTTHFnVXhEUVFXQTZIaU5ITjFIMW16YmM1cEVtWmdFZGtleVBhWmFKWEZGZkdIOUdEblRHU2RwZ2NldjlSQkdnb1pnY1ZMTDlZOGxVRXVVa216SEE?oc=5",
-      "date": "2026-12-23T14:25:00.000Z",
-      "source": "Valor Investe"
-    },
-    {
-      "title": "Renault Boreal recebe 5 estrelas e Hyundai i20 passa com 4 em teste de segurança do Latin NCAP",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
-      "date": "2026-12-23T14:03:02.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Quarta-feira, 23/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPXzd4UHhudXdRR3BWclNfbThJN3JiS1NJS2RmZURqaHVjTUxFOTREMy1zQ0JaeE13bURoVmpHb3pzbHdRcUVxbmtkZHlzVUMyRDkyRmF0Y0w0c0g2dmpMZElYRk01TFFaZ1ViaHlZYXJfOUpRam5PZmVWXzZteHZoVzczTk1RcmtQNE03SkVfbThfb09aNF9XN3FDcEdVMGFZdU5JNnBmZjViNTZYTGVsYkcxa0RmamxoWG5yeUNkTkl6UWxYOW9QdldHZw?oc=5",
-      "date": "2026-12-23T14:00:00.000Z",
-      "source": "Jornal do Brasil"
-    },
-    {
-      "title": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWhzM3JWZ1hZVFQyVnM2Si1LSGFaX0VhM3BoUGkzclVreFdNaTdtMk0yb1dCbjg2R2EzVFRtYWlUYXMtcndSeHpQUGNCRkNnaUJfY0prLTFndy1QTXBtYUp4RVF2X2lnbFVPZV9wOU12bEp6WWI5RTNmRzVTcTA2RkRnRllpN0ZTZ2puVzMtWlU3OWVweTVMWjhEdjhaM3U1T2NpUkdqSE1ZOXp6dkMwMDMyYnQ5bldIaG90YTZkZGo5VGc1cVFFSktVandCM3dqV1ViQkJxNTdoc2k1NjJVSEpIZUgtSmdMZ2VIYlRSdHpmU1k?oc=5",
-      "date": "2026-12-23T14:00:00.000Z",
-      "source": "Portal do Agronegócio"
-    },
-    {
-      "title": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
-      "date": "2026-12-23T13:48:54.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mercado financeiro encerra terça-feira em baixa, com recuo na Bolsa e no dólar",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0JBMzdyY2p1UW5NMm9hUVNSQXZaejJCTmJMeDEyaVZzRmtpaS1wNmJZX0VYaGdyTmRrSGgwcktSdi1CSGV0MndFbHdibDhXdlgxSjU0RlNkcTdSUnlxTEk3RUJMUWwtdm53eUU3Sld5NlFqRG1wUGdMSVU3bUNZYXhDcTVzc2JUYzhkdExsTlBLcWFhdzFXLW1BejdXekhQZDR6MlVwclc?oc=5",
-      "date": "2026-12-23T12:27:03.000Z",
-      "source": "Rádio Grande FM"
-    },
-    {
-      "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
-      "date": "2026-12-23T12:11:03.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
-      "date": "2026-12-23T12:00:32.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Dólar opera em queda, após Trabuco anunciar nova equipe econômica; Ibovespa sobe",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
-      "date": "2026-12-23T12:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Mercado financeiro hoje: BC soma 25 liquidações; IPCA-15 e PCE no radar",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEFuNnNUMnRsWnc5alkzck5OVWxqOXRZRFhSTDNtWVRrS0FYTFh5SldybE5qczloenkxdVJ1akNLNDJtSHQ2TExDZmFuYU9yclBRaVBpbS0xV2JwbFZaT2JUczJNVGxpaURRTkdPRG5HaWVZMlJJVEljTUg5aXA1QVdBcTNQZHNYbEFfUGNRS2dsNnVfV3ZmalZMQkhhX3BiY3c?oc=5",
-      "date": "2026-12-23T11:16:59.000Z",
+      "title": "Vau ‘tentar a sorte’ na Mega da Virada? Conheça essa estratégia com ações",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVzlYOVk4SlpGNVJCQTFVb1htd2EtOEJETXBSd3gybVBFVFdhUXJ4MGF2NjBxdzFBdkhYWXlwa1FORzJkVWpPMXlkanJVdzhqTmUwMDItcmRhZnhvakMxcWMyb3RZVG5fVWZjeE5mZDl6UFB6VTVpRThFaldsR1RMSVA0YXhYUzNYMU5zNE9rZjdtRkl1cGI4R1FxVExjWDBpSDM3bXdjRjdhS3d5dU9nc0FReWpxRGtGVHowaW55SWNhMnRreW9uQmRKSzQxN0NXcmF2OWtadmwyelZUeUZndXRTOFpvNkJCMlMxeGdtNGZIZjk4dllIR1o5SW9jdzdjbUQ2WkoydWozOFAx?oc=5",
+      "date": "2026-12-24T17:00:00.000Z",
       "source": "Seu Dinheiro"
     },
     {
-      "title": "Infraestruturas de mercado: os pilares invisíveis da estabilidade financeira",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDdaZVNRcDYtWHN2cGxvSnVkMzRmUmFnRFZldEh0VGxVZWNlUFJYZGxIRGFyVnNqV2wyc0cxTC0xU0JrVVRiRnFaTXpBWERFZlkxTXh0cEE1c0NXUlAyRm9KNmtwM0dPOGlfWWRQQVJDai1GcVYtYzMzdVJ0SV96NzNEQmE2WEEzMEJPVXBwa05xcUttckJJaFNsWHBkRU1OaXJCSnp2WmxfM2EtMTBvN0NTODRMSklxMjgtMzFHbUc?oc=5",
-      "date": "2026-12-23T08:20:53.000Z",
-      "source": "JOTA Info"
+      "title": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+      "date": "2026-12-24T16:45:19.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Salários no mercado financeiro chegam a R$ 90 mil em 2027, sem contar bônus",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlR4UlB2MHc3UVZ4ZTJ4RFU0RmdXbW9FWmcyNU1GY19HZHhsTHE4d2hfdDhMYzZyR0tiVlpzOTd1VXRIMnlaSVVSTDdvVno2V2JEVlZIbjgwWGFnVEVsREFFSFRUZldGZmxMcnIxcFF3d2MyTFFpT2w3UUw1UjFpcXhzZ1hmX1VzWE9Bb0poa0YxNU1PYkFtRWxUNjhSbHdSdnFqMG9aWU5mVV9W0gGyAUFVX3lxTE5Gbnl5N0FScGdBVi1XX2N6Mmd5NnpwTnBWTjZoaWtlSUlmelkyV1V3T1JYMHY0dkxwZHdxNzc1bFRlUEFfNmxtbEZYc1lhSVBfSW1OZHZ4UFNKcWkyQXI0dndDQXhwTWRTbFdETXNwTm15aEkxSFFKU1NtSXdIVDRwRzl1OW4xUVFYR0lQZlpFelZMWEdpaFFIX3gyY25kdnZkc2lIbkNRd0U3cTM0NDRYRUE?oc=5",
-      "date": "2026-12-23T08:00:00.000Z",
+      "title": "Boletim Cambial (24/12): Euro e Dólar PTAX",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HNTJVUGFyS3VQSTM1QlZFR2xhWU9na1RJZWIwRzZ2Y1Jrd2lQUHh1VXM2WUlQVFhwM2JrNzBxck96bHNuTGNHbDVTSkdRbkRRZERUbEc4U0k?oc=5",
+      "date": "2026-12-24T16:32:00.000Z",
+      "source": "TradeMap"
+    },
+    {
+      "title": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+      "date": "2026-12-24T15:52:38.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSlVJUzkxR0x5eUcwTmR1R2F2dHFwelFocnVqcGdqRG1mWU44MzhFbTU5bHR0LUxNQVZuUDF6WEhSNGV1cEdCaldpZm1kenBWaTh6d1lWZEt3dGl0dWgzR25PQmV0bEdvM193R2p1MGlwRDRIdXBNazd0cHpIeGJUbFctNUtfZUJDX291WkJxSTl2NWRRcUs1X3NMdi1kcXpOQ1l3bDVqeTFVWWJuM3R5cnlPOUdnWmFVSFNiMWw0OG3SAcYBQVVfeXFMTkxrRnJvMDRYUjBBM2FLOUQ5UmNLY2IzdmQ1bkVWei1waTZ1Yy1WdlRwT3lkaElQYTZMYUkwaEdOUVlvX2V1ZlNqeFdPNVZXd1B2UXJIdEV3TkJrUDM4aE4yS1FBMDZ4VEEzWmRzWnAxS3NEc3BsWjBtek5fUldUMmluRFZ3RTJ6UHM0M3hFWDdwc2Qta3N1bzJ4Nm9MblVqSzVQM1lKa2l0cHlIQUV3Vk1ITHFwd29heFY1aHFMLWp0elZ1SU9n?oc=5",
+      "date": "2026-12-24T15:41:52.000Z",
       "source": "InfoMoney"
     },
     {
-      "title": "Fechamento do mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXRhWUtsbXEtRHU2Xy1JNVF2MHFpeWpBVUpWd1BzNVBmeVhORkpXYWx2S3VPWkNWODRzdFdMb0FSdTR6cHRSME05R0EzOFdfY0RXX2stTXJTYkF2Q2p0VUNmTTcyTElac1phcE52SXhzR19vUkZINkxTUjZhbmJrZUNiRDlEYnNDbHpzTnl3UU11LTFkcWhfSDhYejA1Rml6T1NV?oc=5",
-      "date": "2026-12-22T21:32:00.000Z",
-      "source": "UOL Economia"
+      "title": "CONTEÚDO PATROCINADO | XP reconhece assessores por disciplina, diversificação e consistência na alocação de investimentos Lançado no ano passado, o Selo Excelência em Alocação é um reconhecimento que considera critérios técnicos relacionado",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sb01nYkEyTExJMTFHc0hxdVUzSklrZTB3NFZsbXhERk5fM1JkaEY4OG9zRG9YaGdUcHlGYWZvSE8wLURFZENBLUdmVlZOZkdPUUE?oc=5",
+      "date": "2026-12-24T15:11:02.000Z",
+      "source": "Instagram"
+    },
+    {
+      "title": "“O mercado financeiro não tem dó de ninguém”, diz Celina sobre crise do BRB",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalQwTzY1SmxZeHlJb1J3R1lpVFJ1aGY2T2J2emgzR2E5cUE5by1NY29TWU1jU1ZEb3AwZ0hvMkpHVjlrNi1yb0k3NUdYcHJBS3dXb0RsamE1QzZaNGdZVkN5dUFKb3F4T3haU05hZl9QUlVKcGsxR3RYM2hibF9YV09yNURmVjFkVVJSeHhZd1hHRzNBNl9pbjYzOEFBNFZEV0IwNVJXakc5eVhmMXJzTXRDT24?oc=5",
+      "date": "2026-12-24T14:30:45.000Z",
+      "source": "Jornal de Brasília"
+    },
+    {
+      "title": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
+      "date": "2026-12-24T14:05:11.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ibovespa sobe, mas sua carteira cai? Entenda o que está por trás dessa diferença",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wQmRjNEczcWxXOWlwYldveFBkVUhZQXI2SWFpa2pxSXR5ZUl1bnNod3JwTVcyRGtabThmSmFmUlI0N2h1UUlhUXdpRVdxNTlvd21PZnNxaFdMTnJZVGxkWlBCVjROc0JjWDRRSWJ4YXdyWG1ueUhJ0gF8QVVfeXFMUDhkZWdmSjMtbHZSTTJwVUdHOXkwdVFEY1JJRXNmWTJGLVRpb20xckxTOVhsUVJuWmJINGRtUEpQN3R4azF2VkZERWc3SEVzdGZSVHl4NkxhOVdaU0hrWVhWQkhDUThvOERlbDhhOU4tVWVBU2otMjRKRV85Qw?oc=5",
+      "date": "2026-12-24T14:02:13.000Z",
+      "source": "Suno - Investimentos Inteligentes"
+    },
+    {
+      "title": "‘Segurança mantém bancos dois passos atrás na IA com clientes’, diz diretor da Febraban",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmRTVEVPeEhJMU5GRVR3RkFHMFlDdTBTWERHSDBwcUJ4S3F3dGE4czlsSXRMdWYtSWRwQUtjWWgtZ3JTYURsc3g4RFZuNGt0Q215VS1XSXFyVmdZUVM5Yjh5WlljeGxUSmtJbTJhcjlhMFZXR2FrWmJKaERGMDltOXNGTk5hRzFKX3VBdFF3UDlEQnNFOW9KaU11X0htdXZsX3BDVlFCaHJ2aDRZa0o5N2JIMmZSMEVFM1JaQlJR0gHDAUFVX3lxTFB5dHY3WjQwNnhlazFsMGdxcUVZQkx1OUJnY3l6ekFDYWRSLUpwS2Z4TmxyY1Y1c0VhVEdjVXNjQ0FZMkg4eFkxSjlKVkxXdVN4ZnJ4NkdEekRscWUwMGYzdHVYQkRmR2gyMGREUklEcjd0TV83OWROUmY4VVpITzRsMWZ1YTc1OHp4cllFc0R0TzVaVG5WZlR1djJNZEM3Q2twV3hjaFZIdmZ3V2J6VFQ5WHNpZmN2V2lqMEs0UHlqbXk3OA?oc=5",
+      "date": "2026-12-24T14:00:00.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/chester-o-superfrango-de-origem-misteriosa-que-conquistou-o-natal-no-brasil.ghtml",
+      "date": "2026-12-24T13:55:22.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Market Update | Resumo Semanal dos Mercados",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqOTdnZFN3TUpoU19WY1p6MGJ6VVJMdmt5NzN1U1gtanV1d294azd4S2hKQUQxS2t5Q184dDVNN1dVY0ZHaWc4MkZyWUpyajFnengyVWxwOTBtTU1JZVlic1g0OXk3azBfTjdN?oc=5",
+      "date": "2026-12-24T11:54:38.000Z",
+      "source": "InvesTalk"
+    },
+    {
+      "title": "Como plantar cenoura? Cartilha gratuita ensina do preparo do solo à colheita",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/24/como-plantar-cenoura-cartilha-gratuita-ensina-do-preparo-do-solo-a-colheita.ghtml",
+      "date": "2026-12-24T11:23:02.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5",
+      "date": "2026-12-24T11:01:00.000Z",
+      "source": "Valor Econômico"
+    },
+    {
+      "title": "Setor financeiro global enfrenta onda de ataques cibernéticos",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55cFY5eDdqUlFRWWxJbHRBcXExQ2kyYnlwbWEyb2JRWTViQVdhTWc1enJFbEtlVVBaSGhuMmF0RUx3NVo4bG8tQUFiMDVVbDJMc2JWTUhMODF2d29UNm1fRzkxdGNCU3dMdGo4X0s4X0xZZmljZzdV?oc=5",
+      "date": "2026-12-24T09:20:46.000Z",
+      "source": "TradingView"
+    },
+    {
+      "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+      "date": "2026-12-24T08:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/as-empresas-chinesas-que-estao-contratando-jovens-africanos-para-jogar-videogames.ghtml",
+      "date": "2026-12-24T07:00:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml",
+      "date": "2026-12-24T07:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Abono PIS/Pasep 2026: R$ 263 milhões ainda estão disponíveis para saque; veja como retirar",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/abono-pispasep-2026-veja-como-retirar.ghtml",
+      "date": "2026-12-24T06:00:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+      "date": "2026-12-24T03:00:01.000Z",
+      "source": "g1 Economia"
     }
   ]
 }
