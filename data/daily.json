@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:18:40.898Z",
+  "generatedAt": "2026-12-27T16:57:13.170Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -29,16 +29,94 @@
   },
   "news": [
     {
-      "title": "POLÍTICA | O presidente Luiz Inácio Lula da Silva decidiu criar uma assessoria especial para assuntos econômicos no Palácio do Planalto e, segundo aliados, escolheu o secretário executivo do Ministério do Planejamento, Guilherme Mello, para ocupar o p",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DVnlfVzVTa0hITlF5ODlueW85SGxBX2tvOVUwVHE1WjFldk1DZWpHMkYtTW85UTVrLVE3eG9TWEhjZ0Q4UWs3RWZoYTNBeDQta1E?oc=5",
-      "date": "2026-12-26T15:17:27.000Z",
-      "source": "Instagram"
+      "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjlHRlBkYURaY1Fmc2hTUGUtRHlQSDJmdEYwLWRHUlA1MnowVFhuVTRMN0tVa3RLc192SHZ5THJfdWY4czVxYWVfd1ZoRS1fZ1J2VjZ1ZVU2QXJTUkUxQVh3eWNtOTFucUEwN0w5YjRtSEFQY21RT3QyYm1WLVNTZ1ZyTUVxOVp1elZ2ZzBfUUNkRWZRRl9fWGx2YWN6b2hXdVZfUGZFMDU1NlFtOVJYUDluUTBydmtCVVNOVnRIYUlEbFFQQ2JPSXVzSFduSzBPS3Y1N0N3?oc=5",
+      "date": "2026-12-27T15:00:00.000Z",
+      "source": "Folha de S.Paulo"
     },
     {
-      "title": "A aritmética torta da austeridade -",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cUJicTl2Z0M3LWxmVWF1enVhY1lsVDdvVWxFSHBQeHZTd1lNdGdBT3N3d0s5U21QQVg5cGlzd29uc0MwZ2RhTElnUExrbDhQX3lEUVNuektqSzQxSnB4WnloUVQ5Z05fMEpqMDdxbG5zUQ?oc=5",
-      "date": "2026-12-26T14:24:47.000Z",
-      "source": "A Terra e Redonda"
+      "title": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdoRGtpWjU5dmgzZFI0dUxLMTI1eG9Ed2V2aktobTB4eWZ5RFNIM0xudE5uRGd0RmtjNC1EOG50ZzZEeFpabHlDZEwxY294VDNxSXd4VU1uT2gwWF8yM1pBWGtHSDhwSTBwMDh4RTdlOHVKUmVrVFRZZkN3VkZBTm5OclFEUi1Oc0c1bGJPOWR5N2lEYWxLek15QjE1dENjUDczR3NHYkxJbEhtNjIxcVVCZ1piOVhYNllSWXo3Yw?oc=5",
+      "date": "2026-12-27T14:45:00.000Z",
+      "source": "Money Times"
+    },
+    {
+      "title": "CVM tem estrutura limitada diante do avanço de facções no mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUFOMXlLMm1qMnA3TlZtckhzVHhwZWRvNzFmZVBBOXBPcnFJX2JaZW9SUV9UeG9BNW1kdnJOTUhlS1hUb1U4cHdNcTlWMmNlcUJwZk1CSl9aelFwV3VwM2pWQ3J2a2tXRDgySlUxaV9JSjBaQ0VGemhabWFKVm9SaVZNMlR5N25QSmVCR09CbUhLT3QyTVdkUVNQbTJka1ExaGY4OXhqWFlTbE03Q0RPWnhTRG4wVXMtbmxCLWxfV1pEcEk?oc=5",
+      "date": "2026-12-27T14:03:00.000Z",
+      "source": "Rádio Metrópole"
+    },
+    {
+      "title": "Quais critérios Warren Buffett usava para escolher empresas antes de investir?",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWRGczFGZFpxOTMzRk1PUG5XaE5vcTRhWmIzLXZvMGFNMFFDTGRDZ3FIWF9XbkZsVVlOdE9aRGlqczdMcFpHM0dFOTRoQ2NlWUx5X2ZoX082dFQ5QkVoTEFQNlB3UTVqcXd3YUQ4NllaSkxmU3lENEljWUJEcHIwX1puME5sVzRyWU1ma1Z1S1NudW0yYzJ5OTY5eTNtUmN2T3NrbVk0ZWdoV1lCVkwwTTRDSWR1a3NrRDFB?oc=5",
+      "date": "2026-12-27T14:00:00.000Z",
+      "source": "Times Brasil | CNBC"
+    },
+    {
+      "title": "Alocação em 2027 exige disciplina e cautela",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EMG5GODlORkcwdGQ5ejltSmM3aXJuNUFudXBndzlGU2ZYQ2VWa1Z5RHY0Sl9uRHVvMnBaa3hma2JGVURSSGZZY2tHVlpqV0hwMktaZXJzNG03WVBMQ0Q0ZXFncS1nN2R2LWVWUm9pWU1kRUc2T3c?oc=5",
+      "date": "2026-12-27T12:17:00.000Z",
+      "source": "GAZ"
+    },
+    {
+      "title": "Pimco: Brasil precisa ‘ir além dos anúncios’ no campo fiscal",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1kxcFRCeGVQVEJDN1RDM3hnbXQtbS1rYk5KZW82RGJGUU9GTTFMM3dmSXlhOVFodXpraVdsckdZNU5uTVN0dlVDRl9Oc3VsWS1FUmlMZEs3UFVnN08zZDhUaHNNR0lHMHhaVkFEUEJaaFF5R1dHcjdZWkl2TVNaUmpuNHByQ0trUkdMUUdaXzZNZzFVMW1sRXRxa1pGazNHUTB6WWhpb0gyZXZCTnNQN3FLV01pZVV1ZDJ0cdIBywFBVV95cUxOTkFjNEQwc1ZDeTMxVGFReGF2WDVSMmNqRkpyck5lcGY5U2VlRFp6bExNS2dFeUhEQm8tR3hlZEs2YUdBLXRKNVhxYkZtRXpRNkd6NGlDbkZPcC1aSUNmYXdsaGc1Y0pWNXpRRkFFX2JvaDFkclBoRUxhRThEaDRVWjNPQzRTTGFsa18wRWRYVkx4OThzZUNnNndLbjFPYmd6NElTWWNRSnFwT1dxX0taazlnNVhlSkRwTDRJMzdpQjNkVXVNbTZra1VZYw?oc=5",
+      "date": "2026-12-27T11:34:23.000Z",
+      "source": "Valor Econômico"
+    },
+    {
+      "title": "IFB oferece vagas em Cursos de Economia e MErcado Financeiro EAD",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFJnXzF4N2NSWjhGc1F1UGU2cDBaU190LV9Ca1BjU1NaRGtEX0lmaHNTVldOczdibjUwc0hjQ3BwZjBrTlpNWGl2eEhfV1VhQzRaQ3dsQUc4VzhCVTlIbkFRV3B5UnI0WjdqaTRqbUtMcUZQZmp0d05KckNVS09xUWhuSmxDNW0yUFE?oc=5",
+      "date": "2026-12-27T11:33:49.000Z",
+      "source": "PEBSP"
+    },
+    {
+      "title": "Fundos imobiliários: o que esperar de 2027?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUcxcWRNV20tWWx2Wm5OdVVUYVFOOFN4MVpkbWduTEdoRkp4dUpSaUx3V3JlTEcyTkl2WmVyNkp0RUhqOGZPWmZDTlRPMnB1WHkxS25XZGtwY2lPU2VyRWdWVHhtYlJCM3duWkZaTktkWnlLTEZ5R2lqRWRLNDRaTDFaYnh3Tno2ZFd1azhzRE1lNkdKWWc?oc=5",
+      "date": "2026-12-27T11:00:00.000Z",
+      "source": "Seu Dinheiro"
+    },
+    {
+      "title": "IGP-M, desemprego e contas públicas encerram o calendário econômico de 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnB5M3hvdzIxQThqU3U4ZHVPVFNFYzdLV1VKQ0JUcGtoNkdrejhNTDhleFRJQndYRTF3bzFNeGh0NXoxc3R1S1JSMW5ZN0RYcEM1VkxXZEhqSHlvT3lNTDZYb2VQeTFjWExxT216U1B1V1RTQURLbDJwQi1kODlYS2NLdjdrOFRHNDNJUmt4MU11SXpGR18tZXdleVBUSVU5bTAwdGFuWDZoZks5dEZEcHBnU0VfcDNmRzRxb25BUmQ2QzVQV2FGeno5QmdJR2RJREtndC1WWXBMQdIB3wFBVV95cUxQNDMzeXFybHJST0d3dnIyM2xDdFkzWHdjVGVwdVdqOWpXQ3N1RndrWm9mZnJidVV0OWk4V0otOXItX3pLSWNsZURrTGxQcjBYSGo3cTNMM293dEd6and4VTc2NEt0Z252bm5iLXNGSS1aTnVPYURsdkliLWNnVzRPNGIteUFmSVJPRG5Qc19VNkFBeE9YUlpWSDVTR1ZlUkYyU2k3QWNQNURCdXVfTE10YTFQeUlkaVpwZVBOTVhicXU0OGlad25rOFlwdS1DeUl6V1lwMkducW9UNWNkbVJB?oc=5",
+      "date": "2026-12-27T11:00:00.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
+      "date": "2026-12-27T10:56:52.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
+      "date": "2026-12-27T10:30:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
+      "date": "2026-12-27T10:30:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Raissa Rossiter | As mulheres entraram no banco. E o crédito?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFdHdTFNVS1DdTFwTThkV0JlTVBxcUY4WGlaeDBrTFFtS01MX1ktQVZOUWdUdTRON1FBalhsS0pQSUQ5NUdlZ2ZEZXlGRU1mNm5SN1dtT05CTUlnbDFoekt6Qk16cTFQbzl6aUVZbHVPT1NlSWx4TWxVZ3d2TVQ1SUVjNHA?oc=5",
+      "date": "2026-12-27T09:03:20.000Z",
+      "source": "Poder360"
+    },
+    {
+      "title": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
+      "date": "2026-12-27T09:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Casal transforma tradição de família em fábrica de chocolates e usa casca do cacau para fazer chá no ES",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/casal-transforma-tradicao-de-familia-em-fabrica-de-chocolates-e-aproveita-casca-do-cacau-para-fazer-cha-no-es.ghtml",
+      "date": "2026-12-27T07:00:01.000Z",
+      "source": "g1 Economia"
     },
     {
       "title": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
@@ -47,46 +125,10 @@
       "source": "g1 Economia"
     },
     {
-      "title": "Bitcoin pode disparar para US$ 90 mil antes de uma crise igual à de 2008, alerta Arthur Hayes",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHJJWFM0RTlDLUx4WWx2R2xoYmFvYjNraUQ3VGh6R3hlM3d4U29BUUVOaVBfdlhNRzNZXzRUVnhOSGFwRDNRc2dlMmhsWUdjX1hiVldaMnYzN3Y0dWlLMFdWVVlxck9TZDBCTTNlT0FzWVhyVUw0OGd2SFlJcnZVeFJn?oc=5",
-      "date": "2026-12-26T13:00:51.000Z",
-      "source": "BitNotícias"
-    },
-    {
-      "title": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDVuRzFua2pVSG1jalFjSE01UndfWmdmSVpqcDR6X0lDN1d0bHFIMTFXRlRuVUQ3OFIyVVN0V3l2T0dMSHFZT196dEx4cVlfQmJTS0JjMm52MXBBeWM5cnU1SUJuZEVLRW5fWERXTGY2R1pJdFJWU3Z0allJVXR6MlVLaEpNWTlSUndZX2Nn0gGTAUFVX3lxTE5CY3cwODJnVUlKb1Y3X2luVUtMSlVmRTVCNzZ6bHdveW9SejVMazNpdjh2TWVHdENsclA4c3hOaHhpeDhiSGduOWFocUNBdlpEaDQ4Y0psQVQ5Y2lMYnRUdEdIbmVsMTNobURSa21DZVJWc3FNTEZZZUpvcUc3VVZVcEFTY0swUjRLeDQ4T1hGN0FvUQ?oc=5",
-      "date": "2026-12-26T12:27:50.000Z",
-      "source": "Livecoins"
-    },
-    {
-      "title": "O preço do calor: como o verão extremo pode afetar a economia brasileira em 2027",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3ltcE9TYlhEck1tNnFHVWZDRlJGUXZ0aFh5WEpSTXkxRm40SkZnaU5abXhwU09QdDcxSlRXYXlaRGZsS0x0YzVSTGptSVV0cjZFWEJvUUpHUElOTXlGSzRPdEE5QXYxS3ltRERpZklvNzNWT2hqd3BlOTZGVEV0aFo0bHVacjNnS0ExLUJVQW1uV2xqVER3V3MzN3ZKOXFKemd3empQbmMzWDFuZzZKUXhVNGE?oc=5",
-      "date": "2026-12-26T10:58:00.000Z",
-      "source": "Times Brasil | CNBC"
-    },
-    {
-      "title": "Aos 29 anos, ele fatura R$ 88 milhões vendendo lençóis e vai abrir 40 lojas pelo Brasil",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG1HcVFsSE9VZzdMOWRQc29Hak44cEJKWWhEN2xibjRhZ1pLZDJYUkxkNVRsRHlnbWRvbTZyN2tONUg1QUlGRFZVTnJxWXQ3OXdFM0dUM0RWZHUwdzFMMHlUX01WcDVRSnhuVVQwdE16NVVJMmlrTHZQRjJKYU9iVmI2cTI2Z2xvS3ZZOF83d1lKUjNrcndkVmRINVN5cmMwNW5JM25nb0lzMVl4RG5CODVnQVUtQQ?oc=5",
-      "date": "2026-12-26T09:03:55.000Z",
-      "source": "Exame"
-    },
-    {
-      "title": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
-      "date": "2026-12-26T08:30:00.000Z",
-      "source": "Estadão"
-    },
-    {
       "title": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
       "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
       "date": "2026-12-26T08:00:00.000Z",
       "source": "g1 Economia"
-    },
-    {
-      "title": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZU5yQzR6MXQxdWJPZnJnU2w4cENYRXV4dDBrdDZmWGdQU1BjaE1wOTBWZ3haSmFqM0wwRjZLdXFRM3FrMG9mUUpsMVdsYlNMbmUxck5IWG1KNlNYUUVnTHY3RFpvV1RaZVkzWWNubmd6UWxTUTBMbHBMY05OdjJfeXNVdjIxWndpeURQN2FZamt5aUxycTN6UU5ZVmJCRnBnVmlfTV84ZXhTSXlLdURpTVhybVdIS1Nq0gG-AUFVX3lxTE04NmJaSU51c1dRMVFRN2J3ajQ4czkxYUVlc1huOUhjN3l4R0dSVXBWMkZGV0FjdzJ6SkZsSk9xWTRQS3pMRlF3bmFmOG9adGttZ3BGQmZEN3Qwa2VvY0xlSFFVWjB6T0E2ZVV5MzQzRjVOMFp1bjdla2FCQWZYbWhfOEdiMVNtaWZFU25mY1hfa0hwRUJ5NG4wS2hqSWN3aFgxN1I5a3dLNWZidXAzTTMyZmd5cUhqTGtuQUZBTEE?oc=5",
-      "date": "2026-12-26T08:00:00.000Z",
-      "source": "InfoMoney"
     },
     {
       "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
@@ -104,48 +146,6 @@
       "title": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
       "link": "https://g1.globo.com/economia/noticia/2026/12/26/as-mulheres-que-escolheram-comprar-imoveis-com-amigas-e-irmas-confiava-mais-nela-do-que-no-meu-marido.ghtml",
       "date": "2026-12-26T03:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUlFkWVplMzBIUWF4RUc3Q1JzQnhXUXJRUE51WE1sYjZJUUpReDNnSkZnNmp4MUtGVTJJMHd2UjFLWGJyZ0poVlQya3dsSzQyMHdSNFp2UVNNSnYyaXlPdHhJM2tOOXliYUNKTEZ2akotRHotanMxRElmODNOSVdwUFY2UVJtWGJmMldCUHpFVWVCclpTNFNVajU4NkxFYTBvb25nN0RSVnhDdHh1MG0zcjdlWlpWRGtERW5FN0hnNnVER1FLRUpSSkFiOXo2OERHVUgzWUItSUtobmxwUnc?oc=5",
-      "date": "2026-12-26T02:00:00.000Z",
-      "source": "Folha de S.Paulo"
-    },
-    {
-      "title": "Por que o mercado financeiro perde liquidez no fim do ano?",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTFGbDNjZzRZTTM3Uk5ZS0l2S1FfMXdrNnlwdGQyLWN2T3hXWXJ4WE11WHc4REwtQWsyaFlhTFJxTFgwbnJ5NXJleEQwRTA5UkpUS1g4ZEZyWDlaRzJNdUZ2cDJMR3c3YzQ3dWVpQ2JPZmVhNlJJZV8yV2ZyOTZyYzAya2xyWkhGSFVmQWtFUWxhVjdG?oc=5",
-      "date": "2026-12-25T23:00:00.000Z",
-      "source": "BPMoney"
-    },
-    {
-      "title": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
-      "date": "2026-12-25T10:35:57.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
-      "date": "2026-12-25T03:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
-      "date": "2026-12-24T18:12:14.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
-      "date": "2026-12-24T17:20:02.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
-      "date": "2026-12-24T16:45:19.000Z",
       "source": "g1 Economia"
     }
   ]
