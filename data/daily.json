@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:57:13.170Z",
+  "generatedAt": "2026-12-28T20:47:55.785Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,131 +21,131 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6779,
-      "change": 0.37300240418612224,
-      "ref": "2026-12-24",
+      "value": 5.6691,
+      "change": -0.15498687895172367,
+      "ref": "2026-12-28",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjlHRlBkYURaY1Fmc2hTUGUtRHlQSDJmdEYwLWRHUlA1MnowVFhuVTRMN0tVa3RLc192SHZ5THJfdWY4czVxYWVfd1ZoRS1fZ1J2VjZ1ZVU2QXJTUkUxQVh3eWNtOTFucUEwN0w5YjRtSEFQY21RT3QyYm1WLVNTZ1ZyTUVxOVp1elZ2ZzBfUUNkRWZRRl9fWGx2YWN6b2hXdVZfUGZFMDU1NlFtOVJYUDluUTBydmtCVVNOVnRIYUlEbFFQQ2JPSXVzSFduSzBPS3Y1N0N3?oc=5",
-      "date": "2026-12-27T15:00:00.000Z",
-      "source": "Folha de S.Paulo"
+      "title": "Focus: mercado eleva inflação e reduz previsão do PIB para 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVd3RGFzM2oxcUR0WjdFOXJZRWtuQXdxcl96UjZscHlwY2FEUDhkc1JSRkpUQ0RXTWZ4TEZ3V2U4ZnE0TmpPRDlHdWpXeVpLc1hNWnFQTkt3Z1lGNkdmaWQ0M2FZSVRZSUxsVlFCSTZoMTdQVnZNTnluOEQ0RW9OdmlIM0pzY0JYb01NWFktcVZlbjJyNlJSZW9HY0pFNzR0cFpPd2RhQmt2UQ?oc=5",
+      "date": "2026-12-28T20:12:47.000Z",
+      "source": "SBT News"
     },
     {
-      "title": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdoRGtpWjU5dmgzZFI0dUxLMTI1eG9Ed2V2aktobTB4eWZ5RFNIM0xudE5uRGd0RmtjNC1EOG50ZzZEeFpabHlDZEwxY294VDNxSXd4VU1uT2gwWF8yM1pBWGtHSDhwSTBwMDh4RTdlOHVKUmVrVFRZZkN3VkZBTm5OclFEUi1Oc0c1bGJPOWR5N2lEYWxLek15QjE1dENjUDczR3NHYkxJbEhtNjIxcVVCZ1piOVhYNllSWXo3Yw?oc=5",
-      "date": "2026-12-27T14:45:00.000Z",
-      "source": "Money Times"
+      "title": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
+      "date": "2026-12-28T19:50:18.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "CVM tem estrutura limitada diante do avanço de facções no mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUFOMXlLMm1qMnA3TlZtckhzVHhwZWRvNzFmZVBBOXBPcnFJX2JaZW9SUV9UeG9BNW1kdnJOTUhlS1hUb1U4cHdNcTlWMmNlcUJwZk1CSl9aelFwV3VwM2pWQ3J2a2tXRDgySlUxaV9JSjBaQ0VGemhabWFKVm9SaVZNMlR5N25QSmVCR09CbUhLT3QyTVdkUVNQbTJka1ExaGY4OXhqWFlTbE03Q0RPWnhTRG4wVXMtbmxCLWxfV1pEcEk?oc=5",
-      "date": "2026-12-27T14:03:00.000Z",
-      "source": "Rádio Metrópole"
+      "title": "Focus: mercado vê IPCA de 5,38% e Selic de 12,75% em 2027",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkR3aDItYTNfTGFmeGhPWEdWQzZaNEktc2ZvYkd1YU5taG1HX19hQ3ZQWmZwYmE5WHY4TVFrVDNvWGlfcDVjWHV0OWoyN05DNVRBTzd4Q3JOczhid05KRzhUX1dVTHhPUXJYSmZnZ3JXNVVzZTV1QnJ3R0dFLXNnSzNNRQ?oc=5",
+      "date": "2026-12-28T19:38:43.000Z",
+      "source": "Safra"
     },
     {
-      "title": "Quais critérios Warren Buffett usava para escolher empresas antes de investir?",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWRGczFGZFpxOTMzRk1PUG5XaE5vcTRhWmIzLXZvMGFNMFFDTGRDZ3FIWF9XbkZsVVlOdE9aRGlqczdMcFpHM0dFOTRoQ2NlWUx5X2ZoX082dFQ5QkVoTEFQNlB3UTVqcXd3YUQ4NllaSkxmU3lENEljWUJEcHIwX1puME5sVzRyWU1ma1Z1S1NudW0yYzJ5OTY5eTNtUmN2T3NrbVk0ZWdoV1lCVkwwTTRDSWR1a3NrRDFB?oc=5",
-      "date": "2026-12-27T14:00:00.000Z",
-      "source": "Times Brasil | CNBC"
+      "title": "Aos 29 anos, ele trocou o mercado financeiro por lençóis, criou marca de cama, mesa e banho que projeta R$ 88 milhões e planeja abrir 40 lojas no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPX1o1ak85ZG1jT210bVhhSjc5NkdaNU5YQVJ6dzFEbUlwUFZfajdESVFSdmlQaGZpX2lZanBnVlY3ZGw1VWJKSklzdVZuOE9zU3IzZnl6WTFKVTJkMDNzeUg0WHJGc29vSUl6WUNWRWR6RnIxMm5INjBKMVhvMXY0MmlyX2EtemVaRkFQUTdLZzF4UEtySTlhblhPN3llTl9GRE83T2s2SkJyMWp0OGVPNDNtbWlfMW9FWjRyUzR2M0VLNDVfZWlLM05zQzR0S3ZWZjlkQVNJNjRWMFRvMEdNY1ZFa1hzRkpPRUVtc082TDVTbTBrd0QyaktsbGczTlpTTDlXb2VlUHlKRlVTZTdHN013?oc=5",
+      "date": "2026-12-28T18:45:00.000Z",
+      "source": "Gazeta de São Paulo"
     },
     {
-      "title": "Alocação em 2027 exige disciplina e cautela",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EMG5GODlORkcwdGQ5ejltSmM3aXJuNUFudXBndzlGU2ZYQ2VWa1Z5RHY0Sl9uRHVvMnBaa3hma2JGVURSSGZZY2tHVlpqV0hwMktaZXJzNG03WVBMQ0Q0ZXFncS1nN2R2LWVWUm9pWU1kRUc2T3c?oc=5",
-      "date": "2026-12-27T12:17:00.000Z",
-      "source": "GAZ"
+      "title": "Geração Z responde por 43% dos investidores que acompanham influenciadores de finanças",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTJUVHJleGtIdFhGWUxyZHBGT1U1OVE0a29aNUhQSjRKQVctT1RicGdrYnpXYXZfdldmenFma3lESDZOQ05Bdm5hRVhuTFAycnF2dFZ1Q3NadEp0MnZpZmY5LVpUWEZlZXNLcXVadmY3UU16ZjRFeGE0WFdjdDF0ZG1pZ05ReFlGenNzdW9CQS1JRUx4SlR0Yi1NRVVpTXJqRlc5VEdIak4tQ2s1UU1OMUdyci1SejJtdDBLeXlFcEo?oc=5",
+      "date": "2026-12-28T18:41:00.000Z",
+      "source": "Portal IN - Pompeu Vasconcelos"
     },
     {
-      "title": "Pimco: Brasil precisa ‘ir além dos anúncios’ no campo fiscal",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1kxcFRCeGVQVEJDN1RDM3hnbXQtbS1rYk5KZW82RGJGUU9GTTFMM3dmSXlhOVFodXpraVdsckdZNU5uTVN0dlVDRl9Oc3VsWS1FUmlMZEs3UFVnN08zZDhUaHNNR0lHMHhaVkFEUEJaaFF5R1dHcjdZWkl2TVNaUmpuNHByQ0trUkdMUUdaXzZNZzFVMW1sRXRxa1pGazNHUTB6WWhpb0gyZXZCTnNQN3FLV01pZVV1ZDJ0cdIBywFBVV95cUxOTkFjNEQwc1ZDeTMxVGFReGF2WDVSMmNqRkpyck5lcGY5U2VlRFp6bExNS2dFeUhEQm8tR3hlZEs2YUdBLXRKNVhxYkZtRXpRNkd6NGlDbkZPcC1aSUNmYXdsaGc1Y0pWNXpRRkFFX2JvaDFkclBoRUxhRThEaDRVWjNPQzRTTGFsa18wRWRYVkx4OThzZUNnNndLbjFPYmd6NElTWWNRSnFwT1dxX0taazlnNVhlSkRwTDRJMzdpQjNkVXVNbTZra1VZYw?oc=5",
-      "date": "2026-12-27T11:34:23.000Z",
-      "source": "Valor Econômico"
+      "title": "Mercado financeiro vê inflação maior e PIB menor em 2026",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZFJDZ3ByaEpxVkllSm96ZzU5Q1lsRFZTR0NIUmk4NGZBRmhBR0xaamx5T3V0eFluLTFLNG1Ib0RmdzR2emdYQlpTQzdOd3NVR0pyR1ZoTGk1UzZyTnRfbkY2VmRVaHJtX2lSb19CODhvbkthaDZwbE1aQ1FuSm8?oc=5",
+      "date": "2026-12-28T18:37:13.000Z",
+      "source": "GPS Brasília"
     },
     {
-      "title": "IFB oferece vagas em Cursos de Economia e MErcado Financeiro EAD",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFJnXzF4N2NSWjhGc1F1UGU2cDBaU190LV9Ca1BjU1NaRGtEX0lmaHNTVldOczdibjUwc0hjQ3BwZjBrTlpNWGl2eEhfV1VhQzRaQ3dsQUc4VzhCVTlIbkFRV3B5UnI0WjdqaTRqbUtMcUZQZmp0d05KckNVS09xUWhuSmxDNW0yUFE?oc=5",
-      "date": "2026-12-27T11:33:49.000Z",
-      "source": "PEBSP"
+      "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
+      "date": "2026-12-28T18:13:00.000Z",
+      "source": "Agência Brasil"
     },
     {
-      "title": "Fundos imobiliários: o que esperar de 2027?",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUcxcWRNV20tWWx2Wm5OdVVUYVFOOFN4MVpkbWduTEdoRkp4dUpSaUx3V3JlTEcyTkl2WmVyNkp0RUhqOGZPWmZDTlRPMnB1WHkxS25XZGtwY2lPU2VyRWdWVHhtYlJCM3duWkZaTktkWnlLTEZ5R2lqRWRLNDRaTDFaYnh3Tno2ZFd1azhzRE1lNkdKWWc?oc=5",
-      "date": "2026-12-27T11:00:00.000Z",
-      "source": "Seu Dinheiro"
+      "title": "Notas Técnicas do Banco Central do Brasil",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udnpjbEQ2NDRZYU1vZmpFMkxfSHJ5VEtNOVc4VGVaeWlMUmk2YTdYc0NZeUlzeV9OeFBmYTZ5SW5fOXkwUDB4QmdFaW9KTzhBaGRnODZLU1dNOTZKdzBoZEhIWGYzSFUzY2JsYmJsWHQ?oc=5",
+      "date": "2026-12-28T14:51:48.000Z",
+      "source": "Banco Central do Brasil"
     },
     {
-      "title": "IGP-M, desemprego e contas públicas encerram o calendário econômico de 2026",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnB5M3hvdzIxQThqU3U4ZHVPVFNFYzdLV1VKQ0JUcGtoNkdrejhNTDhleFRJQndYRTF3bzFNeGh0NXoxc3R1S1JSMW5ZN0RYcEM1VkxXZEhqSHlvT3lNTDZYb2VQeTFjWExxT216U1B1V1RTQURLbDJwQi1kODlYS2NLdjdrOFRHNDNJUmt4MU11SXpGR18tZXdleVBUSVU5bTAwdGFuWDZoZks5dEZEcHBnU0VfcDNmRzRxb25BUmQ2QzVQV2FGeno5QmdJR2RJREtndC1WWXBMQdIB3wFBVV95cUxQNDMzeXFybHJST0d3dnIyM2xDdFkzWHdjVGVwdVdqOWpXQ3N1RndrWm9mZnJidVV0OWk4V0otOXItX3pLSWNsZURrTGxQcjBYSGo3cTNMM293dEd6and4VTc2NEt0Z252bm5iLXNGSS1aTnVPYURsdkliLWNnVzRPNGIteUFmSVJPRG5Qc19VNkFBeE9YUlpWSDVTR1ZlUkYyU2k3QWNQNURCdXVfTE10YTFQeUlkaVpwZVBOTVhicXU0OGlad25rOFlwdS1DeUl6V1lwMkducW9UNWNkbVJB?oc=5",
-      "date": "2026-12-27T11:00:00.000Z",
+      "title": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJBMk5ZejBRYW81dmFzb0htTFltNEZCcXpLZXRXLVlnc0lFSE9iUkFOLS1YdGdBOEVfZHFJQW1IelNseGdvenhxelJsaFRPbXhmaVIxWW8xbE5NU3l3NU5qZTRRUm43SnFDMWg5Wkk5Vm5EVk5pRzJ3TnVnbmRsZ3JIZzhlbTNid0N4TUZNWVNfLV9UWUZwMTN5SdIBoAFBVV95cUxPWXpEX0N0bDFZMVRNWXprTFp4MTZmaFRrV2pNOUFfRVo4cjZsZTVNWXJVcDZuYTBiaXFwdmFjWWdHZktaOVNucTVUQUFicmo4dzlQOGpyRkJVaTZzcVdWMGgxUUt4Uk1uOE9ReEVyMHVTNUxKSDZYbnBlOC1nbUtnVnJ6YTJQZTJSOFFTTlJkeDVCNWhKeDdsbDZpREhKdU92?oc=5",
+      "date": "2026-12-28T13:14:00.000Z",
       "source": "Estadão"
     },
     {
-      "title": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
-      "date": "2026-12-27T10:56:52.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
-      "date": "2026-12-27T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-      "date": "2026-12-27T10:30:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Raissa Rossiter | As mulheres entraram no banco. E o crédito?",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFdHdTFNVS1DdTFwTThkV0JlTVBxcUY4WGlaeDBrTFFtS01MX1ktQVZOUWdUdTRON1FBalhsS0pQSUQ5NUdlZ2ZEZXlGRU1mNm5SN1dtT05CTUlnbDFoekt6Qk16cTFQbzl6aUVZbHVPT1NlSWx4TWxVZ3d2TVQ1SUVjNHA?oc=5",
-      "date": "2026-12-27T09:03:20.000Z",
+      "title": "Mercado eleva projeção de inflação para 5,21% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tuWkg1aFhlSklKdUtyR3NwSXBnVk85eDU2VVhaMXhrRW9EYi0xYXlBRDlKQXN3WEtBbEN4UmVSUjB0NGItY2Nod2tMTlJVcVFiOFRXNEIwSVYyMWdrNERzQlVlOWVSU2tFSlh5WXNRWWcxZjE4ZGxxYzRDeG1jTTFVWEJSalY1WVo1dDlyVXN3c0dDZEhTZEJIUQ?oc=5",
+      "date": "2026-12-28T12:51:01.000Z",
       "source": "Poder360"
     },
     {
-      "title": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-      "date": "2026-12-27T09:00:00.000Z",
+      "title": "Segunda-feira, 28/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmxvYTBUdVFjdnlsUGpUS3VnSURVa1M5aGZMU0IwNE9OZ1E3TnRqSGMzSU4tMTJPeG5XTDBlVU9qMnBkX19BRS1abUtuZ2h2djJmeU5Dd3BUMXNFTmQyMHREVnhkbjFyUk1ha2lodzVsR0Ftd1pfNlptbEFaUVNOeG9mNWYzUGU4UWVxMWw1cThCNTdsRmpqZGNuWTRkMkRTTFNqSTBBYnVpZFdhREVjWVhud1NOeGhGSkh5azRvNXhhMG1pb0Z2ZUlkWHY?oc=5",
+      "date": "2026-12-28T12:18:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa recua",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "date": "2026-12-28T12:00:24.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Casal transforma tradição de família em fábrica de chocolates e usa casca do cacau para fazer chá no ES",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/casal-transforma-tradicao-de-familia-em-fabrica-de-chocolates-e-aproveita-casca-do-cacau-para-fazer-cha-no-es.ghtml",
-      "date": "2026-12-27T07:00:01.000Z",
+      "title": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "date": "2026-12-28T11:55:20.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-      "date": "2026-12-26T14:06:27.000Z",
+      "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "date": "2026-12-28T08:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-      "date": "2026-12-26T08:00:00.000Z",
+      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
+      "date": "2026-12-28T08:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
-      "date": "2026-12-26T07:00:01.000Z",
+      "title": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
+      "date": "2026-12-28T07:00:01.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "EUA e China conseguirão manter sua frágil trégua em 2027?",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
-      "date": "2026-12-26T05:00:01.000Z",
+      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
+      "date": "2026-12-28T06:00:00.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/26/as-mulheres-que-escolheram-comprar-imoveis-com-amigas-e-irmas-confiava-mais-nela-do-que-no-meu-marido.ghtml",
-      "date": "2026-12-26T03:00:00.000Z",
+      "title": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
+      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+      "date": "2026-12-28T03:00:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+      "date": "2026-12-28T00:17:17.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Trump recua e diz que não assinará lei que restringe chips à China",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+      "date": "2026-12-27T21:56:15.000Z",
       "source": "g1 Economia"
     }
   ]
