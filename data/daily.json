@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:47:55.785Z",
+  "generatedAt": "2026-12-29T17:56:51.748Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -21,132 +21,132 @@
       "ref": "2026-11-01"
     },
     "dolar": {
-      "value": 5.6691,
-      "change": -0.15498687895172367,
-      "ref": "2026-12-28",
+      "value": 5.6797,
+      "change": 0.18697853274770537,
+      "ref": "2026-12-29",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Focus: mercado eleva inflação e reduz previsão do PIB para 2026",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVd3RGFzM2oxcUR0WjdFOXJZRWtuQXdxcl96UjZscHlwY2FEUDhkc1JSRkpUQ0RXTWZ4TEZ3V2U4ZnE0TmpPRDlHdWpXeVpLc1hNWnFQTkt3Z1lGNkdmaWQ0M2FZSVRZSUxsVlFCSTZoMTdQVnZNTnluOEQ0RW9OdmlIM0pzY0JYb01NWFktcVZlbjJyNlJSZW9HY0pFNzR0cFpPd2RhQmt2UQ?oc=5",
-      "date": "2026-12-28T20:12:47.000Z",
-      "source": "SBT News"
-    },
-    {
-      "title": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
-      "date": "2026-12-28T19:50:18.000Z",
+      "title": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "date": "2026-12-29T17:36:17.000Z",
       "source": "g1 Economia"
     },
     {
-      "title": "Focus: mercado vê IPCA de 5,38% e Selic de 12,75% em 2027",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkR3aDItYTNfTGFmeGhPWEdWQzZaNEktc2ZvYkd1YU5taG1HX19hQ3ZQWmZwYmE5WHY4TVFrVDNvWGlfcDVjWHV0OWoyN05DNVRBTzd4Q3JOczhid05KRzhUX1dVTHhPUXJYSmZnZ3JXNVVzZTV1QnJ3R0dFLXNnSzNNRQ?oc=5",
-      "date": "2026-12-28T19:38:43.000Z",
-      "source": "Safra"
+      "title": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "date": "2026-12-29T16:27:34.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Aos 29 anos, ele trocou o mercado financeiro por lençóis, criou marca de cama, mesa e banho que projeta R$ 88 milhões e planeja abrir 40 lojas no Brasil",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPX1o1ak85ZG1jT210bVhhSjc5NkdaNU5YQVJ6dzFEbUlwUFZfajdESVFSdmlQaGZpX2lZanBnVlY3ZGw1VWJKSklzdVZuOE9zU3IzZnl6WTFKVTJkMDNzeUg0WHJGc29vSUl6WUNWRWR6RnIxMm5INjBKMVhvMXY0MmlyX2EtemVaRkFQUTdLZzF4UEtySTlhblhPN3llTl9GRE83T2s2SkJyMWp0OGVPNDNtbWlfMW9FWjRyUzR2M0VLNDVfZWlLM05zQzR0S3ZWZjlkQVNJNjRWMFRvMEdNY1ZFa1hzRkpPRUVtc082TDVTbTBrd0QyaktsbGczTlpTTDlXb2VlUHlKRlVTZTdHN013?oc=5",
-      "date": "2026-12-28T18:45:00.000Z",
-      "source": "Gazeta de São Paulo"
+      "title": "Einar Rivero: Da pandemia à retomada: o que quase sete anos de Ibovespa ensinam ao investidor",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMG9uSmZUTk1LSmdTc0hWWnNsNEJEZDltNktlVEEwenBuUnFwNGNDY0VQa3Q0Q21OTk5UQjU1aFR2NS1MeEpjcURRb3RjM0wyS0ktYzR3UGU5ZkZvOFIzQzZ0aTR2NGdqa19JX2hEeGlpandLRmZNYkxfX2NBRDdoUFloV19OcWVxWkJQZGdMTHhTQzBpelR5Tzc1SWR1LWx0ZjQ1cEdNY0RjVXFNbVRXeWhSSFhORzZBLVFQN3NxTnE0amhBcGttckRGRWllUms?oc=5",
+      "date": "2026-12-29T15:11:30.000Z",
+      "source": "Bora Investir"
     },
     {
-      "title": "Geração Z responde por 43% dos investidores que acompanham influenciadores de finanças",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTJUVHJleGtIdFhGWUxyZHBGT1U1OVE0a29aNUhQSjRKQVctT1RicGdrYnpXYXZfdldmenFma3lESDZOQ05Bdm5hRVhuTFAycnF2dFZ1Q3NadEp0MnZpZmY5LVpUWEZlZXNLcXVadmY3UU16ZjRFeGE0WFdjdDF0ZG1pZ05ReFlGenNzdW9CQS1JRUx4SlR0Yi1NRVVpTXJqRlc5VEdIak4tQ2s1UU1OMUdyci1SejJtdDBLeXlFcEo?oc=5",
-      "date": "2026-12-28T18:41:00.000Z",
-      "source": "Portal IN - Pompeu Vasconcelos"
+      "title": "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "date": "2026-12-29T15:09:01.000Z",
+      "source": "g1 Economia"
     },
     {
-      "title": "Mercado financeiro vê inflação maior e PIB menor em 2026",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZFJDZ3ByaEpxVkllSm96ZzU5Q1lsRFZTR0NIUmk4NGZBRmhBR0xaamx5T3V0eFluLTFLNG1Ib0RmdzR2emdYQlpTQzdOd3NVR0pyR1ZoTGk1UzZyTnRfbkY2VmRVaHJtX2lSb19CODhvbkthaDZwbE1aQ1FuSm8?oc=5",
-      "date": "2026-12-28T18:37:13.000Z",
-      "source": "GPS Brasília"
+      "title": "Brasil fecha novembro com 3.296 novos assessores de investimento",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUNSQ0h0aHd5aDJKNXlvOHA2ZVJ3dmpPRDAzcFM0Wm9FZHVOZ1ItOWZHdkJuT0VDa2F0eGM0QlRMQ0tyNm5xM2tkWTJ4eTFUUjBfLWljREFGY05qcFJFTHJuaDMyNG1ocDhYNndZdVdmUzR3ckkxX21fV3k1R3M2ZlExelBJY1htRUFPWTRGQWlDMUdUQmQtRlI0ZU9NWWdGM0RnRElDanAwYmRrTnVxMdIBtgFBVV95cUxQSzM5dnlZOFRleWlRS1ZxRHVRYXhmQ2swWG16ZlBfdmd0a2xvLXZ5X1pJU0JIWDVMREZQN2c2SjRMUzNfR2Z4R1NrS3VNR1ZlV1h4YkwyS2lZeWk0dnplZWdTOTQ4UzJmLXdzZGZGNTVVSVR3MTR4SmhEc1ZmYmFEdzM3cmdzcjdCaHYzQVpJVE9UbXJ4NjE3OUVyYUYxekpVVno2T0hIcmRaNWVQRU1PdGtKdDNkZw?oc=5",
+      "date": "2026-12-29T15:00:45.000Z",
+      "source": "InfoMoney"
+    },
+    {
+      "title": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "date": "2026-12-29T14:55:53.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Terça-feira, 29/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWp6Ti1xb2pRSzZodElZZHFZYUNWdWdldTJVZUZ6RVY4Tzc3Znp3UWZzQWl6Z1Zob0d3ZUljRmdoT0tybnFfM0pHVnFTbjd3aVFKdmk2TzJuYm1sQkZoZ0dwWWIyVW96QjFERVloX0ViTGtDR0pGR0syTGNra1gwU0JZY0p5Vkg5MXlXazBxMVlVVjduOFpKM3gzbkR5VGRoT3YxTzAyZ2EwRGVSSHRRNFdxWWVSWmt5a1h4UlpJSy1ITW1USHdzdzFB?oc=5",
+      "date": "2026-12-29T14:49:00.000Z",
+      "source": "Jornal do Brasil"
+    },
+    {
+      "title": "Prêmio do juro longo encolhe enquanto a dívida sobe | 29/12/2026 MACRO STRATEGY",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPam1EZmthS0xYanNidkdFTS1sUllZR2ZOZUNwMDcxclRUWkktTEpHcEVsLU9iUE1aSnIyaUdtNFJOMEhKOUE0WXZSOWswX2pUd0tyd1I3X2RPbnRiejF6SEo4eTJkU1F6bmpGX1RnSHBicXpoTUR4ZUJKVl9jZ21tbnJXVGYzVmFZWUkzRlpyZHpka2lyd05ncUl2UGlaSWxXM2l2cXZTeTY3ODJmZ0pEeWtfM2RoR3N3TUg1RGRLdEtuZml0aFp5WldwcS1teEtLQmpQM19mazVDNnc0aWNGaA?oc=5",
+      "date": "2026-12-29T13:38:40.000Z",
+      "source": "Genial Analisa"
+    },
+    {
+      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJTVzV3UG5vUWZpWmtySGwxQlQ4ZzJiSG5EU0NwY0tGUEtNS3JRRk5LeGxKZ2lSNl95eDRFdUZNcW9zZndvbXh5ODFPNEdvNXB0UVgxSmZIY3Jwb2pGcTBWUFF1VjVlNUhDam14Z2NHT1g0em5IemUxM1NmSWNaWFh5X01OalBMaHIxWUlPZjBlOWZqSXNaZkwtOExMZmxjLTV6MHBCcm9RZVJSX1A0?oc=5",
+      "date": "2026-12-29T13:00:00.000Z",
+      "source": "MundoCoop"
+    },
+    {
+      "title": "Lawfare e o poder do mercado financeiro, por Ludimila Cindra",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUG9mdDlndzV2VUZad3hZQ3FxSlRici02NGx1TGo5bThYdGVyTmFFaFhfYTRwYXVoUUFRSXh0RjNjbXYzQmJtTW1CS3ZTYW42WHhWWThDSV8tQ2NtU29JZ1BIa0NuQWNPQy1xVDd4ZlpiV2w5Vm9LaGZuV0FJSTRtZVlBWk5ydkREZHVUblM4S2lVcXdZQUEwVw?oc=5",
+      "date": "2026-12-29T12:34:00.000Z",
+      "source": "Jornal GGN"
+    },
+    {
+      "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+      "date": "2026-12-29T12:00:23.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Dólar opera estável e Ibovespa avança com cenário externo e dados de desemprego no radar",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+      "date": "2026-12-29T12:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Tensões geopolíticas e taxa de desemprego no Brasil em destaque",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdzczQTJqekFnT2F5bUtjT1RTYnRFam9FMEJvZTFaYU5Zc2NCWkQxYkJqM2ktTjczV1RQa0s0a2xXNkZMaGhhZDh3YkYxMXlyYklSNVhFZ3FacEdHTHRPV2FwTTNtNy1YVW9IeTRUcmlyRGQtNHlKaWV4WXRRSlRmOHZBdXhxSDEwMVBwWVRBQ0drOV9jWXBCNDBoVDk3ZDV2dVU5MVJXUkNtQQ?oc=5",
+      "date": "2026-12-29T11:23:21.000Z",
+      "source": "XP Investimentos"
+    },
+    {
+      "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+      "date": "2026-12-29T11:08:04.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Retrospectiva 2026: 8 notícias que abalaram o mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUnltZkw3Z0NlYjRCSjc4TnZGUmY1VUV6NHpsdE1nUV9SZ2lLd2pNTFByN0JuMHpzVDhXZ0dXR1BuY3pRTFliZ1NSbi1ET2J4RlJ4Q3AzWlpTQllPUDg3Zk85RERCSXZrZVczbnRucC1QcEVTUlNNYVZJTmZFOVMzam5UUTI1NGdwSzBNZVVudWJYcmJ6YlFCTzRpVDZHSzdVa1VIWVhUMTVVaWM5b1NqTkR1dVdZbWhBRmZiNTV0VTdOaDBHRXBUbmZqTXpiNHZVbmZCaTRTU0JwWEx0UXVqWTZCVUJhb2JxbmhZUWJNTQ?oc=5",
+      "date": "2026-12-29T08:29:49.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "date": "2026-12-29T08:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+      "date": "2026-12-29T06:00:19.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
+      "date": "2026-12-29T03:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Fechamento do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTENxZ29za1BEOUp3dV93NlRwcTV6Z0s1R2VkdUpkS0RvSTJpd2h3SGdOei0zSlU0b0czRWV5TURfYWhzTWFNX25PTDBfUHl6eGNld0J0RnRMN1pQRHhITnU2Yk85NGRiT1R4SGZ4WFZ2eVg4MFA1ZmI4Qml5RnhXc1ZFbjZ5clQxYndpMHpBa1VpSk5xVmQ0OHo4bjgtS3RBTFA4?oc=5",
+      "date": "2026-12-28T21:54:00.000Z",
+      "source": "UOL Economia"
     },
     {
       "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
       "date": "2026-12-28T18:13:00.000Z",
       "source": "Agência Brasil"
-    },
-    {
-      "title": "Notas Técnicas do Banco Central do Brasil",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udnpjbEQ2NDRZYU1vZmpFMkxfSHJ5VEtNOVc4VGVaeWlMUmk2YTdYc0NZeUlzeV9OeFBmYTZ5SW5fOXkwUDB4QmdFaW9KTzhBaGRnODZLU1dNOTZKdzBoZEhIWGYzSFUzY2JsYmJsWHQ?oc=5",
-      "date": "2026-12-28T14:51:48.000Z",
-      "source": "Banco Central do Brasil"
-    },
-    {
-      "title": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJBMk5ZejBRYW81dmFzb0htTFltNEZCcXpLZXRXLVlnc0lFSE9iUkFOLS1YdGdBOEVfZHFJQW1IelNseGdvenhxelJsaFRPbXhmaVIxWW8xbE5NU3l3NU5qZTRRUm43SnFDMWg5Wkk5Vm5EVk5pRzJ3TnVnbmRsZ3JIZzhlbTNid0N4TUZNWVNfLV9UWUZwMTN5SdIBoAFBVV95cUxPWXpEX0N0bDFZMVRNWXprTFp4MTZmaFRrV2pNOUFfRVo4cjZsZTVNWXJVcDZuYTBiaXFwdmFjWWdHZktaOVNucTVUQUFicmo4dzlQOGpyRkJVaTZzcVdWMGgxUUt4Uk1uOE9ReEVyMHVTNUxKSDZYbnBlOC1nbUtnVnJ6YTJQZTJSOFFTTlJkeDVCNWhKeDdsbDZpREhKdU92?oc=5",
-      "date": "2026-12-28T13:14:00.000Z",
-      "source": "Estadão"
-    },
-    {
-      "title": "Mercado eleva projeção de inflação para 5,21% em 2026",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tuWkg1aFhlSklKdUtyR3NwSXBnVk85eDU2VVhaMXhrRW9EYi0xYXlBRDlKQXN3WEtBbEN4UmVSUjB0NGItY2Nod2tMTlJVcVFiOFRXNEIwSVYyMWdrNERzQlVlOWVSU2tFSlh5WXNRWWcxZjE4ZGxxYzRDeG1jTTFVWEJSalY1WVo1dDlyVXN3c0dDZEhTZEJIUQ?oc=5",
-      "date": "2026-12-28T12:51:01.000Z",
-      "source": "Poder360"
-    },
-    {
-      "title": "Segunda-feira, 28/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmxvYTBUdVFjdnlsUGpUS3VnSURVa1M5aGZMU0IwNE9OZ1E3TnRqSGMzSU4tMTJPeG5XTDBlVU9qMnBkX19BRS1abUtuZ2h2djJmeU5Dd3BUMXNFTmQyMHREVnhkbjFyUk1ha2lodzVsR0Ftd1pfNlptbEFaUVNOeG9mNWYzUGU4UWVxMWw1cThCNTdsRmpqZGNuWTRkMkRTTFNqSTBBYnVpZFdhREVjWVhud1NOeGhGSkh5azRvNXhhMG1pb0Z2ZUlkWHY?oc=5",
-      "date": "2026-12-28T12:18:00.000Z",
-      "source": "Jornal do Brasil"
-    },
-    {
-      "title": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa recua",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
-      "date": "2026-12-28T12:00:24.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-      "date": "2026-12-28T11:55:20.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-      "date": "2026-12-28T08:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
-      "date": "2026-12-28T08:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
-      "date": "2026-12-28T07:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
-      "date": "2026-12-28T06:00:00.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
-      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
-      "date": "2026-12-28T03:00:01.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
-      "date": "2026-12-28T00:17:17.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Trump recua e diz que não assinará lei que restringe chips à China",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-      "date": "2026-12-27T21:56:15.000Z",
-      "source": "g1 Economia"
     }
   ]
 }
