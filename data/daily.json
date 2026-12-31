@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:35:44.307Z",
+  "generatedAt": "2026-12-31T17:52:14.722Z",
   "indicators": {
     "ipca": {
       "month": 0.36,
@@ -22,17 +22,119 @@
     },
     "dolar": {
       "value": 5.6768,
-      "change": -0.051059034808182586,
-      "ref": "2026-12-30",
+      "change": 0,
+      "ref": "2026-12-31",
       "source": "Banco Central (PTAX)"
     }
   },
   "news": [
     {
-      "title": "Ibovespa cruza a linha de chegada de 2026 no azul, mas sem fôlego para o recorde — ganho no ano passa 4%",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNC14Qnd3dXJCYXRmZUdJZFNIT0MxZkpZTS0zMldNbXdKUV8yZFFXVm80Qld3XzVEc3BobXlYMDNsUUVjeDZuZWlQbVNkZm15Wm8wTjc5OTl2cUQ1blJQWElyOVhXNk5Tb2dBeXE1Xzl6TWczc3YtT05UekxSRDBRR1BaOXJCWGkxcXpJbG1SLUtqN3Z6TWFfYzFjVnhHYnh1d0ZiZE13UTI1TUItbV9GSEVYNlhZSDMzOHNQc0Jkdl8ySmxjRHg1SjByaDFVZ19oeG5QM3I2WlMzU2xSSW53LVVUendsUQ?oc=5",
-      "date": "2026-12-30T22:21:43.000Z",
-      "source": "Seu Dinheiro"
+      "title": "Com dívida ativa de até R$ 15 bilhões, Goiânia mira R$ 700 milhões na Bolsa de Valores para Previdência e obras",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOEc0SVI5ay1ta0JWcXVKVk43LTBDamhBSkJNVGR2ajFUYW4yOWQ3LTR5U3BFcmpvUEdxaVZqY1pTck1PSWNwaUFQQm9qMWlkYWxZaENkUDlBNTYzTVVBN1pFUlNoOGFaYy1manktMzBVeXAzZlNjYzdXY05OUjdLSzR1YlN5QTlxN0hDbmM0MkhkZjBYZnNqdWpPQnNzc2JDNnpYcUVGMFQyZ2Jhd2JUWW5sNDdkblM0SUdBZnpUY3VSM2J5Z081bmJsNDgwa210UkNScXY0cko4N2JjRnAwX3VsQUU5ZG9ERS1ZT2NuRXJGNzl5bDF3?oc=5",
+      "date": "2026-12-31T15:58:00.000Z",
+      "source": "Jornal Opção"
+    },
+    {
+      "title": "Dívida pública: por que preocupa o mercado financeiro?",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEV5NDBhbVJVRlpoRVN6M19wSTBNNmJ1bks0eWVqZGJwZ3lnRUVGZmdpRGdNNHZiYVp5dUR6WHFmMGZVb2l4OFdvSHF4YVRuTGRKY3BwaHFIWnZKX1VMdG1qYTVzYnZaZHlwWV9rZFY4WTlUQkVfVko1M1RUMmh5MFV1NFRtQmVlaUZzdA?oc=5",
+      "date": "2026-12-31T15:00:00.000Z",
+      "source": "BPMoney"
+    },
+    {
+      "title": "Bitcoin hoje: acompanhe ao vivo a cotação",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWNTaXBLcUFDY2pibTVGVUV1bjFCaHlpR25TWWpDNU9iR3cwdmd0VXkxRGlXdHA1ZElWQ2xnSk1nWmJqS3RXMXVhT1hWcVZPT053X3I0enlkOGRaUG05TjEwa1h1RmVGM2Ztb0d3dUFXS0tzNEVlZlBrTWkwMi1tZ1A1dm1lQVJJcHBFaDhJYzYzSi1ZNGk5SThfel92UkVFVzQ1ajRqNWdjaTZWdEIwV3dkc0FGUlE5bTRMaGdMdVRONEE?oc=5",
+      "date": "2026-12-31T14:52:56.000Z",
+      "source": "GZH"
+    },
+    {
+      "title": "Merval cai 12,3% em 2026 e PMI industrial da China fica em 49,5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObERWZzlyaWl6X3V2cmRLUkNHT3I2ZW1aUWtzNGNZOExjUzdDRng1aHhYVTB5M1dObzM2NWV1QThjRzZ5SG85UGVPajVRbkZpTXU0T29QNmpTTWk0bmJOcE5nd2dnWDF2eEp1a0NiamFoSktDT0NfVlkxNHEzLUNyNjdTZkk2SmZfSTlwbFRzRnAwYWQ2SUNwOG5iQ1FYYmxhWFl6X1VLNElRaEpuQ0R2LWk3RlIxQ3FwOFlnNlkyZFJsZ1U?oc=5",
+      "date": "2026-12-31T14:15:00.000Z",
+      "source": "Gazeta do Povo"
+    },
+    {
+      "title": "Juro em dólar pode encerrar 2026 acima de 5% pela primeira vez em 25 anos",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWx1aGtMc1d2T0JIVUZqcktHN1c3djdWQzByM0pxNmFMVURKTi1Ja1E1Q1hINGllR1VpNzhHRjlYTFNOMW5pbzZ1aTFCdGlVSU54eGN3U01qRVBLTFliMUI2aWRYX19GWU01cDN6SU5lUE9vNzJBbU5sUHBFdk9CazVuQUhMYkNsbzBsUE9hZFBKcU1MV0VWbWJWU0FqNGFSRnJoTUdJS19YX3pIREdncGZkQdIBuAFBVV95cUxPN25VSGtQRWZlMGtPOWI0bnNWelM5SzZYOElCRmRYQkcwcmYtUkplLUd6alQwbU9ZZWowaDJkVkYwN2VYbC1mTDZZNVJYdU9qQVhoaXJYVGI0dlRXOXBPeVN4R3dfdEMwZGpDQ0dtaWQxb0NGcENyMXg1aXZkU3BGUWdRWngzOTI4NThJeHZiX1hkRzA4bXNLNm16QmtkeHBvWG1xRnBHSDNvV3ByVmVydS1mX1JRZzV6?oc=5",
+      "date": "2026-12-31T13:23:41.000Z",
+      "source": "InvestNews"
+    },
+    {
+      "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "date": "2026-12-31T11:27:39.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Ranking de investimentos de 2026",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbEg4MVJoQmx2ZFJRQVcwZGVpSUg3aWhOa3ItQjJvOVVBOVN6OUhmMEJHWXNJaWxBMnFyT29TVjQ3TWZFbUFOMVFob0M3RmFwYjdhak9MZGc?oc=5",
+      "date": "2026-12-31T11:20:00.000Z",
+      "source": "TradeMap"
+    },
+    {
+      "title": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+      "date": "2026-12-31T10:19:44.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "date": "2026-12-31T08:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+      "date": "2026-12-31T08:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+      "date": "2026-12-31T05:42:25.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+      "date": "2026-12-31T05:00:01.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Cuba não tem ticker: onde o mercado financeiro precifica o risco do conflito",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWYwZklvRVc1WjRrVmFGbGdRbVVhV1FnaGpLcXhISzJLZlgzT2EzSDBqdUl4YldoZUpaYXBGQ2lDWjA5NEJjbnlKOEt0dm5MZDNrWGJrMEtibEpzdk00SWpwWVRmX3RMY2FKcFFTbm50SEVSZzNCMjNJQ0tIN3RWTjB4NjkxWDBtWTBMMTRoMWUteTFYVmREMTBpS0x5cVNhSTIwQmgyZGpkME9qT2E2bVZqZDd4SVNrNi10QjdEMEJycWlxTk9JYzZaaHFHWV9yZTJsTmNiNA?oc=5",
+      "date": "2026-12-31T04:19:47.000Z",
+      "source": "Estadão"
+    },
+    {
+      "title": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-termina-hoje-veja-o-horario.ghtml",
+      "date": "2026-12-31T03:01:45.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Quando será o sorteio da Mega da Virada 2026?",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/quando-sera-o-sorteio-da-mega-da-virada-2026.ghtml",
+      "date": "2026-12-31T03:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Quando será o quinto dia útil de janeiro de 2027? Veja data para pagamentos dos salários",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/31/quando-sera-o-quinto-dia-util-de-janeiro-de-2027-veja-data-para-pagamentos-dos-salarios.ghtml",
+      "date": "2026-12-31T03:00:00.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
+      "date": "2026-12-31T00:24:52.000Z",
+      "source": "g1 Economia"
+    },
+    {
+      "title": "Entrevista: Ana Paula Salviati faz retrospectiva econômica",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHdvcDd4V3h1LUVVOGV1LUZmaUNRelBRZl9kR0Z6dXpMRkl0WlNYNlZwcUczNHd6U1FZUUVLUUhjdGxReHA0TFpodGRoQ2pPTXEtTlRGVGM0V3llV21NekZHVTJaaDlJaTE0WXVXb3NfMzdMNFItWjJHaFFtQTM3bVExaktVdEpqdHNMQVlROG93WlBXYWliNzZCVnJ0RGNReDgxaFlDWkhTcDB0RUE?oc=5",
+      "date": "2026-12-30T23:15:00.000Z",
+      "source": "TV Brasil |"
     },
     {
       "title": "Fechamento do mercado financeiro",
@@ -41,112 +143,10 @@
       "source": "UOL Economia"
     },
     {
-      "title": "Mercado financeiro: veja o fechamento dos indicadores",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0YxUURsXzVwNzNHSkVrOTdsbEEzNEpMbHV3SHZaN0EzTHVRTEE1VG02SG9vRWhvOGJGa0U3UHZzb2ZzOUkzTl9rUDNlWWFBWFdjZ3doRHhlaHJfSkRtN2V2Z1NsQ2wxSmJsaENsaXFka2xOdGdmcDdqZG9SdUsySHNUd21fRmdOOEh0RS1SVjRGM29xZlNmMTRHV1hENDZfOEpJamtGNU1sUVBJa3FsQ3BR?oc=5",
-      "date": "2026-12-30T21:37:00.000Z",
-      "source": "Tribuna do Sertão"
-    },
-    {
-      "title": "Ibovespa: veja quais as ações mais subiram e caíram em 2026",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0NxTk1ZOGhwakJGcmlTOE93dWticWx1T2IwV1U0STF6WEdNN2Z4bnBrZUZhYkJ4LXVYbXhyRDhHVk51VFBrWXVrallWUmE2cDZXRFIwQWttRlhnR2xuWEpMYTd3RGhsLTN2Tk9wVmtjaks4SGZNSVNmY2xsX2FGSUdnMGRsSnVBLVpyOW83U3RNdFdrNWItdlVPWGY2bVZBQ3hIMzdvMXdYZDR0di1Db1k3X1RDYWtaeUNkXy1nd0_SAc8BQVVfeXFMT1NQOXZiWmctc0daalNkZ1d0cFBNNEM4aTI5Ylk5MVFQMUw3TXl5bmVFbGxJVktldEJDdk05N0lrT1pvazFjSVRYVVJ5UzBFMjlEVmhBSnplOWc4czN5Tk9ncVpTbGV3bG5CS1NKNWJWdkNHSGp0NjJHY2xCNGw4MWhyYnVRbDJBWjY4dnpSWlNGZnpaTGhkOHotcUptV1JoNi00b1NoZHFDVFNXQU92TGZJS0ZhSnByUndNc19vWlR3YVFXZnBkNnA5NXFSR0M0?oc=5",
-      "date": "2026-12-30T21:33:00.000Z",
-      "source": "O GLOBO"
-    },
-    {
       "title": "Certificações Anbima: invista na carreira em 2027 com cursos de CPA, C-Pro I e C-Pro R",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU1WRkxyMENQTk82MHJtZmxWdEFOUWM0b252U0JpdF9RSnA5OWpGMC1PN2ZRX21yWFY2REwxaUdCOXp5SkJnbU9ZUFp3VU1BVDZ5ekRJLVlFSTJIVk85V0xpLU5XYnFYQVVENzhJbDZyaHkzb3lUQi0tc3VGb0xja0Rlbw?oc=5",
       "date": "2026-12-30T20:17:25.000Z",
       "source": "Sindicato dos Bancários"
-    },
-    {
-      "title": "Nos hedge funds, o dinheiro voltou. Mas só bateu à porta dos gigantes",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG54dkwyVFhBS3lobm1xaTNhd3BPZkdEd0JHZ20ycVRGUWQwbWNrTlNfZHB5TFhQdzZNNm0zalNYaHJDVTVNWkRFQ2ZPRl9IbzgyU1otS21mVGVES2JOOTFROFpWcTBRR1JPVHpMNDBJbVVWSXBwVUJYZ3dCWWNtNTBWc1VSVEhJaXRNNFZOWnoyc1ZNMVFZaFYzLVhhZVZWSmlKNF81WEJiYnpw?oc=5",
-      "date": "2026-12-30T20:00:00.000Z",
-      "source": "NeoFeed"
-    },
-    {
-      "title": "B3 Educação + MUB3: De 6 milhões de investidores ao avanço dos ETFs: o que marcou a B3 em 2026",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb01HLVo5QnpTNUhpVndTSlNKUDRvWjdOTjJlZWJtVC1mTUtZOUhiRWoya0ZRWmQ5d29Oa3hOWmxpWFdXaXpHcWFnaFh5U190ajRReWh4ZWx1VFc3SWxDWjF2S0Z3LWhTUXh1U0ZvcnFSUUFoWUIwS2g1UllINjR1b3l3aHp5SlNaMm5ueXNzTC1qUjhPWXAyeGw3aTRsNmwzMG1FQVFGOHFCOWlDMVVKZ0o3SG1IZE13bW9EZ0txYW52LVhjNkhn?oc=5",
-      "date": "2026-12-30T19:49:34.000Z",
-      "source": "Bora Investir"
-    },
-    {
-      "title": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/30/da-ordenha-ao-queijo-veja-os-cuidados-para-produzir-leite-de-qualidade.ghtml",
-      "date": "2026-12-30T19:34:22.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWl9jTmphMjcwSllpU1p6NVRhUDlCVVlCRWtFWWJ0dll1Q25yWW9zaVZWWGtSdHlqT1VnTDR6U1FpRGZ0STk2bldrSXZ2b2VRRHY3YVNBODhzU1ZidVh0NzJMS3A5OUJyYTVOd09iSFhBZGlBQnItMXctdnVGLVlFTi01MVptZDFjbzd4b3BKU1pXWEpoVFVqSzZ6T0R6aWVGckVpbGR3?oc=5",
-      "date": "2026-12-30T16:22:00.000Z",
-      "source": "Estadão"
-    },
-    {
-      "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
-      "date": "2026-12-30T15:20:55.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Quarta-feira, 30/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3J2bzV3eF9fc0l5UTNSM1FMRU94ZS1sT3Z2c3prclBlbWpsNjdSMlloWUd0bFBMdEZUYmwyNGxXemVUNGF2VkZBTExZY2tFSXQ0eEJ6YVBzQlRqNGlYNUtFbi1WMUo3eE4tTUNYTGNMUTd2RFZjYmt0WmdVbWQtODBmNWlieTFHTjFweGJTaXpoR0dhRFlSNXBTSWt2aThPTTd3SWpVaEZCcUZDMEZPZV9yTS1pdmVTT2dOdTVvSUM4TXNacGNqcUtpOA?oc=5",
-      "date": "2026-12-30T15:17:00.000Z",
-      "source": "Jornal do Brasil"
-    },
-    {
-      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-      "date": "2026-12-30T13:37:23.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Sem experiência? Programas de formação ensinam a começar no mercado financeiro",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFdjVFFzZzZGWkh4SlRvRTQ3SUdCTjdiRnJ3OUNiNzd6T3VfQ3M1bEs2ZzBqMHBhaUNvZTFveVVMSk5SZ0xveGR4YTBydkM3bmpEMFdyc0hfNnFCdEgtX3F4ZnVCLVRRQWFabG92dTc4OFAwcGhTcjlNRlJLQzVCOWtJU1dUNVp6WHVTdGxGONIBlAFBVV95cUxQeVZxS2p4OGhja3B1LVNrdi12REFtb1pRNE1QQ21VMnZSWDBzYVZqRW5QYXZ5Q3c4REFZVklYencwRGVwUUxMMnREcG05M2dXZzluVTkxbWVBMGRZLXVFUDMtb2tmNDNLYnJWNmNWTkVyR0N1d2NXaVNkWl9OdjVKUU9lREdwTjAyUWtjVWhHZEczRlFL?oc=5",
-      "date": "2026-12-30T12:44:01.000Z",
-      "source": "InfoMoney"
-    },
-    {
-      "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-      "date": "2026-12-30T12:11:14.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
-      "date": "2026-12-30T12:03:26.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
-      "date": "2026-12-30T12:00:11.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
-      "date": "2026-12-30T11:37:56.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "O conglomerado secreto que domina a economia de Cuba",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
-      "date": "2026-12-30T11:22:06.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "'Loucos' e 'vacas': críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
-      "date": "2026-12-30T11:04:06.000Z",
-      "source": "g1 Economia"
-    },
-    {
-      "title": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
-      "date": "2026-12-30T08:00:00.000Z",
-      "source": "g1 Economia"
     }
   ]
 }
